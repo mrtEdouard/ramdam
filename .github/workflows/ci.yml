@@ -36,6 +36,8 @@ jobs:
       # Compile les schémas Zod partagés et génère le client Prisma (fichiers non versionnés)
       - run: pnpm generate
       - run: pnpm --filter @ramdam/mobile typecheck
+      # Tests des composants de l'app (Jest + React Native Testing Library)
+      - run: pnpm --filter @ramdam/mobile test
 
   # Déploiement continu : après une fusion dans main, une fois l'API et l'app vérifiées,
   # GitHub se connecte au VPS avec une clé qui ne peut lancer que la mise à jour de Ramdam.

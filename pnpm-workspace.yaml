@@ -11,3 +11,5 @@ allowBuilds:
   sharp: true
   prisma: true
   '@prisma/engines': true
+  # Binaires déjà compilés fournis par le paquet : son script de compilation est inutile.
+  '@parcel/watcher': false
