@@ -31,3 +31,6 @@ ramdam-mockup.*
 
 # Photos envoyées par les utilisateurs (stockage local de développement)
 apps/api/televersements/
+
+# Captures d’écran de la soutenance (lourdes, montrent les comptes de démonstration)
+docs/ramdam_captures_soutenance/
