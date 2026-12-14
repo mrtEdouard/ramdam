@@ -1,0 +1,66 @@
+import type { INestApplication } from '@nestjs/common';
+import { appeler, demarrerApi, ficheValide, inscrire } from './outils.js';
+
+// Règles tenues par la base elle-même (triggers, contraintes), vérifiées à travers l'API.
+describe('Règles métier tenues par la base (e2e)', () => {
+  let app: INestApplication;
+  let auteur: Awaited<ReturnType<typeof inscrire>>;
+  let lecteur: Awaited<ReturnType<typeof inscrire>>;
+  let ficheId: string;
+  const auth = (compte: { jeton: string }) => ({ Authorization: `Bearer ${compte.jeton}` });
+  const xp = async (compte: { jeton: string }) =>
+    (await appeler(app).get('/profils/moi').set(auth(compte)).expect(200)).body.xp as number;
+
+  beforeAll(async () => {
+    app = await demarrerApi();
+    auteur = await inscrire(app, 'ANIMATEUR');
+    lecteur = await inscrire(app, 'ANIMATEUR');
+    const creee = await appeler(app)
+      .post('/fiches')
+      .set(auth(auteur))
+      .send(ficheValide)
+      .expect(201);
+    ficheId = creee.body.id;
+  });
+  afterAll(async () => {
+    await app.close();
+  });
+
+  it('publier une fiche rapporte 50 XP, donnés par un trigger de la base (RG-17)', async () => {
+    expect(await xp(auteur)).toBe(50);
+  });
+
+  it('un « j’aime » rapporte 2 XP à l’auteur, une seule fois même si on aime à nouveau (RG-18)', async () => {
+    await appeler(app).put(`/fiches/${ficheId}/aime`).set(auth(lecteur)).expect(200);
+    await appeler(app).delete(`/fiches/${ficheId}/aime`).set(auth(lecteur)).expect(200);
+    await appeler(app).put(`/fiches/${ficheId}/aime`).set(auth(lecteur)).expect(200);
+    expect(await xp(auteur)).toBe(52);
+  });
+
+  it('un second signalement du même contenu par la même personne est refusé (409, RG-28)', async () => {
+    const signalement = { cible: 'FICHE', cibleId: ficheId, motif: 'SPAM' };
+    await appeler(app).post('/signalements').set(auth(lecteur)).send(signalement).expect(201);
+    await appeler(app).post('/signalements').set(auth(lecteur)).send(signalement).expect(409);
+  });
+
+  it('une recherche piégée reste un simple texte cherché (pas d’injection SQL)', async () => {
+    const reponse = await appeler(app)
+      .get('/fiches')
+      .query({ recherche: "' OR 1=1; DROP TABLE fiche; --" })
+      .set(auth(lecteur))
+      .expect(200);
+    expect(reponse.body.total).toBe(0);
+    await appeler(app).get(`/fiches/${ficheId}`).set(auth(lecteur)).expect(200);
+  });
+
+  it('refuse un fichier qui n’est pas une image, même annoncé comme JPEG (400)', async () => {
+    await appeler(app)
+      .post(`/fiches/${ficheId}/photos`)
+      .set(auth(auteur))
+      .attach('image', Buffer.from('<script>alert(1)</script>'), {
+        filename: 'photo.jpg',
+        contentType: 'image/jpeg',
+      })
+      .expect(400);
+  });
+});

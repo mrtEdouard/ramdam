@@ -18,7 +18,9 @@
     "db:migrer": "node scripts/migrer.mjs",
     "db:jeu-essai": "cat database/02_jeu_essai.sql | docker compose exec -T postgres sh -c 'psql -q -U \"$POSTGRES_USER\" -d \"$POSTGRES_DB\" -v ON_ERROR_STOP=1'",
     "xp": "node scripts/ajouter-xp.mjs",
-    "admin": "node scripts/nommer-admin.mjs"
+    "admin": "node scripts/nommer-admin.mjs",
+    "test:e2e:base": "node scripts/preparer-base-e2e.mjs",
+    "test:e2e": "pnpm test:e2e:base && pnpm --filter @ramdam/api test:e2e"
   },
   "devDependencies": {
     "prettier": "^3.3.3"
