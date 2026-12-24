@@ -58,11 +58,12 @@ Priorité MoSCoW : **M** indispensable (Must), **S** important (Should), **C** s
 
 ### Gamification
 
-| ID    | En tant que… | je veux…                                      | afin de…                  | Priorité | Critères d'acceptation                                           | Écran  |
-| ----- | ------------ | --------------------------------------------- | ------------------------- | -------- | ---------------------------------------------------------------- | ------ |
-| US-30 | animateur    | gagner de l'XP quand je participe             | être motivé à partager    | S        | Barème fixe ; pas de gain en double (RG-17, RG-18, RG-23, RG-25) | Profil |
-| US-31 | animateur    | voir mon niveau, ma progression et le barème  | savoir comment progresser | S        | 6 niveaux, barre de progression, barème dépliable                | Profil |
-| US-32 | animateur    | voir mes 5 derniers gains d'XP et leur raison | comprendre mon XP         | C        | Historique privé                                                 | Profil |
+| ID    | En tant que… | je veux…                                                                 | afin de…                          | Priorité | Critères d'acceptation                                                               | Écran             |
+| ----- | ------------ | ------------------------------------------------------------------------ | --------------------------------- | -------- | ------------------------------------------------------------------------------------ | ----------------- |
+| US-30 | animateur    | gagner de l'XP quand je participe                                        | être motivé à partager            | S        | Barème fixe ; pas de gain en double (RG-17, RG-18, RG-23, RG-25)                     | Profil            |
+| US-31 | animateur    | voir mon niveau, ma progression et le barème                             | savoir comment progresser         | S        | 6 niveaux, barre de progression, barème dépliable                                    | Profil            |
+| US-32 | animateur    | voir mes 5 derniers gains d'XP et leur raison                            | comprendre mon XP                 | C        | Historique privé                                                                     | Profil            |
+| US-33 | animateur    | lancer une activité : équipes, minuteur et scores, puis de l'XP à la fin | animer sans papier ni chronomètre | S        | 10 XP, une fois par fiche et 3 fois par jour (RG-30) ; prénoms gardés sur l'appareil | Lancer l'activité |
 
 ### Offres de recrutement
 

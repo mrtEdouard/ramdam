@@ -233,6 +233,25 @@ SELECT pg_temp.doit_echouer('RG-28 deuxième signalement en attente du même con
   $q$INSERT INTO signalement (auteur_id, offre_id, motif)
      VALUES ('00000000-0000-0000-0000-000000000005', '30000000-0000-0000-0000-000000000002', 'x')$q$);
 
+-- RG-30 : animer une fiche rapporte 10 XP, une seule fois par fiche
+DO $$
+DECLARE
+  avant integer;
+  apres integer;
+BEGIN
+  SELECT xp INTO avant FROM utilisateur WHERE id = '00000000-0000-0000-0000-000000000005';
+  INSERT INTO animation (utilisateur_id, fiche_id)
+  VALUES ('00000000-0000-0000-0000-000000000005', '10000000-0000-0000-0000-000000000006');
+  UPDATE animation SET animee_le = now()
+  WHERE utilisateur_id = '00000000-0000-0000-0000-000000000005';
+  SELECT xp INTO apres FROM utilisateur WHERE id = '00000000-0000-0000-0000-000000000005';
+  IF apres <> avant + 10 THEN
+    RAISE EXCEPTION 'ÉCHEC RG-30 : XP attendue %, obtenue %', avant + 10, apres;
+  END IF;
+  RAISE NOTICE 'OK RG-30 activité animée : +10 XP, une seule fois';
+END;
+$$;
+
 -- Sécurité : le rôle applicatif ne peut pas modifier l'XP lui-même
 SET LOCAL ROLE ramdam_app;
 SELECT pg_temp.doit_echouer('Sécurité : ramdam_app modifie le total d''XP',

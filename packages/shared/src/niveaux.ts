@@ -1,6 +1,6 @@
 // Niveaux de gamification : l'emblème du profil, un feu de camp, grandit à chaque palier.
 // L'XP est attribuée par les triggers de la base (fiche publiée +50, ajoutée à une galerie +10,
-// commentaire +5, fiche aimée +2) ; ce fichier ne fait que la traduire en niveau.
+// commentaire +5, fiche aimée +2, activité animée +10) ; ce fichier ne fait que la traduire en niveau.
 export const niveaux = [
   { numero: 1, nom: 'Étincelle', xpMin: 0 },
   { numero: 2, nom: 'Braise', xpMin: 100 },
@@ -42,7 +42,12 @@ export type Profil = {
 
 // Un gain d'XP de l'historique, renvoyé par GET /profils/moi/historique-xp (privé).
 export type ActionXp =
-  'FICHE_PUBLIEE' | 'FICHE_EN_MALLE' | 'FICHE_AIMEE' | 'FICHE_AIMEE_DONNEE' | 'COMMENTAIRE_PUBLIE';
+  | 'FICHE_PUBLIEE'
+  | 'FICHE_EN_MALLE'
+  | 'FICHE_AIMEE'
+  | 'FICHE_AIMEE_DONNEE'
+  | 'COMMENTAIRE_PUBLIE'
+  | 'FICHE_ANIMEE';
 
 export type MouvementXp = {
   id: string;
@@ -70,5 +75,7 @@ export function raisonXp(mouvement: MouvementXp): string {
       return `Tu as aimé ${fiche}`;
     case 'COMMENTAIRE_PUBLIE':
       return `Tu as commenté ${fiche}`;
+    case 'FICHE_ANIMEE':
+      return `Tu as animé ${fiche}`;
   }
 }

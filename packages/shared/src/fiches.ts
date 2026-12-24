@@ -165,6 +165,10 @@ export type FicheDetail = FicheResume & {
 // xpGagne : XP gagnée par celui qui aime (RG-23), 0 s'il l'a déjà eue ou si sa limite du jour est atteinte.
 export type EtatAime = { aimes: number; aimeeParMoi: boolean; xpGagne: number };
 
+// Réponse quand on termine une activité lancée depuis une fiche.
+// xpGagne : 0 si la fiche a déjà rapporté son XP ou si la limite du jour est atteinte (RG-30).
+export type EtatAnimation = { xpGagne: number };
+
 export type PhotoFiche = { id: string; url: string };
 
 // RG-22 : 10 photos au plus dans la galerie d'une fiche.
