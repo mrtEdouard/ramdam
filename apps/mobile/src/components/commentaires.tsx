@@ -217,7 +217,8 @@ const styles = StyleSheet.create({
   section: { gap: 12, paddingTop: 18, borderTopWidth: 1, borderColor: couleurs.trait },
   titre: {
     fontFamily: polices.titre,
-    fontSize: 25,
+    fontSize: 18,
+    lineHeight: 21,
     color: couleurs.encre,
   },
   bandeauReponse: {
@@ -235,7 +236,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingTop: 12,
     paddingBottom: 12,
-    borderRadius: 8,
+    borderRadius: 14,
     borderWidth: 1,
     borderColor: couleurs.trait,
     backgroundColor: couleurs.surface,
@@ -246,7 +247,7 @@ const styles = StyleSheet.create({
   envoyer: {
     width: 46,
     height: 46,
-    borderRadius: 8,
+    borderRadius: 14,
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: couleurs.corail,

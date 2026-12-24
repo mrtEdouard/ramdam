@@ -67,8 +67,8 @@ const styles = StyleSheet.create({
   },
   titre: {
     fontFamily: polices.titre,
-    fontSize: 36,
-    lineHeight: 36,
+    fontSize: 27,
+    lineHeight: 31,
     color: couleurs.encre,
   },
   date: { fontFamily: polices.texte, fontSize: 13, color: couleurs.encre3 },
@@ -88,7 +88,8 @@ const styles = StyleSheet.create({
   },
   titreSection: {
     fontFamily: polices.titre,
-    fontSize: 23,
+    fontSize: 17,
+    lineHeight: 19,
     color: couleurs.encre,
   },
   texte: { fontFamily: polices.texte, fontSize: 15, lineHeight: 23, color: couleurs.encre2 },

@@ -58,7 +58,7 @@ const styles = StyleSheet.create({
     maxWidth: '90%',
     paddingHorizontal: 18,
     paddingVertical: 12,
-    borderRadius: 6,
+    borderRadius: 12,
     backgroundColor: couleurs.encre,
     boxShadow: '0 6px 18px rgba(28, 26, 51, 0.22)',
   },

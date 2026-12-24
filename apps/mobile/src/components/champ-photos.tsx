@@ -114,7 +114,7 @@ const styles = StyleSheet.create({
   compte: { fontFamily: polices.texte, color: couleurs.encre2 },
   aide: { fontFamily: polices.texte, fontSize: 13, color: couleurs.encre2 },
   galerie: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
-  vignette: { width: 92, height: 92, borderRadius: 8, backgroundColor: couleurs.trait },
+  vignette: { width: 92, height: 92, borderRadius: 14, backgroundColor: couleurs.trait },
   ajout: {
     alignItems: 'center',
     justifyContent: 'center',
@@ -129,7 +129,7 @@ const styles = StyleSheet.create({
     right: 6,
     width: 24,
     height: 24,
-    borderRadius: 6,
+    borderRadius: 12,
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: 'rgba(28, 26, 51, 0.75)',

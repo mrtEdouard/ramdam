@@ -51,6 +51,6 @@ const styles = StyleSheet.create({
   page: { flex: 1, backgroundColor: couleurs.fond },
   choix: { flex: 1, justifyContent: 'flex-end', gap: 4, padding: 20 },
   appuye: { opacity: 0.85 },
-  titre: { fontFamily: polices.titre, fontSize: 52, lineHeight: 50 },
+  titre: { fontFamily: polices.titre, fontSize: 38, lineHeight: 43 },
   description: { fontFamily: polices.texteMoyen, fontSize: 16, lineHeight: 22 },
 });

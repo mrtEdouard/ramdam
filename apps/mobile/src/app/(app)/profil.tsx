@@ -292,7 +292,8 @@ const styles = StyleSheet.create({
   numeroNiveau: { fontFamily: polices.texteGras, fontSize: 14, color: couleurs.corail },
   nomNiveau: {
     fontFamily: polices.titre,
-    fontSize: 26,
+    fontSize: 19,
+    lineHeight: 22,
     color: couleurs.encre,
   },
   barre: { height: 10, borderRadius: 5, overflow: 'hidden', backgroundColor: couleurs.trait },
@@ -311,7 +312,7 @@ const styles = StyleSheet.create({
   toi: {
     paddingHorizontal: 10,
     paddingVertical: 4,
-    borderRadius: 6,
+    borderRadius: 12,
     overflow: 'hidden',
     backgroundColor: couleurs.corail,
     fontFamily: polices.texteGras,
@@ -321,7 +322,8 @@ const styles = StyleSheet.create({
   titreHistorique: {
     marginBottom: 8,
     fontFamily: polices.titre,
-    fontSize: 23,
+    fontSize: 17,
+    lineHeight: 19,
     color: couleurs.encre,
   },
   ligneHistorique: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 6 },
@@ -334,7 +336,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: 8,
     minHeight: 44,
-    borderRadius: 8,
+    borderRadius: 14,
     borderWidth: 1,
     borderColor: couleurs.encre,
     backgroundColor: couleurs.surface,
@@ -343,7 +345,7 @@ const styles = StyleSheet.create({
   // Panneau clair du barème, sous l'en-tête du profil.
   bareme: {
     padding: 16,
-    borderRadius: 10,
+    borderRadius: 18,
     borderWidth: 1,
     borderColor: couleurs.trait,
     backgroundColor: couleurs.surface,
@@ -356,7 +358,8 @@ const styles = StyleSheet.create({
   },
   titreBareme: {
     fontFamily: polices.titre,
-    fontSize: 23,
+    fontSize: 17,
+    lineHeight: 19,
     color: couleurs.encre,
   },
   ligneGain: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 9 },
@@ -370,7 +373,7 @@ const styles = StyleSheet.create({
     gap: 10,
     minHeight: 52,
     marginTop: 12,
-    borderRadius: 8,
+    borderRadius: 14,
     borderWidth: 1,
     borderColor: couleurs.trait,
     backgroundColor: couleurs.surface,

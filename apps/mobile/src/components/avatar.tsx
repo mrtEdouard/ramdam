@@ -30,7 +30,7 @@ export function Avatar({ pseudo, url, taille = 28 }: Props) {
   const { fond, texte } = aplatPseudo(pseudo);
   return (
     <View style={[styles.rond, rond, { backgroundColor: fond }]} aria-hidden>
-      <Text style={[styles.texte, { fontSize: taille * 0.5, color: texte }]}>{initiales}</Text>
+      <Text style={[styles.texte, { fontSize: taille * 0.38, color: texte }]}>{initiales}</Text>
     </View>
   );
 }

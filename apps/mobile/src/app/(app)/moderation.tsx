@@ -172,7 +172,7 @@ const styles = StyleSheet.create({
   carte: {
     gap: 6,
     padding: 16,
-    borderRadius: 10,
+    borderRadius: 18,
     borderWidth: 1,
     borderColor: couleurs.trait,
     backgroundColor: couleurs.surface,
@@ -181,7 +181,7 @@ const styles = StyleSheet.create({
   type: {
     paddingHorizontal: 8,
     paddingVertical: 3,
-    borderRadius: 4,
+    borderRadius: 8,
     overflow: 'hidden',
     backgroundColor: couleurs.encre,
     fontFamily: polices.texteGras,
@@ -189,7 +189,7 @@ const styles = StyleSheet.create({
     color: couleurs.surface,
   },
   nombre: { fontFamily: polices.texteGras, fontSize: 13, color: couleurs.erreur },
-  titre: { fontFamily: polices.titre, fontSize: 25, color: couleurs.encre },
+  titre: { fontFamily: polices.titre, fontSize: 18, lineHeight: 21, color: couleurs.encre },
   auteur: { fontFamily: polices.texteMoyen, fontSize: 14, color: couleurs.encre2 },
   extrait: {
     fontFamily: polices.texte,

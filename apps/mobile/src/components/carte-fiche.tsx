@@ -41,11 +41,11 @@ export function CarteFiche({ fiche }: { fiche: FicheResume }) {
 }
 
 const styles = StyleSheet.create({
-  carte: { width: 200 },
+  carte: { width: 200, borderRadius: 20, overflow: 'hidden' },
   image: { height: 120, backgroundColor: couleurs.trait },
   textes: { padding: 14, paddingTop: 10 },
   type: { fontFamily: polices.texteGras, fontSize: 13 },
   // Hauteur fixe de trois lignes : les cartes restent alignées, que le titre soit court ou long.
-  titre: { height: 90, marginVertical: 4, fontFamily: polices.titre, fontSize: 31, lineHeight: 30 },
+  titre: { height: 78, marginVertical: 4, fontFamily: polices.titre, fontSize: 23, lineHeight: 26 },
   infos: { fontFamily: polices.texteMoyen, fontSize: 14, lineHeight: 20 },
 });

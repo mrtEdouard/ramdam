@@ -66,7 +66,7 @@ export function LigneFiche({
 }
 
 const styles = StyleSheet.create({
-  ligne: { flexDirection: 'row', minHeight: 116 },
+  ligne: { flexDirection: 'row', minHeight: 116, borderRadius: 20, overflow: 'hidden' },
   image: { width: 116, backgroundColor: couleurs.trait },
   textes: { flex: 1, justifyContent: 'center', gap: 3, padding: 12 },
   entete: { flexDirection: 'row', alignItems: 'center', gap: 8 },
@@ -74,13 +74,13 @@ const styles = StyleSheet.create({
   statut: {
     paddingHorizontal: 8,
     paddingVertical: 2,
-    borderRadius: 4,
+    borderRadius: 8,
     overflow: 'hidden',
     backgroundColor: couleurs.surface,
     fontFamily: polices.texteGras,
     fontSize: 11,
   },
-  titre: { fontFamily: polices.titre, fontSize: 27, lineHeight: 27 },
+  titre: { fontFamily: polices.titre, fontSize: 20, lineHeight: 23 },
   infos: { flexDirection: 'row', alignItems: 'center', gap: 10, flexWrap: 'wrap' },
   texteInfo: { fontFamily: polices.texteMoyen, fontSize: 13 },
   aimes: { flexDirection: 'row', alignItems: 'center', gap: 4 },

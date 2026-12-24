@@ -96,8 +96,8 @@ export function CarteOffre({ offre, position }: Props) {
 }
 
 const styles = StyleSheet.create({
-  carte: { borderBottomWidth: 3, borderColor: couleurs.encre },
-  photo: { height: 190, backgroundColor: couleurs.trait },
+  carte: { borderBottomWidth: 1, borderColor: couleurs.trait },
+  photo: { height: 190, borderRadius: 20, backgroundColor: couleurs.trait },
   photoPassee: { opacity: 0.55 },
   type: {
     position: 'absolute',
@@ -105,6 +105,7 @@ const styles = StyleSheet.create({
     bottom: 0,
     paddingHorizontal: 12,
     paddingVertical: 6,
+    borderTopRightRadius: 14,
     backgroundColor: couleurs.surface,
     fontFamily: polices.texteGras,
     fontSize: 13,
@@ -118,9 +119,11 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingTop: 10,
     paddingBottom: 8,
+    borderTopLeftRadius: 20,
+    borderBottomRightRadius: 20,
     backgroundColor: couleurs.encre,
   },
-  jour: { fontFamily: polices.titre, fontSize: 46, lineHeight: 44, color: couleurs.surface },
+  jour: { fontFamily: polices.titre, fontSize: 34, lineHeight: 39, color: couleurs.surface },
   mois: { fontFamily: polices.texteGras, fontSize: 14, color: couleurs.surface },
   tampon: {
     position: 'absolute',
@@ -128,7 +131,7 @@ const styles = StyleSheet.create({
     alignSelf: 'center',
     paddingHorizontal: 14,
     paddingVertical: 6,
-    borderRadius: 4,
+    borderRadius: 8,
     borderWidth: 3,
     borderColor: couleurs.erreur,
     transform: [{ rotate: '-8deg' }],
@@ -136,14 +139,15 @@ const styles = StyleSheet.create({
   },
   texteTampon: {
     fontFamily: polices.titre,
-    fontSize: 26,
+    fontSize: 19,
+    lineHeight: 22,
     textTransform: 'uppercase',
     letterSpacing: 1,
     color: couleurs.erreur,
   },
   textes: { gap: 4, paddingTop: 12, paddingBottom: 16 },
   bientot: { fontFamily: polices.texteGras, fontSize: 14, color: couleurs.erreur },
-  intitule: { fontFamily: polices.titre, fontSize: 34, lineHeight: 34, color: couleurs.encre },
+  intitule: { fontFamily: polices.titre, fontSize: 25, lineHeight: 28, color: couleurs.encre },
   structure: { fontFamily: polices.texteMoyen, fontSize: 14, color: couleurs.encre2 },
   infos: { gap: 5, marginTop: 6 },
   info: { flexDirection: 'row', alignItems: 'center', gap: 7 },

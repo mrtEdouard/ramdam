@@ -163,7 +163,7 @@ const styles = StyleSheet.create({
   cloche: {
     width: 40,
     height: 40,
-    borderRadius: 10,
+    borderRadius: 18,
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: couleurs.surface,
@@ -178,7 +178,7 @@ const styles = StyleSheet.create({
     minWidth: 20,
     height: 20,
     paddingHorizontal: 5,
-    borderRadius: 10,
+    borderRadius: 18,
     overflow: 'hidden',
     textAlign: 'center',
     lineHeight: 20,
@@ -196,8 +196,8 @@ const styles = StyleSheet.create({
   salutation: { marginTop: 12, gap: 4 },
   bonjour: {
     fontFamily: polices.titre,
-    fontSize: 39,
-    lineHeight: 39,
+    fontSize: 29,
+    lineHeight: 33,
     color: couleurs.encre,
   },
   question: { fontFamily: polices.texte, fontSize: 16, color: couleurs.encre2 },
@@ -216,7 +216,8 @@ const styles = StyleSheet.create({
   sousTitre: { fontFamily: polices.texte, fontSize: 14, color: couleurs.encre2 },
   titreSection: {
     fontFamily: polices.titre,
-    fontSize: 27,
+    fontSize: 20,
+    lineHeight: 23,
     color: couleurs.encre,
   },
   toutVoir: { fontFamily: polices.texteGras, fontSize: 15, color: couleurs.corail },
@@ -228,7 +229,7 @@ const styles = StyleSheet.create({
   panneauOffres: {
     paddingHorizontal: 14,
     paddingVertical: 4,
-    borderRadius: 10,
+    borderRadius: 18,
     borderWidth: 1,
     borderColor: couleurs.trait,
     backgroundColor: couleurs.surface,

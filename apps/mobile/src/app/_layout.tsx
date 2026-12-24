@@ -1,6 +1,6 @@
 import { BricolageGrotesque_800ExtraBold } from '@expo-google-fonts/bricolage-grotesque';
 import { DMSans_400Regular, DMSans_500Medium, DMSans_700Bold } from '@expo-google-fonts/dm-sans';
-import { SofiaSansExtraCondensed_900Black } from '@expo-google-fonts/sofia-sans-extra-condensed';
+import { Grandstander_800ExtraBold } from '@expo-google-fonts/grandstander';
 import { useFonts } from 'expo-font';
 import { router, Stack } from 'expo-router';
 import { ArrowLeft } from 'lucide-react-native';
@@ -18,7 +18,7 @@ SplashScreen.preventAutoHideAsync();
 export default function LayoutRacine() {
   const [policesChargees, erreurPolices] = useFonts({
     BricolageGrotesque_800ExtraBold,
-    SofiaSansExtraCondensed_900Black,
+    Grandstander_800ExtraBold,
     DMSans_400Regular,
     DMSans_500Medium,
     DMSans_700Bold,

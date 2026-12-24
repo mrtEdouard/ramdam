@@ -279,7 +279,7 @@ const styles = StyleSheet.create({
     bottom: 10,
     paddingHorizontal: 8,
     paddingVertical: 3,
-    borderRadius: 4,
+    borderRadius: 8,
     overflow: 'hidden',
     backgroundColor: 'rgba(28, 26, 51, 0.7)',
     fontFamily: polices.texteGras,
@@ -297,7 +297,7 @@ const styles = StyleSheet.create({
   bandeauMasquee: { backgroundColor: couleurs.erreurDoux, color: couleurs.erreur },
   bandeau: {
     padding: 12,
-    borderRadius: 6,
+    borderRadius: 12,
     backgroundColor: couleurs.trait,
     fontFamily: polices.texteMoyen,
     fontSize: 14,
@@ -306,8 +306,8 @@ const styles = StyleSheet.create({
   structure: { fontFamily: polices.texteGras, fontSize: 15, color: couleurs.encre2 },
   titre: {
     fontFamily: polices.titre,
-    fontSize: 52,
-    lineHeight: 50,
+    fontSize: 38,
+    lineHeight: 43,
     color: couleurs.encre,
   },
   directeur: { flexDirection: 'row', alignItems: 'center', gap: 6 },
@@ -324,7 +324,8 @@ const styles = StyleSheet.create({
   texteInfo: { flex: 1, fontFamily: polices.texte, fontSize: 15, color: couleurs.encre },
   titreSection: {
     fontFamily: polices.titre,
-    fontSize: 25,
+    fontSize: 18,
+    lineHeight: 21,
     color: couleurs.encre,
   },
   texte: { fontFamily: polices.texte, fontSize: 16, lineHeight: 24, color: couleurs.encre },

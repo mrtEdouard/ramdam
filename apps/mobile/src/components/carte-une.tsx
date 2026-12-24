@@ -44,6 +44,6 @@ const styles = StyleSheet.create({
   affiche: { marginHorizontal: -20 },
   image: { height: 190, backgroundColor: couleurs.trait },
   textes: { gap: 6, paddingHorizontal: 20, paddingTop: 14, paddingBottom: 20 },
-  titre: { fontFamily: polices.titre, fontSize: 54, lineHeight: 50 },
+  titre: { fontFamily: polices.titre, fontSize: 40, lineHeight: 46 },
   info: { fontFamily: polices.texteMoyen, fontSize: 15, lineHeight: 21 },
 });

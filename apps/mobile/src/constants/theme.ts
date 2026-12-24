@@ -1,7 +1,7 @@
 import type { TypeFiche } from '@ramdam/shared';
 
 // Charte graphique de Ramdam : le terrain de jeu. Fond blanc, aplats francs comme les chasubles
-// et les lignes peintes au sol, titres étroits et très gras comme sur un maillot.
+// et les lignes peintes au sol, titres écrits au feutre comme sur une affiche de colo.
 export const couleurs = {
   corail: '#E0452A', // la couleur du logo ; réservée aux actions principales
   corailDoux: '#FFE3DB',
@@ -56,13 +56,13 @@ export function aplatPseudo(pseudo: string): Aplat {
 // Noms des polices chargées dans app/_layout.tsx.
 export const polices = {
   logo: 'BricolageGrotesque_800ExtraBold',
-  titre: 'SofiaSansExtraCondensed_900Black',
+  titre: 'Grandstander_800ExtraBold',
   texte: 'DMSans_400Regular',
   texteMoyen: 'DMSans_500Medium',
   texteGras: 'DMSans_700Bold',
 } as const;
 
-// Arrondis volontairement petits : une interface « fait main » n'arrondit pas tout pareil.
-export const rayon = { s: 4, m: 8, l: 12 } as const;
+// Coins arrondis : étiquettes, boutons et champs, cartes.
+export const rayon = { s: 8, m: 14, l: 20 } as const;
 
 export const espace = { xs: 4, s: 8, m: 16, l: 24, xl: 32 } as const;

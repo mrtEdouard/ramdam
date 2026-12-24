@@ -107,7 +107,7 @@ const styles = StyleSheet.create({
   recherche: { marginTop: 6, fontFamily: polices.texte, fontSize: 13, color: couleurs.encre2 },
   liste: {
     marginTop: 6,
-    borderRadius: 8,
+    borderRadius: 14,
     borderWidth: 1,
     borderColor: couleurs.encre,
     backgroundColor: couleurs.surface,
