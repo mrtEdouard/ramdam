@@ -125,7 +125,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     padding: 24,
-    backgroundColor: '#E4DCCD',
+    backgroundColor: couleurs.sapin,
   },
   telephone: {
     width: 430,
@@ -134,6 +134,6 @@ const styles = StyleSheet.create({
     borderRadius: 36,
     overflow: 'hidden',
     backgroundColor: couleurs.fond,
-    boxShadow: '0 30px 80px rgba(30, 26, 22, 0.22)',
+    boxShadow: '0 30px 80px rgba(28, 26, 51, 0.22)',
   },
 });

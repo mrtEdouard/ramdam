@@ -8,7 +8,7 @@ import { ChampTexte } from '@/components/champ-texte';
 import { LigneFiche } from '@/components/ligne-fiche';
 import { MessageErreur } from '@/components/message-erreur';
 import { Puce } from '@/components/puce';
-import { couleurs, polices } from '@/constants/theme';
+import { aplatsTypes, couleurs, polices } from '@/constants/theme';
 import { ErreurApi, lire } from '@/lib/api';
 import { useSession } from '@/session/session-context';
 
@@ -112,6 +112,7 @@ export default function Activites() {
             key={t}
             libelle={libellesTypeFiche[t]}
             choisie={type === t}
+            aplat={aplatsTypes[t]}
             onPress={() => setType(t)}
           />
         ))}
@@ -176,7 +177,7 @@ const styles = StyleSheet.create({
     paddingBottom: 32,
   },
   entete: { gap: 14, paddingTop: 12, marginBottom: 4 },
-  titre: { fontFamily: polices.titre, fontSize: 39, color: couleurs.encre },
+  titre: { fontFamily: polices.titre, fontSize: 52, lineHeight: 52, color: couleurs.encre },
   horsMarge: { marginHorizontal: -MARGE },
   puces: { gap: 8, paddingHorizontal: MARGE },
   total: { fontFamily: polices.texteMoyen, fontSize: 14, color: couleurs.encre2 },

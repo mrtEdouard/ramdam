@@ -21,7 +21,7 @@ import { ChampPhotos } from '@/components/champ-photos';
 import { ChampTexte } from '@/components/champ-texte';
 import { MessageErreur } from '@/components/message-erreur';
 import { Puce } from '@/components/puce';
-import { couleurs, polices } from '@/constants/theme';
+import { aplatsTypes, couleurs, polices } from '@/constants/theme';
 import { appeler, envoyerPhoto, ErreurApi } from '@/lib/api';
 import { adresseImage } from '@/lib/images';
 import { preparerPhoto } from '@/lib/photos';
@@ -260,6 +260,7 @@ export function FormulaireFiche({ fiche, enregistrer, termine }: Props) {
               key={t}
               libelle={t === 'AUTRE' ? 'Autre : je le nomme' : libellesTypeFiche[t]}
               choisie={saisie.type === t}
+              aplat={aplatsTypes[t]}
               onPress={() => modifier('type', t)}
             />
           ))}

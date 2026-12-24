@@ -5,6 +5,7 @@ import type { TypeFiche } from '@ramdam/shared';
 export const couleurs = {
   corail: '#E0452A', // la couleur du logo ; réservée aux actions principales
   corailDoux: '#FFE3DB',
+  jaune: '#FFC629', // bandeau d'accueil et niveau du profil ; texte encre dessus
   sapin: '#1E7A45',
   sapinDoux: '#D9F0E1',
   encre: '#1C1A33', // l'encre du logo
@@ -13,6 +14,7 @@ export const couleurs = {
   fond: '#FFFFFF',
   surface: '#FFFFFF',
   trait: '#D8D7E0',
+  surEncre: '#C9C8D4', // texte secondaire posé sur l'encre
   erreur: '#C8321E',
   erreurDoux: '#FDECEA',
   // Vert assombri pour garder un contraste de 4,5:1 sur le fond (RGAA).
@@ -44,6 +46,12 @@ export const aplatsEquipes: Aplat[] = [
   { fond: '#F49AC1', texte: '#1C1A33' },
   { fond: '#C9C8D4', texte: '#1C1A33' },
 ];
+
+// Toujours la même chasuble pour un même pseudo : on reconnaît quelqu'un même sans photo.
+export function aplatPseudo(pseudo: string): Aplat {
+  const somme = [...pseudo].reduce((total, lettre) => total + lettre.charCodeAt(0), 0);
+  return aplatsEquipes[somme % aplatsEquipes.length];
+}
 
 // Noms des polices chargées dans app/_layout.tsx.
 export const polices = {
