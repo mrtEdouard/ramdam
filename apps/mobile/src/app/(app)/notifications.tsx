@@ -136,7 +136,7 @@ function LigneNotification({ notification }: { notification: Notification }) {
           accessibilityLabel={`${avant} ${notification.fiche.titre}${apres}${notification.lue ? '' : ', nouvelle'}`}
         >
           <Text style={styles.phrase}>
-            {avant} <Text style={styles.titreFiche}>« {notification.fiche.titre} »</Text>
+            {avant} <Text style={styles.titreFiche}>« {notification.fiche.titre} »</Text>
             {apres}
           </Text>
           <Text style={styles.date}>{depuis(new Date(notification.creeLe))}</Text>

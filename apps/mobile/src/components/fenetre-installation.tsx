@@ -145,7 +145,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     padding: 24,
-    backgroundColor: 'rgba(30, 26, 22, 0.45)',
+    backgroundColor: 'rgba(28, 26, 51, 0.45)',
   },
   largeur: { width: '100%', maxWidth: 360 },
   fenetre: {

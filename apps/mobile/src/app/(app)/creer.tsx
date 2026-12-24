@@ -1,20 +1,19 @@
 import { router } from 'expo-router';
-import { ChevronRight, Megaphone, PencilLine, type LucideIcon } from 'lucide-react-native';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { couleurs, polices } from '@/constants/theme';
+import { aplatsTypes, couleurs, polices, type Aplat } from '@/constants/theme';
 
 // Choix proposé aux Directeurs quand ils appuient sur « + » : créer une fiche ou publier une offre.
 export default function Creer() {
   return (
     <View style={styles.page}>
       <Choix
-        icone={PencilLine}
+        aplat={aplatsTypes.JEU}
         titre="Créer une fiche"
         description="Partager une activité avec les autres animateurs"
         onPress={() => router.replace('/fiches/nouvelle')}
       />
       <Choix
-        icone={Megaphone}
+        aplat={aplatsTypes.SPORTIF}
         titre="Publier une offre"
         description="Recruter des animateurs pour ta structure"
         onPress={() => router.replace('/offres/nouvelle')}
@@ -24,45 +23,34 @@ export default function Creer() {
 }
 
 type PropsChoix = {
-  icone: LucideIcon;
+  aplat: Aplat;
   titre: string;
   description: string;
   onPress: () => void;
 };
 
-function Choix({ icone: Icone, titre, description, onPress }: PropsChoix) {
+function Choix({ aplat, titre, description, onPress }: PropsChoix) {
   return (
     <Pressable
       onPress={onPress}
-      style={({ pressed }) => [styles.choix, pressed && styles.appuye]}
+      style={({ pressed }) => [
+        styles.choix,
+        { backgroundColor: aplat.fond },
+        pressed && styles.appuye,
+      ]}
       accessibilityRole="button"
       accessibilityLabel={`${titre}, ${description}`}
     >
-      <View style={styles.pastille}>
-        <Icone size={24} color={couleurs.encre} strokeWidth={1.75} />
-      </View>
-      <View style={styles.textes}>
-        <Text style={styles.titre}>{titre}</Text>
-        <Text style={styles.description}>{description}</Text>
-      </View>
-      <ChevronRight size={20} color={couleurs.encre2} />
+      <Text style={[styles.titre, { color: aplat.texte }]}>{titre}</Text>
+      <Text style={[styles.description, { color: aplat.texte }]}>{description}</Text>
     </Pressable>
   );
 }
 
 const styles = StyleSheet.create({
-  page: { flex: 1, paddingHorizontal: 20, paddingTop: 8, backgroundColor: couleurs.fond },
-  choix: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 14,
-    paddingVertical: 18,
-    borderBottomWidth: 1,
-    borderColor: couleurs.trait,
-  },
+  page: { flex: 1, backgroundColor: couleurs.fond },
+  choix: { flex: 1, justifyContent: 'flex-end', gap: 4, padding: 20 },
   appuye: { opacity: 0.85 },
-  pastille: { width: 28, alignItems: 'center' },
-  textes: { flex: 1, gap: 2 },
-  titre: { fontFamily: polices.texteGras, fontSize: 16, color: couleurs.encre },
-  description: { fontFamily: polices.texte, fontSize: 14, color: couleurs.encre2 },
+  titre: { fontFamily: polices.titre, fontSize: 52, lineHeight: 50 },
+  description: { fontFamily: polices.texteMoyen, fontSize: 16, lineHeight: 22 },
 });

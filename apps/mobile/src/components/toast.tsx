@@ -60,7 +60,7 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     borderRadius: 6,
     backgroundColor: couleurs.encre,
-    boxShadow: '0 6px 18px rgba(30, 26, 22, 0.22)',
+    boxShadow: '0 6px 18px rgba(28, 26, 51, 0.22)',
   },
   texte: { fontFamily: polices.texteGras, fontSize: 15, color: couleurs.surface },
 });

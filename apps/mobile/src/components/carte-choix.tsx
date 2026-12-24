@@ -20,9 +20,9 @@ export function CarteChoix({ titre, description, icone: Icone, choisie, onPress 
       accessibilityLabel={`${titre}, ${description}`}
       style={[styles.carte, choisie && styles.choisie]}
     >
-      <Icone size={22} color={couleurs.encre} strokeWidth={1.75} />
-      <Text style={styles.titre}>{titre}</Text>
-      <Text style={styles.description}>{description}</Text>
+      <Icone size={22} color={choisie ? couleurs.surface : couleurs.encre} strokeWidth={1.75} />
+      <Text style={[styles.titre, choisie && styles.texteChoisi]}>{titre}</Text>
+      <Text style={[styles.description, choisie && styles.texteChoisi]}>{description}</Text>
     </Pressable>
   );
 }
@@ -37,12 +37,8 @@ const styles = StyleSheet.create({
     borderColor: couleurs.trait,
     backgroundColor: couleurs.fond,
   },
-  choisie: {
-    borderColor: couleurs.encre,
-    borderWidth: 2,
-    padding: 13.5,
-    backgroundColor: couleurs.surface,
-  },
+  choisie: { borderColor: couleurs.encre, backgroundColor: couleurs.encre },
+  texteChoisi: { color: couleurs.surface },
   titre: { marginTop: 8, fontFamily: polices.texteGras, fontSize: 16, color: couleurs.encre },
   description: { fontFamily: polices.texte, fontSize: 13, lineHeight: 18, color: couleurs.encre2 },
 });

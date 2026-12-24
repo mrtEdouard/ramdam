@@ -248,7 +248,7 @@ export default function PageProfil() {
           style={styles.modifier}
           accessibilityRole="button"
         >
-          <ShieldCheck size={18} color={couleurs.sapin} strokeWidth={2} />
+          <ShieldCheck size={18} color={couleurs.encre} strokeWidth={2} />
           <Text style={styles.texteModifier}>Modération des signalements</Text>
         </Pressable>
       )}
@@ -279,7 +279,6 @@ const styles = StyleSheet.create({
     padding: 20,
     paddingBottom: 40,
   },
-  // Carte « nuit » en tête du profil : les insignes de rang brillent sur un fond sombre.
   // Sections à plat, sans boîte : le titre et les traits suffisent à les séparer.
   carte: { paddingVertical: 4 },
   enteteNiveau: { flexDirection: 'row', alignItems: 'baseline', gap: 8, marginBottom: 12 },
@@ -296,7 +295,7 @@ const styles = StyleSheet.create({
     fontSize: 26,
     color: couleurs.encre,
   },
-  barre: { height: 10, borderRadius: 5, overflow: 'hidden', backgroundColor: couleurs.corailDoux },
+  barre: { height: 10, borderRadius: 5, overflow: 'hidden', backgroundColor: couleurs.trait },
   remplissage: { height: '100%', borderRadius: 5, backgroundColor: couleurs.corail },
   texteProgression: {
     marginTop: 10,

@@ -31,7 +31,7 @@ export default function Galerie() {
               accessibilityRole="button"
               accessibilityLabel="Créer une fiche"
             >
-              <Plus size={18} color={couleurs.corail} strokeWidth={2.5} />
+              <Plus size={18} color={couleurs.surface} strokeWidth={2.5} />
               <Text style={styles.texteNouvelle}>Nouvelle</Text>
             </Pressable>
           </Link>
@@ -81,7 +81,8 @@ const styles = StyleSheet.create({
   },
   titre: {
     fontFamily: polices.titre,
-    fontSize: 39,
+    fontSize: 52,
+    lineHeight: 52,
     color: couleurs.encre,
     marginBottom: 6,
   },
@@ -99,19 +100,10 @@ const styles = StyleSheet.create({
     minHeight: 40,
     paddingHorizontal: 14,
     borderRadius: 6,
-    backgroundColor: couleurs.corailDoux,
+    backgroundColor: couleurs.encre,
   },
-  texteNouvelle: { fontFamily: polices.texteGras, fontSize: 14, color: couleurs.encre },
+  texteNouvelle: { fontFamily: polices.texteGras, fontSize: 14, color: couleurs.surface },
   vide: { fontFamily: polices.texte, fontSize: 15, color: couleurs.encre2 },
-  bientot: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 12,
-    padding: 16,
-    borderRadius: 10,
-    borderWidth: 1,
-    borderStyle: 'dashed',
-    borderColor: couleurs.trait,
-  },
+  bientot: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 8 },
   texteBientot: { flex: 1, fontFamily: polices.texte, fontSize: 14, color: couleurs.encre2 },
 });

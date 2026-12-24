@@ -22,11 +22,9 @@ export function CarteProfil({ profil, surNiveau }: Props) {
   return (
     <View style={styles.entete}>
       <View style={styles.ligne}>
-        {/* La photo dans un anneau ; l'emblème du rang posé dessus, comme un badge. */}
+        {/* La photo et l'emblème du rang posé dessus, comme un badge. */}
         <View>
-          <View style={styles.anneau}>
-            <Avatar pseudo={profil.pseudo} url={profil.avatarUrl} taille={84} />
-          </View>
+          <Avatar pseudo={profil.pseudo} url={profil.avatarUrl} taille={88} />
           <View
             style={styles.embleme}
             accessible
@@ -53,7 +51,7 @@ export function CarteProfil({ profil, surNiveau }: Props) {
           </Text>
           {profil.role === 'DIRECTEUR' && (
             <View style={styles.badge}>
-              <BadgeCheck size={14} color={couleurs.succes} strokeWidth={2.2} />
+              <BadgeCheck size={14} color={couleurs.encre} strokeWidth={2.2} />
               <Text style={styles.texteBadge}>Directeur</Text>
             </View>
           )}
@@ -68,7 +66,7 @@ export function CarteProfil({ profil, surNiveau }: Props) {
             accessibilityLabel={`${niveau}. Comment gagner de l’XP`}
           >
             <Text style={styles.niveau}>{niveau}</Text>
-            <Info size={15} color={couleurs.encre3} strokeWidth={2} />
+            <Info size={15} color={couleurs.surEncre} strokeWidth={2} />
           </Pressable>
         ) : (
           <Text style={styles.niveau}>{niveau}</Text>
@@ -96,27 +94,25 @@ function Compteur({ valeur, libelle }: { valeur: number; libelle: string }) {
 }
 
 const styles = StyleSheet.create({
-  entete: { gap: 14, paddingTop: 4 },
-  ligne: { flexDirection: 'row', alignItems: 'center', gap: 18 },
-  // Un fin cercle corail, séparé de la photo par un liseré couleur papier.
-  anneau: {
-    padding: 3,
-    borderRadius: 50,
-    borderWidth: 2.5,
-    borderColor: couleurs.corail,
+  entete: {
+    gap: 14,
+    // Bandeau bord à bord : on annule la marge de la page. Les insignes brillent sur l'encre.
+    marginHorizontal: -20,
+    marginTop: -20,
+    paddingHorizontal: 20,
+    paddingTop: 20,
+    paddingBottom: 22,
+    backgroundColor: couleurs.encre,
   },
+  ligne: { flexDirection: 'row', alignItems: 'center', gap: 18 },
   embleme: { position: 'absolute', right: -12, bottom: -8 },
   compteurs: { flex: 1, flexDirection: 'row', justifyContent: 'space-around' },
   compteur: { alignItems: 'center', gap: 1, paddingHorizontal: 2 },
-  valeur: { fontFamily: polices.titre, fontSize: 29, color: couleurs.encre },
-  libelle: { fontFamily: polices.texte, fontSize: 13, color: couleurs.encre2 },
+  valeur: { fontFamily: polices.titre, fontSize: 36, lineHeight: 36, color: couleurs.surface },
+  libelle: { fontFamily: polices.texte, fontSize: 13, color: couleurs.surEncre },
   identite: { gap: 4 },
   lignePseudo: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 8 },
-  pseudo: {
-    fontFamily: polices.titre,
-    fontSize: 29,
-    color: couleurs.encre,
-  },
+  pseudo: { fontFamily: polices.titre, fontSize: 44, lineHeight: 46, color: couleurs.surface },
   badge: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -124,23 +120,17 @@ const styles = StyleSheet.create({
     paddingHorizontal: 8,
     paddingVertical: 3,
     borderRadius: 4,
-    backgroundColor: couleurs.sapinDoux,
+    backgroundColor: couleurs.jaune,
   },
-  texteBadge: { fontFamily: polices.texteGras, fontSize: 12, color: couleurs.succes },
+  texteBadge: { fontFamily: polices.texteGras, fontSize: 13, color: couleurs.encre },
   ligneNiveau: { flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start' },
-  niveau: {
-    fontFamily: polices.texteGras,
-    fontSize: 12,
-    letterSpacing: 1,
-    textTransform: 'uppercase',
-    color: couleurs.corail,
-  },
+  niveau: { fontFamily: polices.texteGras, fontSize: 15, color: couleurs.jaune },
   bio: {
     marginTop: 4,
     fontFamily: polices.texte,
     fontSize: 15,
     lineHeight: 21,
-    color: couleurs.encre,
+    color: couleurs.surface,
   },
-  depuis: { marginTop: 2, fontFamily: polices.texte, fontSize: 13, color: couleurs.encre3 },
+  depuis: { marginTop: 2, fontFamily: polices.texte, fontSize: 13, color: couleurs.surEncre },
 });
