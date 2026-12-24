@@ -161,8 +161,7 @@ const styles = StyleSheet.create({
   icone: { width: 64, height: 64, borderRadius: 14 },
   titre: {
     fontFamily: polices.titre,
-    fontSize: 21,
-    letterSpacing: -0.4,
+    fontSize: 27,
     textAlign: 'center',
     color: couleurs.encre,
   },

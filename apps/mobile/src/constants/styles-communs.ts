@@ -5,9 +5,8 @@ import { couleurs, polices } from './theme';
 export const texte = StyleSheet.create({
   titre: {
     fontFamily: polices.titre,
-    fontSize: 32,
-    lineHeight: 36,
-    letterSpacing: -1,
+    fontSize: 42,
+    lineHeight: 42,
     color: couleurs.encre,
   },
   intro: { fontFamily: polices.texte, fontSize: 16, lineHeight: 23, color: couleurs.encre2 },

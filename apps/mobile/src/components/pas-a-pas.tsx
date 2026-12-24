@@ -58,12 +58,12 @@ function Pas({ icone: Icone, libelle, inactif, onPress }: PropsPas) {
 
 const styles = StyleSheet.create({
   ligne: { flexDirection: 'row', alignItems: 'center', gap: 6 },
-  libelle: { flex: 1, fontFamily: polices.texteMoyen, fontSize: 16, color: couleurs.encre },
+  libelle: { flex: 1, fontFamily: polices.titre, fontSize: 30, color: couleurs.encre },
   valeur: {
     minWidth: 40,
     textAlign: 'center',
-    fontFamily: polices.texteGras,
-    fontSize: 19,
+    fontFamily: polices.titre,
+    fontSize: 40,
     color: couleurs.encre,
   },
   pas: {

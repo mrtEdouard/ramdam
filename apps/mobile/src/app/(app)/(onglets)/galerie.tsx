@@ -81,16 +81,14 @@ const styles = StyleSheet.create({
   },
   titre: {
     fontFamily: polices.titre,
-    fontSize: 30,
-    letterSpacing: -1,
+    fontSize: 39,
     color: couleurs.encre,
     marginBottom: 6,
   },
   enteteSection: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   titreSection: {
     fontFamily: polices.titre,
-    fontSize: 21,
-    letterSpacing: -0.6,
+    fontSize: 27,
     color: couleurs.encre,
   },
   espace: { marginTop: 16 },

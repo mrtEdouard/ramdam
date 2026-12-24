@@ -1,21 +1,15 @@
 import { useEffect, useRef, useState } from 'react';
-import { StyleSheet, Text, Vibration, View } from 'react-native';
-import { Bouton } from '@/components/bouton';
-import { Puce } from '@/components/puce';
+import { Pressable, StyleSheet, Text, Vibration, View } from 'react-native';
 import { couleurs, polices } from '@/constants/theme';
 import { horloge, secondesRestantes, type EtatMinuteur } from '@/lib/partie';
 
 type Props = {
   etat: EtatMinuteur;
   changer: (etat: EtatMinuteur) => void;
-  // Durée prévue par la fiche, proposée avec les durées courantes.
-  dureeFiche: number;
 };
 
-const durees = [2, 5, 10, 15, 20];
-const libelleDuree = (minutes: number) => `${minutes} min`;
-
-export function Minuteur({ etat, changer, dureeFiche }: Props) {
+// Le rond central du terrain : un appui lance ou arrête le temps.
+export function Minuteur({ etat, changer }: Props) {
   const [maintenant, setMaintenant] = useState(() => Date.now());
   const enMarche = etat.finLe !== null;
   // « maintenant » peut dater d'avant le départ : le temps restant ne dépasse jamais celui de départ.
@@ -52,72 +46,61 @@ export function Minuteur({ etat, changer, dureeFiche }: Props) {
     changer({ restant: total, finLe: enMarche ? Date.now() + total * 1000 : null });
   }
 
-  const choix = [...new Set([...durees, dureeFiche])].sort((a, b) => a - b);
-
+  const temps = horloge(restant);
   return (
-    <View style={styles.bloc}>
-      <View style={[styles.cadran, fini && styles.cadranFini]}>
-        <Text
-          style={[styles.temps, fini && styles.tempsFini]}
-          accessibilityRole="timer"
-          accessibilityLabel={`Temps restant : ${horloge(restant)}`}
-        >
-          {horloge(restant)}
+    <View style={[styles.rond, fini && styles.rondFini]}>
+      <Pressable
+        onPress={basculer}
+        disabled={fini}
+        style={styles.cadran}
+        accessibilityRole="button"
+        accessibilityLabel={`${temps} restantes. ${enMarche ? 'Pause' : 'Démarrer'}`}
+      >
+        <Text style={[styles.temps, temps.length > 5 && styles.tempsLong, fini && styles.clair]}>
+          {temps}
         </Text>
-        {fini && (
-          <Text style={styles.message} accessibilityLiveRegion="assertive">
-            C’est fini !
-          </Text>
-        )}
-      </View>
-      <View style={styles.boutons}>
-        {!fini && (
-          <View style={styles.bouton}>
-            <Bouton titre={enMarche ? 'Pause' : 'Démarrer'} onPress={basculer} />
-          </View>
-        )}
-        <View style={styles.bouton}>
-          <Bouton titre="+ 1 min" variante="secondaire" onPress={ajouterUneMinute} />
-        </View>
-      </View>
-      {!enMarche && (
-        <View style={styles.choix}>
-          {choix.map((minutes) => (
-            <Puce
-              key={minutes}
-              libelle={libelleDuree(minutes)}
-              choisie={restant === minutes * 60}
-              onPress={() => changer({ restant: minutes * 60, finLe: null })}
-            />
-          ))}
-        </View>
-      )}
+        <Text
+          style={[styles.action, fini && styles.clair]}
+          accessibilityLiveRegion={fini ? 'assertive' : 'none'}
+        >
+          {fini ? 'C’est fini !' : enMarche ? 'Pause' : 'Démarrer'}
+        </Text>
+      </Pressable>
+      <Pressable
+        onPress={ajouterUneMinute}
+        style={styles.plus}
+        accessibilityRole="button"
+        accessibilityLabel="Ajouter une minute"
+      >
+        <Text style={[styles.textePlus, fini && styles.clair]}>+ 1 min</Text>
+      </Pressable>
     </View>
   );
 }
 
+export const TAILLE_ROND = 176;
+
 const styles = StyleSheet.create({
-  bloc: { gap: 14 },
-  cadran: {
+  rond: {
+    width: TAILLE_ROND,
+    height: TAILLE_ROND,
+    borderRadius: TAILLE_ROND / 2,
     alignItems: 'center',
-    paddingVertical: 22,
-    borderRadius: 10,
-    borderWidth: 1,
-    borderColor: couleurs.trait,
+    justifyContent: 'center',
     backgroundColor: couleurs.surface,
   },
-  cadranFini: { borderColor: couleurs.corail, backgroundColor: couleurs.corail },
+  rondFini: { backgroundColor: couleurs.encre },
+  cadran: { alignItems: 'center', paddingTop: 22, paddingHorizontal: 12 },
   temps: {
     fontFamily: polices.titre,
-    fontSize: 64,
-    lineHeight: 72,
-    letterSpacing: -2,
+    fontSize: 72,
+    lineHeight: 66,
     fontVariant: ['tabular-nums'],
     color: couleurs.encre,
   },
-  tempsFini: { color: couleurs.surface },
-  message: { fontFamily: polices.texteGras, fontSize: 20, color: couleurs.surface },
-  boutons: { flexDirection: 'row', gap: 10 },
-  bouton: { flex: 1 },
-  choix: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
+  tempsLong: { fontSize: 54, lineHeight: 66 },
+  action: { fontFamily: polices.texteGras, fontSize: 16, color: couleurs.encre },
+  clair: { color: couleurs.surface },
+  plus: { minHeight: 44, justifyContent: 'center', paddingHorizontal: 16 },
+  textePlus: { fontFamily: polices.texteMoyen, fontSize: 14, color: couleurs.encre2 },
 });

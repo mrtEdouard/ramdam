@@ -123,8 +123,7 @@ const styles = StyleSheet.create({
   titreSection: {
     marginTop: 8,
     fontFamily: polices.titre,
-    fontSize: 21,
-    letterSpacing: -0.6,
+    fontSize: 27,
     color: couleurs.encre,
   },
   vide: { fontFamily: polices.texte, fontSize: 15, color: couleurs.encre2 },

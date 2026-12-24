@@ -6,7 +6,7 @@ import type { EtatMinuteur } from '@/lib/partie';
 
 function MinuteurDeTest() {
   const [etat, setEtat] = useState<EtatMinuteur>({ restant: 120, finLe: null });
-  return <Minuteur etat={etat} changer={setEtat} dureeFiche={45} />;
+  return <Minuteur etat={etat} changer={setEtat} />;
 }
 
 const avancer = (ms: number) =>

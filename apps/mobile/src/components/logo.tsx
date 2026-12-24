@@ -18,5 +18,5 @@ export function Logo() {
 
 const styles = StyleSheet.create({
   ligne: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  mot: { fontFamily: polices.titre, fontSize: 28, letterSpacing: -1, color: couleurs.encre },
+  mot: { fontFamily: polices.logo, fontSize: 28, letterSpacing: -1, color: couleurs.encre },
 });
