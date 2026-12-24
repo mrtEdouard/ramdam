@@ -61,9 +61,8 @@ const styles = StyleSheet.create({
   titre: {
     marginTop: 36,
     fontFamily: polices.titre,
-    fontSize: 40,
-    lineHeight: 42,
-    letterSpacing: -1.4,
+    fontSize: 52,
+    lineHeight: 52,
     color: couleurs.encre,
   },
   intro: { fontFamily: polices.texte, fontSize: 16, lineHeight: 23, color: couleurs.encre2 },

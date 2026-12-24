@@ -155,7 +155,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: couleurs.corail,
   },
-  jour: { fontFamily: polices.titre, fontSize: 24, lineHeight: 26, color: couleurs.corail },
+  jour: { fontFamily: polices.titre, fontSize: 31, lineHeight: 31, color: couleurs.corail },
   mois: {
     fontFamily: polices.texteGras,
     fontSize: 11,
@@ -177,7 +177,7 @@ const styles = StyleSheet.create({
   },
   texteTampon: {
     fontFamily: polices.titre,
-    fontSize: 20,
+    fontSize: 26,
     textTransform: 'uppercase',
     letterSpacing: 1,
     color: couleurs.erreur,
@@ -197,9 +197,8 @@ const styles = StyleSheet.create({
   },
   intitule: {
     fontFamily: polices.titre,
-    fontSize: 20,
-    lineHeight: 24,
-    letterSpacing: -0.4,
+    fontSize: 26,
+    lineHeight: 26,
     color: couleurs.encre,
   },
   structure: { fontFamily: polices.texteMoyen, fontSize: 14, color: couleurs.encre2 },

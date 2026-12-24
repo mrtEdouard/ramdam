@@ -306,9 +306,8 @@ const styles = StyleSheet.create({
   structure: { fontFamily: polices.texteGras, fontSize: 14, color: couleurs.sapin },
   titre: {
     fontFamily: polices.titre,
-    fontSize: 28,
-    lineHeight: 32,
-    letterSpacing: -0.8,
+    fontSize: 36,
+    lineHeight: 36,
     color: couleurs.encre,
   },
   directeur: { flexDirection: 'row', alignItems: 'center', gap: 6 },
@@ -325,8 +324,7 @@ const styles = StyleSheet.create({
   texteInfo: { flex: 1, fontFamily: polices.texte, fontSize: 15, color: couleurs.encre },
   titreSection: {
     fontFamily: polices.titre,
-    fontSize: 19,
-    letterSpacing: -0.4,
+    fontSize: 25,
     color: couleurs.encre,
   },
   texte: { fontFamily: polices.texte, fontSize: 16, lineHeight: 24, color: couleurs.encre },

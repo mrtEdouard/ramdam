@@ -53,7 +53,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     backgroundColor: couleurs.surface,
   },
-  jour: { fontFamily: polices.titre, fontSize: 22, lineHeight: 24, color: couleurs.encre },
+  jour: { fontFamily: polices.titre, fontSize: 29, lineHeight: 29, color: couleurs.encre },
   mois: { fontFamily: polices.texteGras, fontSize: 12, color: couleurs.encre2 },
   textes: { flex: 1, gap: 2 },
   vignette: { width: 64, height: 58, borderRadius: 4, backgroundColor: couleurs.trait },

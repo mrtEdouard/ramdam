@@ -217,8 +217,7 @@ const styles = StyleSheet.create({
   section: { gap: 12, paddingTop: 18, borderTopWidth: 1, borderColor: couleurs.trait },
   titre: {
     fontFamily: polices.titre,
-    fontSize: 19,
-    letterSpacing: -0.4,
+    fontSize: 25,
     color: couleurs.encre,
   },
   bandeauReponse: {

@@ -17,7 +17,7 @@ import { BoutonSignaler } from '@/components/bouton-signaler';
 import { Bouton } from '@/components/bouton';
 import { Commentaires } from '@/components/commentaires';
 import { MessageErreur } from '@/components/message-erreur';
-import { couleurs, polices } from '@/constants/theme';
+import { aplatsTypes, couleurs, polices } from '@/constants/theme';
 import { useToast } from '@/components/toast';
 import { useRequete } from '@/hooks/use-requete';
 import { appeler, ErreurApi } from '@/lib/api';
@@ -128,6 +128,7 @@ export default function DetailFiche() {
     }
   }
 
+  const aplat = aplatsTypes[fiche.type];
   const participants =
     fiche.nbParticipantsMin && fiche.nbParticipantsMax
       ? `${fiche.nbParticipantsMin} à ${fiche.nbParticipantsMax}`
@@ -146,18 +147,20 @@ export default function DetailFiche() {
         transition={150}
       />
 
-      <View style={styles.contenu}>
+      <View style={[styles.bandeau, { backgroundColor: aplat.fond }]}>
         <View style={styles.ligneType}>
-          <Text style={styles.type}>{libelleType(fiche)}</Text>
+          <Text style={[styles.type, { color: aplat.texte }]}>{libelleType(fiche)}</Text>
           {fiche.statut === 'BROUILLON' && <Text style={styles.brouillon}>Brouillon</Text>}
           {fiche.statut === 'MASQUEE' && (
             <Text style={styles.masquee}>Masquée par la modération</Text>
           )}
         </View>
-        <Text style={styles.titre} accessibilityRole="header">
+        <Text style={[styles.titre, { color: aplat.texte }]} accessibilityRole="header">
           {fiche.titre}
         </Text>
+      </View>
 
+      <View style={styles.contenu}>
         <View style={styles.auteur}>
           {/* Le pseudo de l'auteur mène à son profil public. */}
           <Link href={{ pathname: '/profils/[pseudo]', params: { pseudo: fiche.auteur } }} asChild>
@@ -399,13 +402,13 @@ const styles = StyleSheet.create({
     backgroundColor: couleurs.fond,
   },
   page: { width: '100%', maxWidth: 720, alignSelf: 'center', paddingBottom: 40 },
-  image: { height: 260, backgroundColor: couleurs.trait },
+  image: { height: 220, backgroundColor: couleurs.trait },
+  bandeau: { gap: 6, paddingHorizontal: 20, paddingTop: 14, paddingBottom: 18 },
   contenu: { gap: 18, padding: 20 },
   ligneType: { flexDirection: 'row', alignItems: 'center', gap: 10, flexWrap: 'wrap' },
   type: {
     fontFamily: polices.texteGras,
-    fontSize: 13,
-    color: couleurs.sapin,
+    fontSize: 15,
   },
   brouillon: {
     paddingHorizontal: 10,
@@ -428,14 +431,7 @@ const styles = StyleSheet.create({
     fontSize: 12,
     color: couleurs.erreur,
   },
-  titre: {
-    marginTop: -8,
-    fontFamily: polices.titre,
-    fontSize: 30,
-    lineHeight: 34,
-    letterSpacing: -1,
-    color: couleurs.encre,
-  },
+  titre: { fontFamily: polices.titre, fontSize: 54, lineHeight: 50 },
   auteur: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   pseudo: { fontFamily: polices.texteGras, fontSize: 15, color: couleurs.encre },
   date: { fontFamily: polices.texte, fontSize: 14, color: couleurs.encre2 },
@@ -470,8 +466,7 @@ const styles = StyleSheet.create({
   section: { gap: 6 },
   titreSection: {
     fontFamily: polices.titre,
-    fontSize: 19,
-    letterSpacing: -0.4,
+    fontSize: 25,
     color: couleurs.encre,
   },
   texte: { fontFamily: polices.texte, fontSize: 16, lineHeight: 24, color: couleurs.encre },

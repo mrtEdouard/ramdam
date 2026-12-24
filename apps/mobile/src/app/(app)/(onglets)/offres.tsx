@@ -316,7 +316,7 @@ const styles = StyleSheet.create({
   },
   entete: { gap: 12, paddingTop: 12, marginBottom: 16 },
   ligneTitre: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  titre: { fontFamily: polices.titre, fontSize: 30, letterSpacing: -1, color: couleurs.encre },
+  titre: { fontFamily: polices.titre, fontSize: 39, color: couleurs.encre },
   publier: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -367,8 +367,7 @@ const styles = StyleSheet.create({
   enteteFenetre: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   titreFenetre: {
     fontFamily: polices.titre,
-    fontSize: 22,
-    letterSpacing: -0.5,
+    fontSize: 29,
     color: couleurs.encre,
   },
   horsMarge: { marginHorizontal: -MARGE },

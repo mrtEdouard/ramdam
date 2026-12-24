@@ -176,7 +176,7 @@ const styles = StyleSheet.create({
     paddingBottom: 32,
   },
   entete: { gap: 14, paddingTop: 12, marginBottom: 4 },
-  titre: { fontFamily: polices.titre, fontSize: 30, letterSpacing: -1, color: couleurs.encre },
+  titre: { fontFamily: polices.titre, fontSize: 39, color: couleurs.encre },
   horsMarge: { marginHorizontal: -MARGE },
   puces: { gap: 8, paddingHorizontal: MARGE },
   total: { fontFamily: polices.texteMoyen, fontSize: 14, color: couleurs.encre2 },

@@ -1,25 +1,54 @@
-// Charte graphique de Ramdam : l'esprit d'un carnet de colo (papier, encre, tampon),
-// plutôt que le duo bleu nuit + corail et les cartes très arrondies des interfaces génériques.
+import type { TypeFiche } from '@ramdam/shared';
+
+// Charte graphique de Ramdam : le terrain de jeu. Fond blanc, aplats francs comme les chasubles
+// et les lignes peintes au sol, titres étroits et très gras comme sur un maillot.
 export const couleurs = {
-  corail: '#E0452A', // rouge tomate, plus franc ; réservé aux actions principales
-  corailDoux: '#F6E1D3',
-  sapin: '#2E5E4A', // second ton, pour les types d'activité et les étiquettes
-  sapinDoux: '#DDE8E0',
-  encre: '#1E1A16', // noir chaud, comme une encre de stylo
-  encre2: '#5B544C',
-  encre3: '#8E867B',
-  fond: '#F3EEE4', // papier
-  surface: '#FFFCF6',
-  trait: '#E0D7C8',
+  corail: '#E0452A', // la couleur du logo ; réservée aux actions principales
+  corailDoux: '#FFE3DB',
+  sapin: '#1E7A45',
+  sapinDoux: '#D9F0E1',
+  encre: '#1C1A33', // l'encre du logo
+  encre2: '#55536B',
+  encre3: '#7B798F',
+  fond: '#FFFFFF',
+  surface: '#FFFFFF',
+  trait: '#D8D7E0',
   erreur: '#C8321E',
   erreurDoux: '#FDECEA',
   // Vert assombri pour garder un contraste de 4,5:1 sur le fond (RGAA).
   succes: '#167A5F',
 } as const;
 
+// Un aplat et la couleur de texte qui se lit dessus (contraste d'au moins 4,5:1, RGAA).
+export type Aplat = { fond: string; texte: string };
+
+// Une couleur par type d'activité : on reconnaît une veillée ou un grand jeu avant de lire.
+// Le type est toujours écrit aussi : la couleur n'est jamais la seule information.
+export const aplatsTypes: Record<TypeFiche, Aplat> = {
+  JEU: { fond: '#FFC629', texte: '#1C1A33' },
+  GRAND_JEU: { fond: '#1E7A45', texte: '#FFFFFF' },
+  VEILLEE: { fond: '#1C1A33', texte: '#FFFFFF' },
+  MANUEL: { fond: '#F49AC1', texte: '#1C1A33' },
+  SPORTIF: { fond: '#1F55B5', texte: '#FFFFFF' },
+  AUTRE: { fond: '#F58A2C', texte: '#1C1A33' },
+};
+
+// Les chasubles, dans l'ordre de nomsEquipes (lib/partie.ts).
+export const aplatsEquipes: Aplat[] = [
+  { fond: '#C8321E', texte: '#FFFFFF' },
+  { fond: '#1F55B5', texte: '#FFFFFF' },
+  { fond: '#1E7A45', texte: '#FFFFFF' },
+  { fond: '#FFC629', texte: '#1C1A33' },
+  { fond: '#6B3FA0', texte: '#FFFFFF' },
+  { fond: '#F58A2C', texte: '#1C1A33' },
+  { fond: '#F49AC1', texte: '#1C1A33' },
+  { fond: '#C9C8D4', texte: '#1C1A33' },
+];
+
 // Noms des polices chargées dans app/_layout.tsx.
 export const polices = {
-  titre: 'BricolageGrotesque_800ExtraBold',
+  logo: 'BricolageGrotesque_800ExtraBold',
+  titre: 'SofiaSansExtraCondensed_900Black',
   texte: 'DMSans_400Regular',
   texteMoyen: 'DMSans_500Medium',
   texteGras: 'DMSans_700Bold',

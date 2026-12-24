@@ -260,6 +260,6 @@ const styles = StyleSheet.create({
     borderTopWidth: 1,
     borderTopColor: couleurs.trait,
   },
-  titreZone: { fontFamily: polices.titre, fontSize: 19, color: couleurs.erreur },
+  titreZone: { fontFamily: polices.titre, fontSize: 25, color: couleurs.erreur },
   explication: { fontFamily: polices.texte, fontSize: 14, lineHeight: 20, color: couleurs.encre2 },
 });

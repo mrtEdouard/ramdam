@@ -189,7 +189,7 @@ const styles = StyleSheet.create({
     color: couleurs.sapin,
   },
   nombre: { fontFamily: polices.texteGras, fontSize: 13, color: couleurs.erreur },
-  titre: { fontFamily: polices.titre, fontSize: 19, letterSpacing: -0.3, color: couleurs.encre },
+  titre: { fontFamily: polices.titre, fontSize: 25, color: couleurs.encre },
   auteur: { fontFamily: polices.texteMoyen, fontSize: 14, color: couleurs.encre2 },
   extrait: {
     fontFamily: polices.texte,

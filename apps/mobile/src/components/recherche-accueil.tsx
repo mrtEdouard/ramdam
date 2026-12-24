@@ -24,7 +24,7 @@ import {
 import Animated, { FadeIn, FadeOut } from 'react-native-reanimated';
 import { LigneFiche } from '@/components/ligne-fiche';
 import { MessageErreur } from '@/components/message-erreur';
-import { couleurs, polices } from '@/constants/theme';
+import { aplatsTypes, couleurs, polices } from '@/constants/theme';
 import { ErreurApi, lire } from '@/lib/api';
 import { lireRecherche } from '@/lib/recherche';
 import { useSession } from '@/session/session-context';
@@ -154,17 +154,19 @@ export function RechercheAccueil({ changerActif }: Props) {
               key={t}
               // Un second appui sur la catégorie choisie la retire.
               onPress={() => setType(choisie ? undefined : t)}
-              style={[styles.categorie, choisie && styles.categorieChoisie]}
+              style={[
+                styles.categorie,
+                { backgroundColor: aplatsTypes[t].fond, borderColor: aplatsTypes[t].fond },
+                choisie && styles.categorieChoisie,
+              ]}
               accessibilityRole="button"
               accessibilityState={{ selected: choisie }}
               accessibilityLabel={`Filtrer : ${libelle.toLowerCase()}`}
             >
-              <Icone
-                size={18}
-                color={choisie ? couleurs.surface : couleurs.corail}
-                strokeWidth={2}
-              />
-              <Text style={[styles.texteCategorie, choisie && styles.texteChoisi]}>{libelle}</Text>
+              <Icone size={18} color={aplatsTypes[t].texte} strokeWidth={2} />
+              <Text style={[styles.texteCategorie, { color: aplatsTypes[t].texte }]}>
+                {libelle}
+              </Text>
             </Pressable>
           );
         })}
@@ -258,14 +260,14 @@ const styles = StyleSheet.create({
     gap: 8,
     minHeight: 40,
     paddingHorizontal: 14,
-    borderRadius: 6,
-    borderWidth: 1,
+    borderRadius: 4,
+    borderWidth: 3,
     borderColor: couleurs.trait,
     backgroundColor: couleurs.surface,
   },
-  categorieChoisie: { borderColor: couleurs.encre, backgroundColor: couleurs.encre },
-  texteCategorie: { fontFamily: polices.texteMoyen, fontSize: 14, color: couleurs.encre },
-  texteChoisi: { color: couleurs.surface },
+  // Filtre actif : un gros contour, l'aplat garde sa couleur.
+  categorieChoisie: { borderColor: couleurs.corail },
+  texteCategorie: { fontFamily: polices.texteGras, fontSize: 14, color: couleurs.encre },
   enteteResultats: {
     flexDirection: 'row',
     alignItems: 'center',

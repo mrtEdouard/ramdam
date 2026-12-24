@@ -170,7 +170,7 @@ const styles = StyleSheet.create({
     backgroundColor: couleurs.fond,
   },
   entete: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  titre: { fontFamily: polices.titre, fontSize: 22, letterSpacing: -0.5, color: couleurs.encre },
+  titre: { fontFamily: polices.titre, fontSize: 29, color: couleurs.encre },
   question: { fontFamily: polices.texteMoyen, fontSize: 15, color: couleurs.encre2 },
   motif: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 44 },
   rond: {

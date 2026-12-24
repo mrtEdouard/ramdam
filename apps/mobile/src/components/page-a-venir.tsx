@@ -35,8 +35,7 @@ const styles = StyleSheet.create({
   pastille: { marginBottom: 6, alignItems: 'center' },
   titre: {
     fontFamily: polices.titre,
-    fontSize: 24,
-    letterSpacing: -0.6,
+    fontSize: 31,
     color: couleurs.encre,
     textAlign: 'center',
   },

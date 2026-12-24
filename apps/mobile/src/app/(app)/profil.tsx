@@ -293,8 +293,7 @@ const styles = StyleSheet.create({
   numeroNiveau: { fontFamily: polices.texteGras, fontSize: 14, color: couleurs.corail },
   nomNiveau: {
     fontFamily: polices.titre,
-    fontSize: 20,
-    letterSpacing: -0.4,
+    fontSize: 26,
     color: couleurs.encre,
   },
   barre: { height: 10, borderRadius: 5, overflow: 'hidden', backgroundColor: couleurs.corailDoux },
@@ -323,8 +322,7 @@ const styles = StyleSheet.create({
   titreHistorique: {
     marginBottom: 8,
     fontFamily: polices.titre,
-    fontSize: 18,
-    letterSpacing: -0.3,
+    fontSize: 23,
     color: couleurs.encre,
   },
   ligneHistorique: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 6 },
@@ -359,8 +357,7 @@ const styles = StyleSheet.create({
   },
   titreBareme: {
     fontFamily: polices.titre,
-    fontSize: 18,
-    letterSpacing: -0.3,
+    fontSize: 23,
     color: couleurs.encre,
   },
   ligneGain: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 9 },

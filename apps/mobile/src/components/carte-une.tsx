@@ -1,19 +1,20 @@
 import { libelleType, type FicheResume } from '@ramdam/shared';
 import { Image } from 'expo-image';
 import { Link } from 'expo-router';
-import { Clock, Heart, Smile } from 'lucide-react-native';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { Avatar } from '@/components/avatar';
-import { couleurs, polices } from '@/constants/theme';
+import { aplatsTypes, couleurs, polices } from '@/constants/theme';
+import { duree } from '@/lib/format';
 import { imageDeFiche } from '@/lib/images';
-import { depuis, duree } from '@/lib/format';
 
-// Grande carte « À la une » : la photo en pleine largeur, les informations dans un encart blanc.
+// « À la une » : comme une affiche, d'un bord à l'autre de l'écran.
+// La photo en haut, puis le titre en très grand sur l'aplat du type d'activité.
 export function CarteUne({ fiche }: { fiche: FicheResume }) {
+  const { fond, texte } = aplatsTypes[fiche.type];
   return (
     <Link href={{ pathname: '/fiches/[id]', params: { id: fiche.id } }} asChild>
       <Pressable
-        style={styles.carte}
+        // Link asChild n'accepte pas une liste de styles sur le web : on les fusionne.
+        style={{ ...styles.affiche, backgroundColor: fond }}
         accessibilityLabel={`À la une : ${fiche.titre}, ${libelleType(fiche)}, par ${fiche.auteur}, ${fiche.aimes} j'aime`}
       >
         <Image
@@ -22,41 +23,16 @@ export function CarteUne({ fiche }: { fiche: FicheResume }) {
           contentFit="cover"
           transition={150}
         />
-        <View style={styles.encart}>
-          <Text style={styles.type}>{libelleType(fiche)}</Text>
-          <Text style={styles.titre} numberOfLines={2}>
+        <View style={styles.textes}>
+          <Text style={[styles.info, { color: texte }]}>
+            {libelleType(fiche)}, l’activité la plus aimée de la semaine
+          </Text>
+          <Text style={[styles.titre, { color: texte }]} numberOfLines={3}>
             {fiche.titre}
           </Text>
-          <View style={styles.ligne}>
-            <View style={styles.info}>
-              <Smile size={15} color={couleurs.encre2} strokeWidth={1.75} />
-              <Text style={styles.texteInfo}>
-                {fiche.ageMin}–{fiche.ageMax} ans
-              </Text>
-            </View>
-            <View style={styles.info}>
-              <Clock size={15} color={couleurs.encre2} strokeWidth={1.75} />
-              <Text style={styles.texteInfo}>{duree(fiche.dureeMinutes)}</Text>
-            </View>
-            {fiche.aimes > 0 && (
-              <View style={styles.info}>
-                <Heart
-                  size={15}
-                  color={couleurs.corail}
-                  fill={couleurs.corail}
-                  strokeWidth={1.75}
-                />
-                <Text style={styles.texteInfo}>{fiche.aimes}</Text>
-              </View>
-            )}
-          </View>
-          <View style={styles.auteur}>
-            <Avatar pseudo={fiche.auteur} url={fiche.auteurAvatar} taille={22} />
-            <Text style={styles.texteInfo} numberOfLines={1}>
-              {fiche.auteur}
-              {fiche.publieeLe && ` · ${depuis(new Date(fiche.publieeLe))}`}
-            </Text>
-          </View>
+          <Text style={[styles.info, { color: texte }]}>
+            {fiche.ageMin}–{fiche.ageMax} ans · {duree(fiche.dureeMinutes)} · par {fiche.auteur}
+          </Text>
         </View>
       </Pressable>
     </Link>
@@ -64,29 +40,10 @@ export function CarteUne({ fiche }: { fiche: FicheResume }) {
 }
 
 const styles = StyleSheet.create({
-  carte: { height: 300, borderRadius: 14, overflow: 'hidden', justifyContent: 'flex-end' },
-  image: { ...StyleSheet.absoluteFill, backgroundColor: couleurs.trait },
-  encart: {
-    margin: 10,
-    padding: 16,
-    gap: 4,
-    borderRadius: 10,
-    backgroundColor: couleurs.surface,
-  },
-  type: {
-    fontFamily: polices.texteGras,
-    fontSize: 12,
-    color: couleurs.sapin,
-  },
-  titre: {
-    fontFamily: polices.titre,
-    fontSize: 22,
-    lineHeight: 26,
-    letterSpacing: -0.5,
-    color: couleurs.encre,
-  },
-  ligne: { flexDirection: 'row', alignItems: 'center', gap: 14, marginTop: 6 },
-  info: { flexDirection: 'row', alignItems: 'center', gap: 5 },
-  auteur: { flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: 8 },
-  texteInfo: { fontFamily: polices.texte, fontSize: 14, color: couleurs.encre2 },
+  // Déborde de la marge de l'accueil jusqu'aux bords de l'écran.
+  affiche: { marginHorizontal: -20 },
+  image: { height: 190, backgroundColor: couleurs.trait },
+  textes: { gap: 6, paddingHorizontal: 20, paddingTop: 14, paddingBottom: 20 },
+  titre: { fontFamily: polices.titre, fontSize: 54, lineHeight: 50 },
+  info: { fontFamily: polices.texteMoyen, fontSize: 15, lineHeight: 21 },
 });

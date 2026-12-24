@@ -108,14 +108,13 @@ const styles = StyleSheet.create({
   embleme: { position: 'absolute', right: -12, bottom: -8 },
   compteurs: { flex: 1, flexDirection: 'row', justifyContent: 'space-around' },
   compteur: { alignItems: 'center', gap: 1, paddingHorizontal: 2 },
-  valeur: { fontFamily: polices.titre, fontSize: 22, letterSpacing: -0.5, color: couleurs.encre },
+  valeur: { fontFamily: polices.titre, fontSize: 29, color: couleurs.encre },
   libelle: { fontFamily: polices.texte, fontSize: 13, color: couleurs.encre2 },
   identite: { gap: 4 },
   lignePseudo: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 8 },
   pseudo: {
     fontFamily: polices.titre,
-    fontSize: 22,
-    letterSpacing: -0.5,
+    fontSize: 29,
     color: couleurs.encre,
   },
   badge: {

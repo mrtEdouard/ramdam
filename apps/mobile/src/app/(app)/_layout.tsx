@@ -1,4 +1,4 @@
-import { Stack } from 'expo-router';
+import { Stack, usePathname } from 'expo-router';
 import { StyleSheet, View } from 'react-native';
 import { BarreOnglets } from '@/components/barre-onglets';
 import { couleurs, polices } from '@/constants/theme';
@@ -8,6 +8,8 @@ import { useSession } from '@/session/session-context';
 // La barre de navigation est posée sous la pile d'écrans : elle reste visible partout.
 export default function LayoutApp() {
   const { session } = useSession();
+  // Pendant une activité, tout l'écran sert au jeu.
+  const enJeu = usePathname().endsWith('/lancer');
   const estDirecteur = session?.utilisateur.role === 'DIRECTEUR';
   const estAdmin = session?.utilisateur.role === 'ADMIN';
 
@@ -25,7 +27,7 @@ export default function LayoutApp() {
       >
         <Stack.Screen name="(onglets)" options={{ headerShown: false }} />
         <Stack.Screen name="fiches/[id]/index" options={{ title: 'Fiche' }} />
-        <Stack.Screen name="fiches/[id]/lancer" options={{ title: 'Lancer l’activité' }} />
+        <Stack.Screen name="fiches/[id]/lancer" options={{ headerShown: false }} />
         <Stack.Screen name="fiches/[id]/modifier" options={{ title: 'Modifier la fiche' }} />
         <Stack.Screen name="fiches/nouvelle" options={{ title: 'Nouvelle fiche' }} />
         <Stack.Screen name="offres/[id]/index" options={{ title: 'Offre' }} />
@@ -45,7 +47,7 @@ export default function LayoutApp() {
           <Stack.Screen name="moderation" options={{ title: 'Modération' }} />
         </Stack.Protected>
       </Stack>
-      <BarreOnglets />
+      {!enJeu && <BarreOnglets />}
     </View>
   );
 }
