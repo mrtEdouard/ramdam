@@ -1,6 +1,7 @@
 import type { ConnexionDto, InscriptionDto, Session } from '@ramdam/shared';
 import { createContext, use, useEffect, useState, type ReactNode } from 'react';
 import { envoyer, surSessionRefusee } from '@/lib/api';
+import { effacerJeu } from '@/lib/stockage-partie';
 import { effacerSession, enregistrerSession, lireSession } from './stockage-session';
 
 type ContexteSession = {
@@ -54,6 +55,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     connecter: async (dto) => ouvrir(await envoyer<Session>('/auth/connexion', dto)),
     deconnecter: async () => {
       await effacerSession();
+      await effacerJeu();
       setAvertissement(null);
       setSession(null);
     },

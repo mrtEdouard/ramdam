@@ -177,6 +177,17 @@ export class FichesController {
     return this.reactionsService.retirerDeLaMalle(id, utilisateur);
   }
 
+  // ---------- Activité animée ----------
+
+  // Appelée à la fin d'une activité lancée depuis la fiche (RG-30).
+  @Put(':id/animation')
+  animer(
+    @Param('id', IdentifiantPipe) id: string,
+    @UtilisateurConnecte() utilisateur: UtilisateurJwt,
+  ) {
+    return this.reactionsService.animer(id, utilisateur);
+  }
+
   // ---------- Commentaires et réponses ----------
 
   @Get(':id/commentaires')

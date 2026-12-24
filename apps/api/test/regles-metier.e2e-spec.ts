@@ -37,6 +37,29 @@ describe('Règles métier tenues par la base (e2e)', () => {
     expect(await xp(auteur)).toBe(52);
   });
 
+  it('animer une activité rapporte 10 XP, une fois par fiche et 3 fois par jour (RG-30)', async () => {
+    const animateur = await inscrire(app, 'ANIMATEUR');
+    const animer = async (id: string) =>
+      (await appeler(app).put(`/fiches/${id}/animation`).set(auth(animateur)).expect(200)).body
+        .xpGagne as number;
+
+    expect(await animer(ficheId)).toBe(10);
+    expect(await animer(ficheId)).toBe(0);
+
+    const gains: number[] = [];
+    for (let n = 0; n < 3; n++) {
+      const { body } = await appeler(app)
+        .post('/fiches')
+        .set(auth(auteur))
+        .send(ficheValide)
+        .expect(201);
+      gains.push(await animer(body.id as string));
+    }
+    // La 4e fiche de la journée est enregistrée, mais ne rapporte plus rien.
+    expect(gains).toEqual([10, 10, 0]);
+    expect(await xp(animateur)).toBe(30);
+  });
+
   it('un second signalement du même contenu par la même personne est refusé (409, RG-28)', async () => {
     const signalement = { cible: 'FICHE', cibleId: ficheId, motif: 'SPAM' };
     await appeler(app).post('/signalements').set(auth(lecteur)).send(signalement).expect(201);

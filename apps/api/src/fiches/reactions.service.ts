@@ -1,10 +1,11 @@
 import { ForbiddenException, Injectable, NotFoundException } from '@nestjs/common';
-import type { EtatAime, FicheResume } from '@ramdam/shared';
+import type { EtatAime, EtatAnimation, FicheResume } from '@ramdam/shared';
 import type { UtilisateurJwt } from '../auth/jwt-auth.guard.js';
 import { PrismaService } from '../prisma/prisma.service.js';
 import { AVEC_AUTEUR_ET_AIMES, versResume } from './fiches.service.js';
 
-// « J'aime » et galerie (appelée « Malle » dans le code et la base) : ce qu'un animateur fait sur les fiches des autres.
+// « J'aime », galerie (appelée « Malle » dans le code et la base) et activités animées :
+// ce qu'un animateur fait à partir des fiches.
 // L'XP de l'auteur est donnée par les triggers de la base (aimer_xp : +2, favori_xp : +10),
 // une seule fois par personne grâce à l'historique (RG-17, RG-18).
 @Injectable()
@@ -31,6 +32,20 @@ export class ReactionsService {
       where: { utilisateur_id: utilisateur.sub, fiche_id: id },
     });
     return { ...(await this.etatAime(id, false)), xpGagne: 0 };
+  }
+
+  // RG-30 : l'activité est terminée. On peut animer sa propre fiche, mais elle doit être publiée.
+  // Aucun prénom, équipe ou score n'est envoyé : ils restent sur l'appareil de l'animateur.
+  async animer(id: string, utilisateur: UtilisateurJwt): Promise<EtatAnimation> {
+    await this.fichePubliee(id);
+    const avant = await this.xpDe(utilisateur);
+    // update : si la limite du jour avait bloqué le gain, le trigger réessaie un autre jour.
+    await this.prisma.animation.upsert({
+      where: cle(id, utilisateur),
+      create: { utilisateur_id: utilisateur.sub, fiche_id: id },
+      update: { animee_le: new Date() },
+    });
+    return { xpGagne: (await this.xpDe(utilisateur)) - avant };
   }
 
   async garder(id: string, utilisateur: UtilisateurJwt) {
@@ -65,13 +80,18 @@ export class ReactionsService {
 
   // On ne réagit qu'à une fiche publiée, et pas à la sienne.
   private async ficheDUnAutre(id: string, utilisateur: UtilisateurJwt, messageSiAuteur: string) {
+    const fiche = await this.fichePubliee(id);
+    if (fiche.auteur_id === utilisateur.sub) {
+      throw new ForbiddenException(messageSiAuteur);
+    }
+  }
+
+  private async fichePubliee(id: string) {
     const fiche = await this.prisma.fiche.findUnique({ where: { id } });
     if (!fiche || fiche.statut !== 'PUBLIEE') {
       throw new NotFoundException('Fiche introuvable');
     }
-    if (fiche.auteur_id === utilisateur.sub) {
-      throw new ForbiddenException(messageSiAuteur);
-    }
+    return fiche;
   }
 
   private async xpDe(utilisateur: UtilisateurJwt) {

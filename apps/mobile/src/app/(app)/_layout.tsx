@@ -25,6 +25,7 @@ export default function LayoutApp() {
       >
         <Stack.Screen name="(onglets)" options={{ headerShown: false }} />
         <Stack.Screen name="fiches/[id]/index" options={{ title: 'Fiche' }} />
+        <Stack.Screen name="fiches/[id]/lancer" options={{ title: 'Lancer l’activité' }} />
         <Stack.Screen name="fiches/[id]/modifier" options={{ title: 'Modifier la fiche' }} />
         <Stack.Screen name="fiches/nouvelle" options={{ title: 'Nouvelle fiche' }} />
         <Stack.Screen name="offres/[id]/index" options={{ title: 'Offre' }} />

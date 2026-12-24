@@ -242,6 +242,16 @@ export default function DetailFiche() {
           )}
         </View>
 
+        {/* Équipes, minuteur, scores, puis XP à la fin (RG-30) : une fiche publiée, même la sienne. */}
+        {fiche.statut === 'PUBLIEE' && (
+          <Bouton
+            titre="Lancer l’activité"
+            onPress={() =>
+              router.push({ pathname: '/fiches/[id]/lancer', params: { id: fiche.id } })
+            }
+          />
+        )}
+
         {fiche.objectifs.length > 0 && (
           <Section titre="Objectifs">
             <Bulles mots={fiche.objectifs} style={styles.bulleObjectif} />

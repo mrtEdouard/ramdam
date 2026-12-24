@@ -7,6 +7,7 @@ const prisma = {
   fiche: { findUnique: vi.fn() },
   utilisateur: { findUnique: vi.fn() },
   aimer: { upsert: vi.fn(), deleteMany: vi.fn(), count: vi.fn() },
+  animation: { upsert: vi.fn() },
   favori: { upsert: vi.fn(), deleteMany: vi.fn(), findMany: vi.fn() },
 };
 const service = new ReactionsService(prisma as unknown as PrismaService);
@@ -58,6 +59,27 @@ describe("« J'aime »", () => {
     expect(prisma.aimer.deleteMany).toHaveBeenCalledWith({
       where: { utilisateur_id: 'id-karim', fiche_id: 'id-fiche' },
     });
+  });
+});
+
+describe('Activité animée (RG-30)', () => {
+  it("enregistre l'animation et renvoie l'XP donnée par la base, même sur sa propre fiche", async () => {
+    prisma.fiche.findUnique.mockResolvedValue(ficheDeLea);
+    prisma.utilisateur.findUnique
+      .mockResolvedValueOnce({ xp: 50 })
+      .mockResolvedValueOnce({ xp: 60 });
+
+    await expect(service.animer('id-fiche', lea)).resolves.toEqual({ xpGagne: 10 });
+    expect(prisma.animation.upsert.mock.calls[0][0].create).toEqual({
+      utilisateur_id: 'id-lea',
+      fiche_id: 'id-fiche',
+    });
+  });
+
+  it("refuse d'animer un brouillon", async () => {
+    prisma.fiche.findUnique.mockResolvedValue({ ...ficheDeLea, statut: 'BROUILLON' });
+    await expect(service.animer('id-fiche', lea)).rejects.toThrow(NotFoundException);
+    expect(prisma.animation.upsert).not.toHaveBeenCalled();
   });
 });
 
