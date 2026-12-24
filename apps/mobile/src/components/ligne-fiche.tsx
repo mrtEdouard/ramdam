@@ -3,17 +3,17 @@ import { Image } from 'expo-image';
 import { Link } from 'expo-router';
 import { Heart } from 'lucide-react-native';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { couleurs, polices } from '@/constants/theme';
+import { aplatsTypes, couleurs, polices } from '@/constants/theme';
 import { duree } from '@/lib/format';
 import { imageDeFiche } from '@/lib/images';
 
 const statuts = {
-  BROUILLON: { libelle: 'Brouillon', fond: couleurs.trait, texte: couleurs.encre2 },
-  MASQUEE: { libelle: 'Masquée', fond: couleurs.erreurDoux, texte: couleurs.erreur },
+  BROUILLON: { libelle: 'Brouillon', couleur: couleurs.encre },
+  MASQUEE: { libelle: 'Masquée', couleur: couleurs.erreur },
   PUBLIEE: null,
 };
 
-// Une fiche dans une liste : la photo à gauche, les informations à droite.
+// Une fiche dans une liste : la photo à gauche, les informations sur l'aplat de son type.
 // avecStatut affiche « Brouillon » ou « Masquée » (utile dans « Mes fiches »).
 export function LigneFiche({
   fiche,
@@ -23,11 +23,13 @@ export function LigneFiche({
   avecStatut?: boolean;
 }) {
   const statut = avecStatut ? statuts[fiche.statut] : null;
+  const { fond, texte } = aplatsTypes[fiche.type];
 
   return (
     <Link href={{ pathname: '/fiches/[id]', params: { id: fiche.id } }} asChild>
       <Pressable
-        style={styles.ligne}
+        // Link asChild n'accepte pas une liste de styles sur le web : on les fusionne.
+        style={{ ...styles.ligne, backgroundColor: fond }}
         accessibilityLabel={`${fiche.titre}, ${libelleType(fiche)}, ${fiche.ageMin} à ${fiche.ageMax} ans, par ${fiche.auteur}${statut ? `, ${statut.libelle}` : ''}`}
       >
         <Image
@@ -38,24 +40,22 @@ export function LigneFiche({
         />
         <View style={styles.textes}>
           <View style={styles.entete}>
-            <Text style={styles.type}>{libelleType(fiche)}</Text>
+            <Text style={[styles.type, { color: texte }]}>{libelleType(fiche)}</Text>
             {statut && (
-              <Text style={[styles.statut, { backgroundColor: statut.fond, color: statut.texte }]}>
-                {statut.libelle}
-              </Text>
+              <Text style={[styles.statut, { color: statut.couleur }]}>{statut.libelle}</Text>
             )}
           </View>
-          <Text style={styles.titre} numberOfLines={2}>
+          <Text style={[styles.titre, { color: texte }]} numberOfLines={2}>
             {fiche.titre}
           </Text>
           <View style={styles.infos}>
-            <Text style={styles.texteInfo}>
+            <Text style={[styles.texteInfo, { color: texte }]}>
               {fiche.ageMin}–{fiche.ageMax} ans · {duree(fiche.dureeMinutes)} · {fiche.auteur}
             </Text>
             {fiche.aimes > 0 && (
               <View style={styles.aimes}>
-                <Heart size={13} color={couleurs.corail} fill={couleurs.corail} />
-                <Text style={styles.texteInfo}>{fiche.aimes}</Text>
+                <Heart size={13} color={texte} fill={texte} />
+                <Text style={[styles.texteInfo, { color: texte }]}>{fiche.aimes}</Text>
               </View>
             )}
           </View>
@@ -66,33 +66,22 @@ export function LigneFiche({
 }
 
 const styles = StyleSheet.create({
-  ligne: {
-    flexDirection: 'row',
-    gap: 14,
-    padding: 10,
-    borderRadius: 10,
-    borderWidth: 1,
-    borderColor: couleurs.trait,
-    backgroundColor: couleurs.surface,
-  },
-  image: { width: 92, height: 92, borderRadius: 8, backgroundColor: couleurs.trait },
-  textes: { flex: 1, justifyContent: 'center', gap: 3 },
+  ligne: { flexDirection: 'row', minHeight: 116 },
+  image: { width: 116, backgroundColor: couleurs.trait },
+  textes: { flex: 1, justifyContent: 'center', gap: 3, padding: 12 },
   entete: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  type: {
-    fontFamily: polices.texteGras,
-    fontSize: 12,
-    color: couleurs.sapin,
-  },
+  type: { fontFamily: polices.texteGras, fontSize: 13 },
   statut: {
     paddingHorizontal: 8,
     paddingVertical: 2,
-    borderRadius: 6,
+    borderRadius: 4,
     overflow: 'hidden',
+    backgroundColor: couleurs.surface,
     fontFamily: polices.texteGras,
     fontSize: 11,
   },
-  titre: { fontFamily: polices.texteGras, fontSize: 16, lineHeight: 21, color: couleurs.encre },
+  titre: { fontFamily: polices.titre, fontSize: 27, lineHeight: 27 },
   infos: { flexDirection: 'row', alignItems: 'center', gap: 10, flexWrap: 'wrap' },
-  texteInfo: { fontFamily: polices.texte, fontSize: 13, color: couleurs.encre2 },
+  texteInfo: { fontFamily: polices.texteMoyen, fontSize: 13 },
   aimes: { flexDirection: 'row', alignItems: 'center', gap: 4 },
 });

@@ -15,12 +15,12 @@ import { imageDOffre } from '@/lib/images';
 
 type Props = {
   offre: OffreResume;
-  // Position dans la liste : décale l'apparition et l'inclinaison du timbre.
+  // Position dans la liste : décale l'apparition.
   position: number;
 };
 
-// Une offre présentée comme une carte postale de colo : la photo, un timbre avec la date
-// de début, puis le poste, la ville et la période.
+// Une offre présentée comme une affiche : la photo avec la date de début en grand,
+// puis le poste, la ville et la période.
 export function CarteOffre({ offre, position }: Props) {
   const { jour, mois } = jourEtMois(new Date(offre.dateDebut));
   const duree = dureeOffre(offre.dateDebut, offre.dateFin);
@@ -50,17 +50,10 @@ export function CarteOffre({ offre, position }: Props) {
                 transition={200}
               />
               <Text style={styles.type}>{libellesTypeStructure[offre.typeStructure]}</Text>
-              {/* Le timbre : la date de début, posé de travers comme à la main. */}
-              <View
-                style={[
-                  styles.timbre,
-                  { transform: [{ rotate: position % 2 === 0 ? '4deg' : '-3deg' }] },
-                ]}
-              >
-                <View style={styles.cadreTimbre}>
-                  <Text style={styles.jour}>{jour}</Text>
-                  <Text style={styles.mois}>{mois}</Text>
-                </View>
+              {/* La date de début, en grand : c'est elle qui décide si on est disponible. */}
+              <View style={styles.date}>
+                <Text style={styles.jour}>{jour}</Text>
+                <Text style={styles.mois}>{mois}</Text>
               </View>
               {cloturee && (
                 <View style={styles.tampon}>
@@ -81,13 +74,13 @@ export function CarteOffre({ offre, position }: Props) {
               </Text>
               <View style={styles.infos}>
                 <View style={styles.info}>
-                  <MapPin size={15} color={couleurs.corail} strokeWidth={2.2} />
+                  <MapPin size={15} color={couleurs.encre} strokeWidth={2.2} />
                   <Text style={styles.texteInfo} numberOfLines={1}>
                     <Text style={styles.ville}>{offre.ville}</Text> · {offre.region}
                   </Text>
                 </View>
                 <View style={styles.info}>
-                  <CalendarDays size={15} color={couleurs.sapin} strokeWidth={2.2} />
+                  <CalendarDays size={15} color={couleurs.encre} strokeWidth={2.2} />
                   <Text style={styles.texteInfo} numberOfLines={1}>
                     {periode(new Date(offre.dateDebut), new Date(offre.dateFin))}
                     {duree && ` · ${duree}`}
@@ -103,66 +96,32 @@ export function CarteOffre({ offre, position }: Props) {
 }
 
 const styles = StyleSheet.create({
-  carte: {
-    borderRadius: 12,
-    borderWidth: 1,
-    borderColor: couleurs.trait,
-    backgroundColor: couleurs.surface,
-    // Une ombre courte et chaude, comme une carte posée sur la table.
-    shadowColor: '#5B3A1E',
-    shadowOffset: { width: 0, height: 3 },
-    shadowOpacity: 0.08,
-    shadowRadius: 6,
-    elevation: 2,
-  },
-  photo: {
-    height: 172,
-    borderTopLeftRadius: 11,
-    borderTopRightRadius: 11,
-    backgroundColor: couleurs.trait,
-  },
+  carte: { borderBottomWidth: 3, borderColor: couleurs.encre },
+  photo: { height: 190, backgroundColor: couleurs.trait },
   photoPassee: { opacity: 0.55 },
   type: {
     position: 'absolute',
-    left: 12,
-    bottom: 12,
-    paddingHorizontal: 10,
-    paddingVertical: 4,
-    borderRadius: 4,
-    overflow: 'hidden',
-    backgroundColor: couleurs.sapin,
-    fontFamily: polices.texteGras,
-    fontSize: 12,
-    letterSpacing: 0.3,
-    color: couleurs.surface,
-  },
-  // Le bord en pointillés imite la dentelure d'un timbre.
-  timbre: {
-    position: 'absolute',
-    top: 12,
-    right: 12,
-    padding: 4,
-    borderRadius: 3,
-    borderWidth: 2,
-    borderStyle: 'dotted',
-    borderColor: couleurs.trait,
+    left: 0,
+    bottom: 0,
+    paddingHorizontal: 12,
+    paddingVertical: 6,
     backgroundColor: couleurs.surface,
-  },
-  cadreTimbre: {
-    width: 52,
-    alignItems: 'center',
-    paddingVertical: 5,
-    borderWidth: 1,
-    borderColor: couleurs.corail,
-  },
-  jour: { fontFamily: polices.titre, fontSize: 24, lineHeight: 26, color: couleurs.corail },
-  mois: {
     fontFamily: polices.texteGras,
-    fontSize: 11,
-    textTransform: 'uppercase',
-    letterSpacing: 0.8,
+    fontSize: 13,
     color: couleurs.encre,
   },
+  date: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    width: 76,
+    alignItems: 'center',
+    paddingTop: 10,
+    paddingBottom: 8,
+    backgroundColor: couleurs.encre,
+  },
+  jour: { fontFamily: polices.titre, fontSize: 46, lineHeight: 44, color: couleurs.surface },
+  mois: { fontFamily: polices.texteGras, fontSize: 14, color: couleurs.surface },
   tampon: {
     position: 'absolute',
     top: 62,
@@ -173,35 +132,18 @@ const styles = StyleSheet.create({
     borderWidth: 3,
     borderColor: couleurs.erreur,
     transform: [{ rotate: '-8deg' }],
-    backgroundColor: 'rgba(255, 252, 246, 0.85)',
+    backgroundColor: 'rgba(255, 255, 255, 0.9)',
   },
   texteTampon: {
     fontFamily: polices.titre,
-    fontSize: 20,
+    fontSize: 26,
     textTransform: 'uppercase',
     letterSpacing: 1,
     color: couleurs.erreur,
   },
-  textes: { gap: 4, padding: 14, paddingTop: 12 },
-  bientot: {
-    alignSelf: 'flex-start',
-    marginBottom: 2,
-    paddingHorizontal: 8,
-    paddingVertical: 3,
-    borderRadius: 4,
-    overflow: 'hidden',
-    backgroundColor: couleurs.corailDoux,
-    fontFamily: polices.texteGras,
-    fontSize: 12,
-    color: couleurs.corail,
-  },
-  intitule: {
-    fontFamily: polices.titre,
-    fontSize: 20,
-    lineHeight: 24,
-    letterSpacing: -0.4,
-    color: couleurs.encre,
-  },
+  textes: { gap: 4, paddingTop: 12, paddingBottom: 16 },
+  bientot: { fontFamily: polices.texteGras, fontSize: 14, color: couleurs.erreur },
+  intitule: { fontFamily: polices.titre, fontSize: 34, lineHeight: 34, color: couleurs.encre },
   structure: { fontFamily: polices.texteMoyen, fontSize: 14, color: couleurs.encre2 },
   infos: { gap: 5, marginTop: 6 },
   info: { flexDirection: 'row', alignItems: 'center', gap: 7 },

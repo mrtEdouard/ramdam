@@ -1,7 +1,7 @@
 import { libelleType, type EtatAime, type FicheDetail } from '@ramdam/shared';
 import { Image } from 'expo-image';
 import { Link, router, useLocalSearchParams } from 'expo-router';
-import { Bookmark, BookmarkCheck, Clock, Heart, Smile, Users, X } from 'lucide-react-native';
+import { Bookmark, BookmarkCheck, Heart, X } from 'lucide-react-native';
 import { useState, type ReactNode } from 'react';
 import {
   ActivityIndicator,
@@ -17,7 +17,7 @@ import { BoutonSignaler } from '@/components/bouton-signaler';
 import { Bouton } from '@/components/bouton';
 import { Commentaires } from '@/components/commentaires';
 import { MessageErreur } from '@/components/message-erreur';
-import { couleurs, polices } from '@/constants/theme';
+import { aplatsTypes, couleurs, polices } from '@/constants/theme';
 import { useToast } from '@/components/toast';
 import { useRequete } from '@/hooks/use-requete';
 import { appeler, ErreurApi } from '@/lib/api';
@@ -128,6 +128,7 @@ export default function DetailFiche() {
     }
   }
 
+  const aplat = aplatsTypes[fiche.type];
   const participants =
     fiche.nbParticipantsMin && fiche.nbParticipantsMax
       ? `${fiche.nbParticipantsMin} à ${fiche.nbParticipantsMax}`
@@ -146,18 +147,20 @@ export default function DetailFiche() {
         transition={150}
       />
 
-      <View style={styles.contenu}>
+      <View style={[styles.bandeau, { backgroundColor: aplat.fond }]}>
         <View style={styles.ligneType}>
-          <Text style={styles.type}>{libelleType(fiche)}</Text>
+          <Text style={[styles.type, { color: aplat.texte }]}>{libelleType(fiche)}</Text>
           {fiche.statut === 'BROUILLON' && <Text style={styles.brouillon}>Brouillon</Text>}
           {fiche.statut === 'MASQUEE' && (
             <Text style={styles.masquee}>Masquée par la modération</Text>
           )}
         </View>
-        <Text style={styles.titre} accessibilityRole="header">
+        <Text style={[styles.titre, { color: aplat.texte }]} accessibilityRole="header">
           {fiche.titre}
         </Text>
+      </View>
 
+      <View style={styles.contenu}>
         <View style={styles.auteur}>
           {/* Le pseudo de l'auteur mène à son profil public. */}
           <Link href={{ pathname: '/profils/[pseudo]', params: { pseudo: fiche.auteur } }} asChild>
@@ -223,33 +226,29 @@ export default function DetailFiche() {
         {!fiche.estAuteur && erreurAction && <MessageErreur message={erreurAction} />}
 
         <View style={styles.infos}>
-          <Info
-            icone={<Smile size={18} color={couleurs.encre2} />}
-            libelle="Âges"
-            valeur={`${fiche.ageMin} à ${fiche.ageMax} ans`}
-          />
-          <Info
-            icone={<Clock size={18} color={couleurs.encre2} />}
-            libelle="Durée"
-            valeur={duree(fiche.dureeMinutes)}
-          />
-          {participants && (
-            <Info
-              icone={<Users size={18} color={couleurs.encre2} />}
-              libelle="Participants"
-              valeur={participants}
-            />
-          )}
+          <Info libelle="Âges" valeur={`${fiche.ageMin} à ${fiche.ageMax} ans`} />
+          <Info libelle="Durée" valeur={duree(fiche.dureeMinutes)} />
+          {participants && <Info libelle="Participants" valeur={participants} />}
         </View>
+
+        {/* Équipes, minuteur, scores, puis XP à la fin (RG-30) : une fiche publiée, même la sienne. */}
+        {fiche.statut === 'PUBLIEE' && (
+          <Bouton
+            titre="Lancer l’activité"
+            onPress={() =>
+              router.push({ pathname: '/fiches/[id]/lancer', params: { id: fiche.id } })
+            }
+          />
+        )}
 
         {fiche.objectifs.length > 0 && (
           <Section titre="Objectifs">
-            <Bulles mots={fiche.objectifs} style={styles.bulleObjectif} />
+            <Liste mots={fiche.objectifs} couleur={aplat.fond} />
           </Section>
         )}
         {fiche.materiel.length > 0 && (
           <Section titre="Matériel">
-            <Bulles mots={fiche.materiel} style={styles.bulleMateriel} />
+            <Liste mots={fiche.materiel} couleur={aplat.fond} />
           </Section>
         )}
         <Section titre="Déroulement">
@@ -347,22 +346,23 @@ export default function DetailFiche() {
   );
 }
 
-function Bulles({ mots, style }: { mots: string[]; style: object }) {
+// Une ligne par mot, avec un plot carré à la couleur du type d'activité.
+function Liste({ mots, couleur }: { mots: string[]; couleur: string }) {
   return (
-    <View style={styles.bulles}>
+    <View style={styles.listeMots}>
       {mots.map((mot) => (
-        <Text key={mot} style={[styles.bulle, style]}>
-          {mot}
-        </Text>
+        <View key={mot} style={styles.ligneMot}>
+          <View style={[styles.plot, { backgroundColor: couleur }]} />
+          <Text style={styles.mot}>{mot}</Text>
+        </View>
       ))}
     </View>
   );
 }
 
-function Info({ icone, libelle, valeur }: { icone: ReactNode; libelle: string; valeur: string }) {
+function Info({ libelle, valeur }: { libelle: string; valeur: string }) {
   return (
     <View style={styles.info} accessible accessibilityLabel={`${libelle} : ${valeur}`}>
-      {icone}
       <Text style={styles.libelleInfo}>{libelle}</Text>
       <Text style={styles.valeurInfo}>{valeur}</Text>
     </View>
@@ -389,13 +389,13 @@ const styles = StyleSheet.create({
     backgroundColor: couleurs.fond,
   },
   page: { width: '100%', maxWidth: 720, alignSelf: 'center', paddingBottom: 40 },
-  image: { height: 260, backgroundColor: couleurs.trait },
+  image: { height: 220, backgroundColor: couleurs.trait },
+  bandeau: { gap: 6, paddingHorizontal: 20, paddingTop: 14, paddingBottom: 18 },
   contenu: { gap: 18, padding: 20 },
   ligneType: { flexDirection: 'row', alignItems: 'center', gap: 10, flexWrap: 'wrap' },
   type: {
     fontFamily: polices.texteGras,
-    fontSize: 13,
-    color: couleurs.sapin,
+    fontSize: 15,
   },
   brouillon: {
     paddingHorizontal: 10,
@@ -418,14 +418,7 @@ const styles = StyleSheet.create({
     fontSize: 12,
     color: couleurs.erreur,
   },
-  titre: {
-    marginTop: -8,
-    fontFamily: polices.titre,
-    fontSize: 30,
-    lineHeight: 34,
-    letterSpacing: -1,
-    color: couleurs.encre,
-  },
+  titre: { fontFamily: polices.titre, fontSize: 54, lineHeight: 50 },
   auteur: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   pseudo: { fontFamily: polices.texteGras, fontSize: 15, color: couleurs.encre },
   date: { fontFamily: polices.texte, fontSize: 14, color: couleurs.encre2 },
@@ -454,30 +447,21 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
     borderColor: couleurs.trait,
   },
-  info: { flex: 1, gap: 4, paddingVertical: 12, paddingRight: 8 },
+  info: { flex: 1, gap: 0, paddingVertical: 12, paddingRight: 8 },
   libelleInfo: { fontFamily: polices.texte, fontSize: 13, color: couleurs.encre2 },
-  valeurInfo: { fontFamily: polices.texteGras, fontSize: 15, color: couleurs.encre },
+  valeurInfo: { fontFamily: polices.titre, fontSize: 27, lineHeight: 28, color: couleurs.encre },
   section: { gap: 6 },
   titreSection: {
     fontFamily: polices.titre,
-    fontSize: 19,
-    letterSpacing: -0.4,
+    fontSize: 25,
     color: couleurs.encre,
   },
   texte: { fontFamily: polices.texte, fontSize: 16, lineHeight: 24, color: couleurs.encre },
   actions: { gap: 10, marginTop: 8 },
-  bulles: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  bulle: {
-    paddingHorizontal: 12,
-    paddingVertical: 7,
-    borderRadius: 6,
-    overflow: 'hidden',
-    fontFamily: polices.texteMoyen,
-    fontSize: 14,
-    color: couleurs.encre,
-  },
-  bulleMateriel: { borderWidth: 1, borderColor: couleurs.trait, backgroundColor: couleurs.surface },
-  bulleObjectif: { backgroundColor: couleurs.sapinDoux },
+  listeMots: { gap: 6 },
+  ligneMot: { flexDirection: 'row', gap: 10 },
+  plot: { width: 8, height: 8, marginTop: 8 },
+  mot: { flex: 1, fontFamily: polices.texte, fontSize: 16, lineHeight: 24, color: couleurs.encre },
   galerie: { gap: 10 },
   vignette: { width: 120, height: 120, borderRadius: 8, backgroundColor: couleurs.trait },
   plein: {

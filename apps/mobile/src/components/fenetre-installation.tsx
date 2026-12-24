@@ -145,7 +145,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     padding: 24,
-    backgroundColor: 'rgba(30, 26, 22, 0.45)',
+    backgroundColor: 'rgba(28, 26, 51, 0.45)',
   },
   largeur: { width: '100%', maxWidth: 360 },
   fenetre: {
@@ -161,8 +161,7 @@ const styles = StyleSheet.create({
   icone: { width: 64, height: 64, borderRadius: 14 },
   titre: {
     fontFamily: polices.titre,
-    fontSize: 21,
-    letterSpacing: -0.4,
+    fontSize: 27,
     textAlign: 'center',
     color: couleurs.encre,
   },

@@ -1,6 +1,6 @@
 import { Image } from 'expo-image';
 import { StyleSheet, Text, View } from 'react-native';
-import { couleurs, polices } from '@/constants/theme';
+import { aplatPseudo, couleurs, polices } from '@/constants/theme';
 import { adresseImage } from '@/lib/images';
 
 type Props = {
@@ -27,14 +27,15 @@ export function Avatar({ pseudo, url, taille = 28 }: Props) {
     .replace(/[^A-Za-z0-9]/g, '')
     .slice(0, 2)
     .toUpperCase();
+  const { fond, texte } = aplatPseudo(pseudo);
   return (
-    <View style={[styles.rond, rond]} aria-hidden>
-      <Text style={[styles.texte, { fontSize: taille * 0.38 }]}>{initiales}</Text>
+    <View style={[styles.rond, rond, { backgroundColor: fond }]} aria-hidden>
+      <Text style={[styles.texte, { fontSize: taille * 0.5, color: texte }]}>{initiales}</Text>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  rond: { alignItems: 'center', justifyContent: 'center', backgroundColor: couleurs.corailDoux },
-  texte: { fontFamily: polices.texteGras, color: couleurs.encre },
+  rond: { alignItems: 'center', justifyContent: 'center', backgroundColor: couleurs.trait },
+  texte: { fontFamily: polices.titre },
 });

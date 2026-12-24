@@ -28,6 +28,7 @@ import { useSession } from '@/session/session-context';
 // Les gains d'XP fixés par les triggers de la base (database/01_schema.sql).
 const gainsXp = [
   { action: 'Publier une fiche', points: 50 },
+  { action: 'Animer une activité (1 fois par fiche, 3 par jour)', points: 10 },
   { action: 'Ta fiche est ajoutée à une galerie', points: 10 },
   { action: 'Commenter la fiche d’un autre (1 fois par fiche)', points: 5 },
   { action: 'Ta fiche reçoit un « j’aime »', points: 2 },
@@ -247,7 +248,7 @@ export default function PageProfil() {
           style={styles.modifier}
           accessibilityRole="button"
         >
-          <ShieldCheck size={18} color={couleurs.sapin} strokeWidth={2} />
+          <ShieldCheck size={18} color={couleurs.encre} strokeWidth={2} />
           <Text style={styles.texteModifier}>Modération des signalements</Text>
         </Pressable>
       )}
@@ -278,7 +279,6 @@ const styles = StyleSheet.create({
     padding: 20,
     paddingBottom: 40,
   },
-  // Carte « nuit » en tête du profil : les insignes de rang brillent sur un fond sombre.
   // Sections à plat, sans boîte : le titre et les traits suffisent à les séparer.
   carte: { paddingVertical: 4 },
   enteteNiveau: { flexDirection: 'row', alignItems: 'baseline', gap: 8, marginBottom: 12 },
@@ -292,11 +292,10 @@ const styles = StyleSheet.create({
   numeroNiveau: { fontFamily: polices.texteGras, fontSize: 14, color: couleurs.corail },
   nomNiveau: {
     fontFamily: polices.titre,
-    fontSize: 20,
-    letterSpacing: -0.4,
+    fontSize: 26,
     color: couleurs.encre,
   },
-  barre: { height: 10, borderRadius: 5, overflow: 'hidden', backgroundColor: couleurs.corailDoux },
+  barre: { height: 10, borderRadius: 5, overflow: 'hidden', backgroundColor: couleurs.trait },
   remplissage: { height: '100%', borderRadius: 5, backgroundColor: couleurs.corail },
   texteProgression: {
     marginTop: 10,
@@ -322,8 +321,7 @@ const styles = StyleSheet.create({
   titreHistorique: {
     marginBottom: 8,
     fontFamily: polices.titre,
-    fontSize: 18,
-    letterSpacing: -0.3,
+    fontSize: 23,
     color: couleurs.encre,
   },
   ligneHistorique: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 6 },
@@ -358,8 +356,7 @@ const styles = StyleSheet.create({
   },
   titreBareme: {
     fontFamily: polices.titre,
-    fontSize: 18,
-    letterSpacing: -0.3,
+    fontSize: 23,
     color: couleurs.encre,
   },
   ligneGain: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 9 },

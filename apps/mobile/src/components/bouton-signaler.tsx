@@ -159,7 +159,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     padding: 16,
-    backgroundColor: 'rgba(30, 26, 22, 0.45)',
+    backgroundColor: 'rgba(28, 26, 51, 0.45)',
   },
   fenetre: {
     width: '100%',
@@ -170,7 +170,7 @@ const styles = StyleSheet.create({
     backgroundColor: couleurs.fond,
   },
   entete: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  titre: { fontFamily: polices.titre, fontSize: 22, letterSpacing: -0.5, color: couleurs.encre },
+  titre: { fontFamily: polices.titre, fontSize: 29, color: couleurs.encre },
   question: { fontFamily: polices.texteMoyen, fontSize: 15, color: couleurs.encre2 },
   motif: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 44 },
   rond: {

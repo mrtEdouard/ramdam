@@ -85,13 +85,9 @@ export default function Accueil() {
             )}
 
             {aLaUne.donnees && (
-              <>
-                <EnTeteSection
-                  titre="À la une"
-                  sousTitre="L'activité la plus aimée de la semaine"
-                />
+              <View style={styles.une}>
                 <CarteUne fiche={aLaUne.donnees} />
-              </>
+              </View>
             )}
 
             <EnTeteSection titre="Activités récentes publiées" lien="/activites" />
@@ -200,9 +196,8 @@ const styles = StyleSheet.create({
   salutation: { marginTop: 12, gap: 4 },
   bonjour: {
     fontFamily: polices.titre,
-    fontSize: 30,
-    lineHeight: 34,
-    letterSpacing: -1,
+    fontSize: 39,
+    lineHeight: 39,
     color: couleurs.encre,
   },
   question: { fontFamily: polices.texte, fontSize: 16, color: couleurs.encre2 },
@@ -221,14 +216,14 @@ const styles = StyleSheet.create({
   sousTitre: { fontFamily: polices.texte, fontSize: 14, color: couleurs.encre2 },
   titreSection: {
     fontFamily: polices.titre,
-    fontSize: 21,
-    letterSpacing: -0.6,
+    fontSize: 27,
     color: couleurs.encre,
   },
   toutVoir: { fontFamily: polices.texteGras, fontSize: 15, color: couleurs.corail },
   carrousel: { gap: 14, paddingHorizontal: MARGE },
   chargement: { paddingVertical: 40 },
   espace: { marginTop: 20 },
+  une: { marginTop: 20 },
   vide: { fontFamily: polices.texte, fontSize: 15, color: couleurs.encre2 },
   panneauOffres: {
     paddingHorizontal: 14,

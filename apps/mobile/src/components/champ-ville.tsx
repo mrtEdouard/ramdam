@@ -121,7 +121,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
   },
   separation: { borderTopWidth: 1, borderTopColor: couleurs.trait },
-  appuyee: { backgroundColor: couleurs.corailDoux },
+  appuyee: { backgroundColor: couleurs.trait },
   nom: { flex: 1, fontFamily: polices.texteGras, fontSize: 15, color: couleurs.encre },
   codePostal: { fontFamily: polices.texte, fontSize: 14, color: couleurs.encre2 },
 });

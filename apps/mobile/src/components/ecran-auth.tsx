@@ -15,9 +15,8 @@ type Props = {
   children: ReactNode;
 };
 
-// Mise en page des écrans de connexion et d'inscription : logo, grand titre aligné à gauche
-// et formulaire posé directement sur le fond, sans carte centrée (le schéma le plus générique).
-
+// Mise en page des écrans de connexion et d'inscription : logo et grand titre
+// sur un aplat jaune, puis le formulaire posé directement sur le fond.
 export function EcranAuth({ titre, intro, pied, children }: Props) {
   const { avertissement } = useSession();
   return (
@@ -31,8 +30,8 @@ export function EcranAuth({ titre, intro, pied, children }: Props) {
           keyboardShouldPersistTaps="handled"
           showsVerticalScrollIndicator={false}
         >
-          <View style={styles.contenu}>
-            <View style={styles.entete}>
+          <View style={styles.bandeau}>
+            <View style={styles.contenu}>
               <Logo />
               <Text style={styles.titre} accessibilityRole="header">
                 {titre}
@@ -41,9 +40,13 @@ export function EcranAuth({ titre, intro, pied, children }: Props) {
               {/* Déconnecté de force (compte supprimé, session expirée) : on dit pourquoi. */}
               {avertissement && <MessageErreur message={avertissement} />}
             </View>
-            <View style={styles.carte}>{children}</View>
-            <View style={styles.pied}>{pied}</View>
-            <LiensLegaux />
+          </View>
+          <View style={styles.corps}>
+            <View style={[styles.contenu, styles.espaces]}>
+              <View style={styles.carte}>{children}</View>
+              <View style={styles.pied}>{pied}</View>
+              <LiensLegaux />
+            </View>
           </View>
         </ScrollView>
       </KeyboardAvoidingView>
@@ -52,21 +55,29 @@ export function EcranAuth({ titre, intro, pied, children }: Props) {
 }
 
 const styles = StyleSheet.create({
-  ecran: { flex: 1, backgroundColor: couleurs.fond },
+  // Le jaune remonte derrière la barre d'état du téléphone.
+  ecran: { flex: 1, backgroundColor: couleurs.jaune },
   colonne: { flex: 1 },
   // L'écran défile seulement s'il est plus haut que la fenêtre.
-  defilement: { flexGrow: 1, paddingHorizontal: 24, paddingTop: 28, paddingBottom: 32 },
-  contenu: { width: '100%', maxWidth: 420, alignSelf: 'center', gap: 28 },
-  entete: { alignItems: 'flex-start', gap: 10 },
+  defilement: { flexGrow: 1 },
+  bandeau: { paddingHorizontal: 24, paddingTop: 28, paddingBottom: 24 },
+  corps: {
+    flexGrow: 1,
+    paddingHorizontal: 24,
+    paddingTop: 28,
+    paddingBottom: 32,
+    backgroundColor: couleurs.fond,
+  },
+  contenu: { width: '100%', maxWidth: 420, alignSelf: 'center', gap: 8 },
+  espaces: { gap: 28 },
   titre: {
-    marginTop: 36,
+    marginTop: 40,
     fontFamily: polices.titre,
-    fontSize: 40,
-    lineHeight: 42,
-    letterSpacing: -1.4,
+    fontSize: 72,
+    lineHeight: 68,
     color: couleurs.encre,
   },
-  intro: { fontFamily: polices.texte, fontSize: 16, lineHeight: 23, color: couleurs.encre2 },
+  intro: { fontFamily: polices.texteMoyen, fontSize: 16, lineHeight: 23, color: couleurs.encre },
   carte: { gap: 20 },
   pied: { alignItems: 'flex-start' },
 });
