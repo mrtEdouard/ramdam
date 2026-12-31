@@ -258,4 +258,40 @@ describe('Règles métier tenues par la base (e2e)', () => {
     expect(await trouver('MUSIQUE')).toEqual([]);
     await appeler(app).get('/fiches?themes=INCONNU').set(auth(lecteur)).expect(400);
   });
+
+  it('la pioche sort toutes les fiches, une seule fois, les lieux précisés d’abord (RG-31)', async () => {
+    for (let n = 0; n < 7; n++) {
+      await appeler(app)
+        .post('/fiches')
+        .set(auth(lecteur))
+        .send({
+          ...ficheValide,
+          titre: `Pioche ${n}`,
+          themes: ['MUSIQUE'],
+          ...(n < 5 && { lieu: 'INTERIEUR' }),
+        })
+        .expect(201);
+    }
+    const piocher = async (graine: number) => {
+      const titres: string[] = [];
+      for (let page = 1; page <= 3; page++) {
+        const { body } = await appeler(app)
+          .get(
+            `/fiches/pioche?themes=MUSIQUE&auteur=${lecteur.pseudo}&lieu=INTERIEUR&parPage=3&page=${page}&graine=${graine}`,
+          )
+          .set(auth(lecteur))
+          .expect(200);
+        expect(body).toMatchObject({ total: 7, pages: 3 });
+        titres.push(...body.fiches.map((fiche: { titre: string }) => fiche.titre));
+      }
+      return titres;
+    };
+    const tirage = await piocher(1);
+    expect(new Set(tirage).size).toBe(7);
+    expect(tirage.slice(5).sort()).toEqual(['Pioche 5', 'Pioche 6']);
+    expect(await piocher(1)).toEqual(tirage);
+    // D'autres graines donnent d'autres ordres.
+    const ordres = new Set([tirage.join(), (await piocher(2)).join(), (await piocher(3)).join()]);
+    expect(ordres.size).toBeGreaterThan(1);
+  });
 });

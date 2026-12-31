@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import {
   BadRequestException,
   ForbiddenException,
@@ -13,6 +14,7 @@ import {
   type FicheDetail,
   type FicheResume,
   type FiltresFiches,
+  type FiltresPioche,
   type ModifierFicheDto,
   type PageDeFiches,
   type PhotoFiche,
@@ -46,50 +48,7 @@ export class FichesService {
   ) {}
 
   async lister(filtres: FiltresFiches): Promise<PageDeFiches> {
-    // Seules les fiches publiées sont visibles dans la liste.
-    // Une fiche sans limite de participants, ou sans lieu indiqué, reste proposée.
-    const conditions: Prisma.ficheWhereInput[] = [];
-    if (filtres.participants !== undefined) {
-      conditions.push(
-        {
-          OR: [
-            { nb_participants_min: null },
-            { nb_participants_min: { lte: filtres.participants } },
-          ],
-        },
-        {
-          OR: [
-            { nb_participants_max: null },
-            { nb_participants_max: { gte: filtres.participants } },
-          ],
-        },
-      );
-    }
-    if (filtres.themes) {
-      // RG-36 : une fiche de type « Sportif » répond au thème Sportif, même sans étiquette.
-      const { themes } = filtres;
-      const types = typesFiche.filter((type) => themes.some((t) => t === themeDuType[type]));
-      conditions.push({ OR: [{ themes: { hasSome: themes } }, { type: { in: types } }] });
-    }
-    if (filtres.lieu) {
-      conditions.push({ OR: [{ lieu: null }, { lieu: { in: [filtres.lieu, 'PARTOUT'] } }] });
-    }
-    const where: Prisma.ficheWhereInput = {
-      statut: 'PUBLIEE',
-      type: filtres.type,
-      // Une fiche convient à un âge s'il est compris entre son âge minimum et son âge maximum.
-      ...(filtres.age !== undefined && {
-        age_min: { lte: filtres.age },
-        age_max: { gte: filtres.age },
-      }),
-      ...(filtres.dureeMax !== undefined && { duree_minutes: { lte: filtres.dureeMax } }),
-      ...(conditions.length > 0 && { AND: conditions }),
-      ...(filtres.auteur && { utilisateur: { pseudo: filtres.auteur } }),
-      ...(filtres.recherche && {
-        titre: { contains: filtres.recherche, mode: 'insensitive' },
-      }),
-    };
-
+    const where = ficheCherchee(filtres);
     // Les deux requêtes partent ensemble : la page demandée et le nombre total de résultats.
     const [fiches, total] = await Promise.all([
       this.prisma.fiche.findMany({
@@ -114,6 +73,33 @@ export class FichesService {
       page: filtres.page,
       pages: Math.max(1, Math.ceil(total / filtres.parPage)),
       total,
+    };
+  }
+
+  // Une page de fiches mélangées, prises parmi toutes celles qui correspondent.
+  // Avec un lieu demandé, celles qui n'en indiquent pas passent après les autres (RG-31).
+  async piocher({ graine, ...filtres }: FiltresPioche): Promise<PageDeFiches> {
+    const trouvees = await this.prisma.fiche.findMany({
+      where: ficheCherchee(filtres),
+      select: { id: true, lieu: true },
+    });
+    const rang = ({ id, lieu }: (typeof trouvees)[number]) =>
+      `${filtres.lieu && !lieu ? 1 : 0}${createHash('md5').update(`${graine}${id}`).digest('hex')}`;
+    const ids = trouvees
+      .map((fiche) => ({ id: fiche.id, rang: rang(fiche) }))
+      .sort((a, b) => (a.rang < b.rang ? -1 : 1))
+      .slice((filtres.page - 1) * filtres.parPage, filtres.page * filtres.parPage)
+      .map(({ id }) => id);
+    const fiches = await this.prisma.fiche.findMany({
+      where: { id: { in: ids } },
+      include: AVEC_AUTEUR_ET_AIMES,
+    });
+    return {
+      // La base rend les fiches dans n'importe quel ordre : on remet celui du mélange.
+      fiches: fiches.sort((a, b) => ids.indexOf(a.id) - ids.indexOf(b.id)).map(versResume),
+      page: filtres.page,
+      pages: Math.max(1, Math.ceil(trouvees.length / filtres.parPage)),
+      total: trouvees.length,
     };
   }
 
@@ -331,6 +317,47 @@ export class FichesService {
     }
     return fiche;
   }
+}
+
+// Les conditions communes à la liste et à la pioche.
+function ficheCherchee(filtres: FiltresFiches): Prisma.ficheWhereInput {
+  // Seules les fiches publiées sont visibles dans la liste.
+  // Une fiche sans limite de participants, ou sans lieu indiqué, reste proposée.
+  const conditions: Prisma.ficheWhereInput[] = [];
+  if (filtres.participants !== undefined) {
+    conditions.push(
+      {
+        OR: [{ nb_participants_min: null }, { nb_participants_min: { lte: filtres.participants } }],
+      },
+      {
+        OR: [{ nb_participants_max: null }, { nb_participants_max: { gte: filtres.participants } }],
+      },
+    );
+  }
+  if (filtres.themes) {
+    // RG-36 : une fiche de type « Sportif » répond au thème Sportif, même sans étiquette.
+    const { themes } = filtres;
+    const types = typesFiche.filter((type) => themes.some((t) => t === themeDuType[type]));
+    conditions.push({ OR: [{ themes: { hasSome: themes } }, { type: { in: types } }] });
+  }
+  if (filtres.lieu) {
+    conditions.push({ OR: [{ lieu: null }, { lieu: { in: [filtres.lieu, 'PARTOUT'] } }] });
+  }
+  return {
+    statut: 'PUBLIEE',
+    type: filtres.type,
+    // Une fiche convient à un âge s'il est compris entre son âge minimum et son âge maximum.
+    ...(filtres.age !== undefined && {
+      age_min: { lte: filtres.age },
+      age_max: { gte: filtres.age },
+    }),
+    ...(filtres.dureeMax !== undefined && { duree_minutes: { lte: filtres.dureeMax } }),
+    ...(conditions.length > 0 && { AND: conditions }),
+    ...(filtres.auteur && { utilisateur: { pseudo: filtres.auteur } }),
+    ...(filtres.recherche && {
+      titre: { contains: filtres.recherche, mode: 'insensitive' },
+    }),
+  };
 }
 
 // Pour une modification : passage des noms de l'app (camelCase) aux noms des colonnes (snake_case).

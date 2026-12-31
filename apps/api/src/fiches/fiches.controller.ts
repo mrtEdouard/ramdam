@@ -20,9 +20,11 @@ import {
   creerFicheSchema,
   filtresFichesSchema,
   modifierFicheSchema,
+  piocheSchema,
   type CommentaireDto,
   type CreerFicheDto,
   type FiltresFiches,
+  type FiltresPioche,
   type ModifierFicheDto,
 } from '@ramdam/shared';
 import { JwtAuthGuard, type UtilisateurJwt } from '../auth/jwt-auth.guard.js';
@@ -53,6 +55,12 @@ export class FichesController {
   @Get('a-la-une')
   aLaUne() {
     return this.fichesService.aLaUne();
+  }
+
+  // « Trouve-moi une activité » : une poignée de cartes, dans un ordre mélangé.
+  @Get('pioche')
+  piocher(@Query(new ZodValidationPipe(piocheSchema)) filtres: FiltresPioche) {
+    return this.fichesService.piocher(filtres);
   }
 
   @Get('miennes')

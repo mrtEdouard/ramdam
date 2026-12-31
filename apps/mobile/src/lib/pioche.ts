@@ -1,5 +1,4 @@
-import type { FicheResume, ThemeFiche } from '@ramdam/shared';
-import { melanger } from './partie';
+import type { ThemeFiche } from '@ramdam/shared';
 
 // Les réponses données à « Trouve-moi une activité ».
 export type Reponses = {
@@ -10,29 +9,26 @@ export type Reponses = {
   dureeMax: number | null; // null : on a tout notre temps
 };
 
+// Assez pour choisir, assez peu pour voir la fin : on peut continuer ensuite.
+export const CARTES_PAR_PIOCHE = 20;
+
+export const nouvelleGraine = () => Math.floor(Math.random() * 2_147_483_647);
+
 // L'adresse à demander à l'API : une question sans préférence n'ajoute pas de filtre.
-export function adressePioche({ themes, lieu, age, enfants, dureeMax }: Reponses) {
+export function adressePioche(
+  { themes, lieu, age, enfants, dureeMax }: Reponses,
+  graine: number,
+  page: number,
+) {
   const filtres = new URLSearchParams({
     age: String(age),
     participants: String(enfants),
-    parPage: '50',
+    parPage: String(CARTES_PAR_PIOCHE),
+    graine: String(graine),
+    page: String(page),
   });
   if (themes.length > 0) filtres.set('themes', themes.join(','));
   if (lieu) filtres.set('lieu', lieu);
   if (dureeMax) filtres.set('dureeMax', String(dureeMax));
-  return `/fiches?${filtres}`;
-}
-
-// Le paquet est mélangé, mais si un lieu est demandé, les fiches qui n'en indiquent pas
-// restent sous les autres (RG-31).
-export function preparerPaquet(
-  fiches: FicheResume[],
-  lieu: Reponses['lieu'],
-  hasard: () => number = Math.random,
-) {
-  const melangees = melanger(fiches, hasard);
-  if (!lieu) {
-    return melangees;
-  }
-  return [...melangees.filter((f) => f.lieu), ...melangees.filter((f) => !f.lieu)];
+  return `/fiches/pioche?${filtres}`;
 }

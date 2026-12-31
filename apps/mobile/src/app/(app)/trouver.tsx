@@ -14,7 +14,7 @@ import { couleurs, polices } from '@/constants/theme';
 import { appeler, ErreurApi, lire } from '@/lib/api';
 import { duree } from '@/lib/format';
 import { effectif, ENFANTS_MAX } from '@/lib/partie';
-import { adressePioche, preparerPaquet, type Reponses } from '@/lib/pioche';
+import { adressePioche, CARTES_PAR_PIOCHE, nouvelleGraine, type Reponses } from '@/lib/pioche';
 import { enregistrerGroupe, lireGroupe } from '@/lib/stockage-partie';
 import { useSession } from '@/session/session-context';
 
@@ -44,6 +44,9 @@ export default function Trouver() {
   });
   // Les fiches trouvées, mélangées ; null tant qu'on répond aux questions.
   const [paquet, setPaquet] = useState<FicheResume[] | null>(null);
+  // Le mélange en cours : la même graine donne la suite du même paquet. suite : la page
+  // suivante, ou null quand toutes les fiches sont sorties.
+  const [tirage, setTirage] = useState({ graine: 0, total: 0, suite: null as number | null });
   const [choix, setChoix] = useState<Choix[]>([]);
   const [chargement, setChargement] = useState(false);
   const [erreur, setErreur] = useState<string | null>(null);
@@ -69,20 +72,20 @@ export default function Trouver() {
     }
     setChargement(true);
     setErreur(null);
+    const graine = nouvelleGraine();
     try {
       const [page, gardees] = await Promise.all([
-        lire<PageDeFiches>(adressePioche(reponses), session.jeton),
+        lire<PageDeFiches>(adressePioche(reponses, graine, 1), session.jeton),
         lire<FicheResume[]>('/fiches/gardees', session.jeton),
       ]);
-      // Mes propres fiches sont toujours dans ma galerie.
-      const miennes = page.fiches.filter((f) => f.auteur === session.utilisateur.pseudo);
-      dejaGardees.current = new Set([...gardees, ...miennes].map((f) => f.id));
+      dejaGardees.current = new Set(gardees.map((f) => f.id));
       // Le nombre d'enfants suit jusqu'aux équipes, sauf si des prénoms y sont déjà écrits.
       const groupe = await lireGroupe();
       if (!groupe?.prenoms.length) {
         await enregistrerGroupe({ nombre: reponses.enfants, prenoms: [] });
       }
-      setPaquet(preparerPaquet(page.fiches, reponses.lieu));
+      setPaquet(page.fiches);
+      setTirage({ graine, total: page.total, suite: page.pages > 1 ? 2 : null });
       setChoix([]);
     } catch (e) {
       setErreur(e instanceof ErreurApi ? e.message : 'Impossible de chercher une activité.');
@@ -91,8 +94,30 @@ export default function Trouver() {
     }
   }
 
+  // Les cartes suivantes du même mélange, posées après celles déjà triées.
+  async function continuer(page: number) {
+    setChargement(true);
+    setErreur(null);
+    try {
+      const suite = await lire<PageDeFiches>(
+        adressePioche(reponses, tirage.graine, page),
+        session!.jeton,
+      );
+      // Une fiche publiée entre-temps peut décaler les pages : jamais deux fois la même carte.
+      const nouvelles = suite.fiches.filter((f) => !paquet!.some((p) => p.id === f.id));
+      setPaquet([...paquet!, ...nouvelles]);
+      setTirage({ ...tirage, total: suite.total, suite: page < suite.pages ? page + 1 : null });
+    } catch (e) {
+      setErreur(e instanceof ErreurApi ? e.message : 'Impossible de piocher la suite.');
+    } finally {
+      setChargement(false);
+    }
+  }
+
   function changerGalerie(fiche: FicheResume, garder: boolean) {
-    if (dejaGardees.current.has(fiche.id)) {
+    // Mes propres fiches sont toujours dans ma galerie.
+    const mienne = fiche.auteur === session!.utilisateur.pseudo;
+    if (mienne || dejaGardees.current.has(fiche.id)) {
       return;
     }
     envois.current = envois.current.then(async () => {
@@ -242,7 +267,7 @@ export default function Trouver() {
         {paquet && restantes.length > 0 && (
           <>
             <Text style={styles.compte} accessibilityLiveRegion="polite">
-              {choix.length + 1} sur {paquet.length}
+              {choix.length + 1} sur {tirage.total}
               {gardees.length > 0 && ` · ${gardees.length} gardée${gardees.length > 1 ? 's' : ''}`}
             </Text>
             <PaquetDeCartes
@@ -263,18 +288,31 @@ export default function Trouver() {
             <Text style={styles.vide}>
               {gardees.length > 0
                 ? 'C’est dans ta galerie. Ouvre une activité pour la lancer ou la mettre dans ton agenda.'
-                : 'Tu as tout passé. Rejoue le paquet, ou change tes réponses.'}
+                : 'Tu as tout passé pour l’instant.'}
             </Text>
             {gardees.map((fiche) => (
               <LigneFiche key={fiche.id} fiche={fiche} />
             ))}
-            <Bouton titre="Changer mes réponses" onPress={() => setPaquet(null)} />
-            {gardees.length < paquet.length && (
+            {tirage.suite !== null && (
+              <Bouton
+                titre={`Continuer, il en reste ${tirage.total - (tirage.suite - 1) * CARTES_PAR_PIOCHE}`}
+                onPress={() => continuer(tirage.suite!)}
+                chargement={chargement}
+              />
+            )}
+            <Bouton
+              titre="Changer mes réponses"
+              variante={tirage.suite === null ? 'principal' : 'secondaire'}
+              onPress={() => setPaquet(null)}
+            />
+            {tirage.suite === null && gardees.length < paquet.length && (
               <Bouton
                 titre="Revoir celles que j’ai passées"
                 variante="secondaire"
                 onPress={() => {
-                  setPaquet(choix.filter((c) => !c.garder).map((c) => c.fiche));
+                  const passees = choix.filter((c) => !c.garder).map((c) => c.fiche);
+                  setPaquet(passees);
+                  setTirage({ ...tirage, total: passees.length });
                   setChoix([]);
                 }}
               />

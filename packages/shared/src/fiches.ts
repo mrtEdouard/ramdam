@@ -189,6 +189,13 @@ export const filtresFichesSchema = z.object({
   parPage: z.coerce.number().int().min(1).max(50).default(20),
 });
 
+// « Trouve-moi une activité » : la graine donne l'ordre du mélange. La même graine garde le même
+// ordre d'une page à l'autre : aucune fiche ne sort deux fois, et toutes finissent par sortir.
+export const piocheSchema = filtresFichesSchema.extend({
+  graine: z.coerce.number().int().min(0).max(2_147_483_647),
+});
+export type FiltresPioche = z.infer<typeof piocheSchema>;
+
 export type CreerFicheDto = z.infer<typeof creerFicheSchema>;
 export type ModifierFicheDto = z.infer<typeof modifierFicheSchema>;
 export type FiltresFiches = z.infer<typeof filtresFichesSchema>;
