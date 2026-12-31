@@ -5,6 +5,7 @@ import {
   Get,
   HttpCode,
   Param,
+  Patch,
   Post,
   Query,
   StreamableFile,
@@ -12,8 +13,10 @@ import {
 } from '@nestjs/common';
 import {
   ajouterCreneauSchema,
+  deplacerCreneauSchema,
   semaineDemandeeSchema,
   type AjouterCreneauDto,
+  type DeplacerCreneauDto,
   type SemaineDemandee,
 } from '@ramdam/shared';
 import { JwtAuthGuard, type UtilisateurJwt } from '../auth/jwt-auth.guard.js';
@@ -37,6 +40,15 @@ export class SemaineController {
     return this.semaineService.lire(jour, utilisateur);
   }
 
+  // Le calendrier du mois qui contient ce jour, semaines entières comprises.
+  @Get('mois')
+  mois(
+    @Query(new ZodValidationPipe(semaineDemandeeSchema)) { jour }: SemaineDemandee,
+    @UtilisateurConnecte() utilisateur: UtilisateurJwt,
+  ) {
+    return this.semaineService.mois(jour, utilisateur);
+  }
+
   @Get('pdf')
   async pdf(
     @Query(new ZodValidationPipe(semaineDemandeeSchema)) { jour }: SemaineDemandee,
@@ -55,6 +67,15 @@ export class SemaineController {
     @UtilisateurConnecte() utilisateur: UtilisateurJwt,
   ) {
     return this.semaineService.ajouter(dto, utilisateur);
+  }
+
+  @Patch('creneaux/:id')
+  deplacer(
+    @Param('id', IdentifiantPipe) id: string,
+    @Body(new ZodValidationPipe(deplacerCreneauSchema)) dto: DeplacerCreneauDto,
+    @UtilisateurConnecte() utilisateur: UtilisateurJwt,
+  ) {
+    return this.semaineService.deplacer(id, dto, utilisateur);
   }
 
   @Delete('creneaux/:id')

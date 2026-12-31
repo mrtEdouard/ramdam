@@ -2,19 +2,17 @@ import {
   ajouterJours,
   aplatLibre,
   aplatsTypes,
+  ecrireHeure,
+  libelleJour,
   libelleType,
   libellesMoment,
   lundiDe,
   materielDeLaSemaine,
   momentsJournee,
-  nomsJours,
-  numeroDuJour,
-  rangDuJour,
   type Creneau,
-  type Semaine,
 } from '@ramdam/shared';
 import { router, useLocalSearchParams } from 'expo-router';
-import { ArrowLeft, Plus, X } from 'lucide-react-native';
+import { ArrowLeft, CalendarClock, Plus, X } from 'lucide-react-native';
 import { useState } from 'react';
 import {
   ActivityIndicator,
@@ -27,32 +25,30 @@ import {
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Bouton } from '@/components/bouton';
-import { ChoixSemaine } from '@/components/choix-semaine';
-import { JoursSemaine } from '@/components/jours-semaine';
+import { Calendrier } from '@/components/calendrier';
 import { MessageErreur } from '@/components/message-erreur';
 import { couleurs, polices } from '@/constants/theme';
-import { useRequete } from '@/hooks/use-requete';
+import { useAgenda } from '@/hooks/use-agenda';
 import { appeler, ErreurApi } from '@/lib/api';
 import { duree } from '@/lib/format';
 import { jourDemande } from '@/lib/jour';
 import { sortirPlanning } from '@/lib/planning-pdf';
 import { useSession } from '@/session/session-context';
 
-// « Ma semaine » (RG-32) : un jour à la fois, matin, après-midi et soirée.
-export default function MaSemaine() {
+// L'agenda (RG-32, RG-34) : un jour à la fois, matin, après-midi et soirée.
+export default function Agenda() {
   const { session } = useSession();
   const { top } = useSafeAreaInsets();
   const parametres = useLocalSearchParams<{ jour?: string }>();
   const [jour, setJour] = useState(jourDemande(parametres.jour));
   const lundi = lundiDe(jour);
-  const { donnees, erreur, recharger } = useRequete<Semaine>(`/semaine?jour=${lundi}`);
+  const { donnees, erreur, recharger } = useAgenda(jour);
   const [erreurAction, setErreurAction] = useState<string | null>(null);
   const [envoi, setEnvoi] = useState(false);
 
-  // Pendant qu'une autre semaine se charge, on ne montre pas celle d'avant.
-  const semaine = donnees?.lundi === lundi ? donnees : null;
-  const creneaux = semaine?.creneaux ?? [];
-  const materiel = materielDeLaSemaine(creneaux);
+  const creneaux = donnees?.creneaux ?? [];
+  const deLaSemaine = creneaux.filter((c) => c.jour >= lundi && c.jour <= ajouterJours(lundi, 6));
+  const materiel = materielDeLaSemaine(deLaSemaine);
 
   async function retirer(creneau: Creneau) {
     setErreurAction(null);
@@ -91,27 +87,26 @@ export default function MaSemaine() {
         <ArrowLeft size={28} color={couleurs.encre} strokeWidth={2.5} />
       </Pressable>
       <Text style={styles.titre} accessibilityRole="header">
-        Ma semaine
+        Mon agenda
       </Text>
 
       <View style={styles.feuille}>
-        <ChoixSemaine lundi={lundi} changer={(decalage) => setJour(ajouterJours(jour, decalage))} />
-        <JoursSemaine lundi={lundi} creneaux={creneaux} choisi={jour} choisir={setJour} />
+        <Calendrier jour={jour} choisir={setJour} creneaux={creneaux} />
 
         <Text style={styles.titreJour} accessibilityRole="header">
-          {nomsJours[rangDuJour(jour)]} {numeroDuJour(jour)}
+          {libelleJour(jour)}
         </Text>
         {(erreur ?? erreurAction) && <MessageErreur message={(erreur ?? erreurAction)!} />}
-        {!semaine && !erreur && <ActivityIndicator color={couleurs.corail} />}
+        {!donnees && !erreur && <ActivityIndicator color={couleurs.corail} />}
 
-        {semaine &&
+        {donnees &&
           momentsJournee.map((moment) => (
             <View key={moment} style={styles.moment}>
               <View style={styles.enteteMoment}>
                 <Text style={styles.titreMoment}>{libellesMoment[moment]}</Text>
                 <Pressable
                   onPress={() =>
-                    router.push({ pathname: '/semaine/ajouter', params: { jour, moment } })
+                    router.push({ pathname: '/agenda/ajouter', params: { jour, moment } })
                   }
                   style={styles.ajouter}
                   accessibilityRole="button"
@@ -137,8 +132,8 @@ export default function MaSemaine() {
           </View>
         )}
         {/* Le PDF passe par le navigateur : l'app est utilisée depuis le site. */}
-        {Platform.OS === 'web' && creneaux.length > 0 && (
-          <Bouton titre="Sortir le planning en PDF" onPress={pdf} chargement={envoi} />
+        {Platform.OS === 'web' && deLaSemaine.length > 0 && (
+          <Bouton titre="Sortir la semaine en PDF" onPress={pdf} chargement={envoi} />
         )}
       </View>
     </ScrollView>
@@ -146,16 +141,22 @@ export default function MaSemaine() {
 }
 
 function Activite({ creneau, retirer }: { creneau: Creneau; retirer: () => void }) {
-  const { fiche, titre } = creneau;
+  const { id, fiche, titre, jour, moment, heure } = creneau;
   const { fond, texte } = fiche ? aplatsTypes[fiche.type] : aplatLibre;
   const textes = (
     <>
       <Text style={[styles.nomActivite, { color: texte }]} numberOfLines={2}>
         {titre}
       </Text>
-      {fiche && (
+      {(heure || fiche) && (
         <Text style={[styles.infosActivite, { color: texte }]}>
-          {libelleType(fiche)} · {duree(fiche.dureeMinutes)}
+          {[
+            heure && ecrireHeure(heure),
+            fiche && libelleType(fiche),
+            fiche && duree(fiche.dureeMinutes),
+          ]
+            .filter(Boolean)
+            .join(' · ')}
         </Text>
       )}
     </>
@@ -173,6 +174,19 @@ function Activite({ creneau, retirer }: { creneau: Creneau; retirer: () => void 
       ) : (
         <View style={styles.textesActivite}>{textes}</View>
       )}
+      <Pressable
+        onPress={() =>
+          router.push({
+            pathname: '/agenda/ajouter',
+            params: { creneauId: id, titre, jour, moment, ...(heure && { heure }) },
+          })
+        }
+        style={styles.retirer}
+        accessibilityRole="button"
+        accessibilityLabel={`Déplacer ${titre}`}
+      >
+        <CalendarClock size={21} color={texte} strokeWidth={2.25} />
+      </Pressable>
       <Pressable
         onPress={retirer}
         style={styles.retirer}
@@ -229,7 +243,7 @@ const styles = StyleSheet.create({
   textesActivite: { flex: 1, gap: 2, paddingVertical: 14, paddingLeft: 16 },
   nomActivite: { fontFamily: polices.titre, fontSize: 20, lineHeight: 24 },
   infosActivite: { fontFamily: polices.texteMoyen, fontSize: 14, lineHeight: 19 },
-  retirer: { width: 48, minHeight: 48, alignItems: 'center', justifyContent: 'center' },
+  retirer: { width: 46, minHeight: 48, alignItems: 'center', justifyContent: 'center' },
   materiel: { gap: 4, marginTop: 8 },
   titreMateriel: {
     fontFamily: polices.titre,

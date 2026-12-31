@@ -4,7 +4,7 @@ import { Bell } from 'lucide-react-native';
 import { Fragment, useState } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { ApercuSemaine } from '@/components/apercu-semaine';
+import { ApercuAgenda } from '@/components/apercu-agenda';
 import { Avatar } from '@/components/avatar';
 import { CarteFiche } from '@/components/carte-fiche';
 import { CarteUne } from '@/components/carte-une';
@@ -87,7 +87,7 @@ export default function Accueil() {
             )}
 
             <InviteTrouver />
-            <ApercuSemaine />
+            <ApercuAgenda />
 
             {aLaUne.donnees && (
               <View style={styles.une}>

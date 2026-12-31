@@ -15,6 +15,7 @@ import {
 import { Avatar } from '@/components/avatar';
 import { BoutonSignaler } from '@/components/bouton-signaler';
 import { Bouton } from '@/components/bouton';
+import { DossiersDeFiche } from '@/components/dossiers-de-fiche';
 import { Commentaires } from '@/components/commentaires';
 import { MessageErreur } from '@/components/message-erreur';
 import { aplatsTypes, couleurs, polices } from '@/constants/theme';
@@ -247,13 +248,15 @@ export default function DetailFiche() {
 
         {(fiche.statut === 'PUBLIEE' || fiche.estAuteur) && (
           <Bouton
-            titre="Mettre dans ma semaine"
+            titre="Mettre dans mon agenda"
             variante="secondaire"
             onPress={() =>
-              router.push({ pathname: '/semaine/ajouter', params: { ficheId: fiche.id } })
+              router.push({ pathname: '/agenda/ajouter', params: { ficheId: fiche.id } })
             }
           />
         )}
+
+        {(fiche.estAuteur || dansMaMalle) && <DossiersDeFiche ficheId={fiche.id} />}
 
         {fiche.objectifs.length > 0 && (
           <Section titre="Objectifs">

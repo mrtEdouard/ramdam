@@ -1,34 +1,33 @@
-import { ajouterJours, libelleSemaine } from '@ramdam/shared';
 import { ChevronLeft, ChevronRight } from 'lucide-react-native';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { couleurs, polices } from '@/constants/theme';
 
-// « Du 4 au 10 janvier 2027 », avec une flèche de chaque côté pour changer de semaine.
-export function ChoixSemaine({
-  lundi,
+// « Du 4 au 10 janvier 2027 » ou « Janvier 2027 », avec une flèche de chaque côté.
+export function ChoixPeriode({
+  libelle,
   changer,
 }: {
-  lundi: string;
-  changer: (decalage: number) => void;
+  libelle: string;
+  changer: (sens: 1 | -1) => void;
 }) {
   return (
     <View style={styles.ligne}>
       <Pressable
-        onPress={() => changer(-7)}
+        onPress={() => changer(-1)}
         style={styles.fleche}
         accessibilityRole="button"
-        accessibilityLabel={`Semaine d’avant : ${libelleSemaine(ajouterJours(lundi, -7))}`}
+        accessibilityLabel="Avant"
       >
         <ChevronLeft size={24} color={couleurs.encre} strokeWidth={2.5} />
       </Pressable>
       <Text style={styles.libelle} accessibilityLiveRegion="polite">
-        {libelleSemaine(lundi)}
+        {libelle}
       </Text>
       <Pressable
-        onPress={() => changer(7)}
+        onPress={() => changer(1)}
         style={styles.fleche}
         accessibilityRole="button"
-        accessibilityLabel={`Semaine d’après : ${libelleSemaine(ajouterJours(lundi, 7))}`}
+        accessibilityLabel="Après"
       >
         <ChevronRight size={24} color={couleurs.encre} strokeWidth={2.5} />
       </Pressable>

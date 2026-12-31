@@ -7,23 +7,23 @@ import { useRequete } from '@/hooks/use-requete';
 import { jourLocal } from '@/lib/jour';
 
 // Sur l'accueil : la semaine en cours d'un coup d'œil. Un appui sur un jour l'ouvre.
-export function ApercuSemaine() {
+export function ApercuAgenda() {
   const aujourdhui = jourLocal();
   const { donnees } = useRequete<Semaine>(`/semaine?jour=${aujourdhui}`);
   return (
     <View style={styles.bloc}>
       <View style={styles.entete}>
         <Text style={styles.titre} accessibilityRole="header">
-          Ma semaine
+          Mon agenda
         </Text>
-        <Link href="/semaine" style={styles.lien} accessibilityLabel="Ouvrir ma semaine">
+        <Link href="/agenda" style={styles.lien} accessibilityLabel="Ouvrir mon agenda">
           Ouvrir
         </Link>
       </View>
       <JoursSemaine
         lundi={lundiDe(aujourdhui)}
         creneaux={donnees?.creneaux}
-        choisir={(jour) => router.push({ pathname: '/semaine', params: { jour } })}
+        choisir={(jour) => router.push({ pathname: '/agenda', params: { jour } })}
       />
     </View>
   );

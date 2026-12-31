@@ -177,4 +177,57 @@ describe('Règles métier tenues par la base (e2e)', () => {
     await appeler(app).delete(`/semaine/creneaux/${planifiee.id}`).set(auth(lea)).expect(204);
     expect(await lire(lea)).toHaveLength(1);
   });
+
+  it('une activité se déplace dans l’agenda, et son heure décide du moment (RG-34)', async () => {
+    const { body: creneau } = await appeler(app)
+      .post('/semaine/creneaux')
+      .set(auth(lecteur))
+      .send({ jour: '2027-03-31', moment: 'MATIN', titre: 'Piscine' })
+      .expect(201);
+    const deplacer = (compte: { jeton: string }) =>
+      appeler(app)
+        .patch(`/semaine/creneaux/${creneau.id}`)
+        .set(auth(compte))
+        .send({ jour: '2027-04-20', moment: 'MATIN', heure: '20:45' });
+    await deplacer(auteur).expect(404);
+    await deplacer(lecteur).expect(200);
+
+    const mois = async (jour: string) =>
+      (await appeler(app).get(`/semaine/mois?jour=${jour}`).set(auth(lecteur)).expect(200)).body
+        .creneaux as object[];
+    expect(await mois('2027-03-15')).toEqual([]);
+    expect(await mois('2027-04-01')).toMatchObject([
+      { titre: 'Piscine', jour: '2027-04-20', moment: 'SOIREE', heure: '20:45' },
+    ]);
+  });
+
+  it('range la galerie dans des dossiers privés, sans perdre de fiche (RG-35)', async () => {
+    const creer = (nom: string) => appeler(app).post('/dossiers').set(auth(lecteur)).send({ nom });
+    const { body: ete } = await creer('Été 2026').expect(201);
+    await creer('été 2026').expect(409);
+
+    const ranger = (compte: { jeton: string }) =>
+      appeler(app).put(`/dossiers/${ete.id}/fiches/${ficheId}`).set(auth(compte));
+    // La fiche doit d'abord être dans la galerie ; le dossier d'un autre n'existe pas pour moi.
+    await appeler(app).delete(`/fiches/${ficheId}/malle`).set(auth(lecteur));
+    await ranger(lecteur).expect(404);
+    await appeler(app).put(`/fiches/${ficheId}/malle`).set(auth(lecteur)).expect(200);
+    await ranger(lecteur).expect(204);
+    await ranger(lecteur).expect(204);
+    await ranger(auteur).expect(404);
+
+    const lister = async (compte: { jeton: string }) =>
+      (await appeler(app).get('/dossiers').set(auth(compte)).expect(200)).body as object[];
+    expect(await lister(lecteur)).toEqual([{ id: ete.id, nom: 'Été 2026', ficheIds: [ficheId] }]);
+    expect(await lister(auteur)).toEqual([]);
+
+    await appeler(app)
+      .patch(`/dossiers/${ete.id}`)
+      .set(auth(lecteur))
+      .send({ nom: 'Été 2027' })
+      .expect(204);
+    await appeler(app).delete(`/dossiers/${ete.id}`).set(auth(lecteur)).expect(204);
+    expect(await lister(lecteur)).toEqual([]);
+    await appeler(app).get(`/fiches/${ficheId}`).set(auth(lecteur)).expect(200);
+  });
 });

@@ -1,111 +1,150 @@
 import {
-  ajouterJours,
   aplatsTypes,
+  ecrireHeure,
+  libelleJour,
   libelleType,
   libellesMoment,
-  lundiDe,
+  lireHeure,
+  momentDe,
   momentsJournee,
-  nomsJours,
-  rangDuJour,
   type Creneau,
   type FicheResume,
   type MomentJournee,
-  type Semaine,
 } from '@ramdam/shared';
-import { Link, router, useLocalSearchParams } from 'expo-router';
+import { Link, router, Stack, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { ActivityIndicator, Pressable, StyleSheet, Text, View } from 'react-native';
 import { Bouton } from '@/components/bouton';
+import { Calendrier } from '@/components/calendrier';
 import { ChampTexte } from '@/components/champ-texte';
-import { ChoixSemaine } from '@/components/choix-semaine';
 import { EcranFormulaire } from '@/components/ecran-formulaire';
-import { JoursSemaine } from '@/components/jours-semaine';
 import { MessageErreur } from '@/components/message-erreur';
 import { Puce } from '@/components/puce';
 import { useToast } from '@/components/toast';
 import { couleurs, polices } from '@/constants/theme';
+import { useAgenda } from '@/hooks/use-agenda';
 import { useRequete } from '@/hooks/use-requete';
 import { appeler, ErreurApi } from '@/lib/api';
 import { duree } from '@/lib/format';
 import { jourDemande } from '@/lib/jour';
 import { useSession } from '@/session/session-context';
 
-type Parametres = { jour?: string; moment?: MomentJournee; ficheId?: string };
+type Parametres = {
+  jour?: string;
+  moment?: MomentJournee;
+  heure?: string;
+  // Depuis une fiche : il reste à choisir quand.
+  ficheId?: string;
+  // Pour déplacer une activité déjà dans l'agenda.
+  creneauId?: string;
+  titre?: string;
+};
 
-// Deux entrées : depuis une fiche (il reste à choisir quand), ou depuis un moment de la semaine
-// (il reste à choisir quoi).
-export default function AjouterALaSemaine() {
+// Trois entrées : une fiche à placer, une activité à déplacer, ou un moment de l'agenda à remplir.
+export default function PlacerDansAgenda() {
   const { session } = useSession();
   const afficherToast = useToast();
   const parametres = useLocalSearchParams<Parametres>();
-  const { ficheId } = parametres;
+  const { ficheId, creneauId } = parametres;
   const [jour, setJour] = useState(jourDemande(parametres.jour));
-  const [moment, setMoment] = useState<MomentJournee>(parametres.moment ?? 'MATIN');
+  const [momentChoisi, setMoment] = useState<MomentJournee>(parametres.moment ?? 'MATIN');
+  const [saisieHeure, setSaisieHeure] = useState(
+    parametres.heure ? ecrireHeure(parametres.heure) : '',
+  );
   const [titre, setTitre] = useState('');
   // Ce qui est en train d'être ajouté : l'identifiant d'une fiche, ou « libre ».
   const [envoi, setEnvoi] = useState<string | null>(null);
   const [erreur, setErreur] = useState<string | null>(null);
-  const lundi = lundiDe(jour);
-  const semaine = useRequete<Semaine>(`/semaine?jour=${lundi}`).donnees;
+  const [erreurHeure, setErreurHeure] = useState<string | undefined>();
+  const agenda = useAgenda(jour).donnees;
 
-  async function ajouter(activite: { ficheId: string } | { titre: string }) {
+  // RG-34 : une heure écrite décide du moment.
+  const heure = lireHeure(saisieHeure);
+  const moment = heure ? momentDe(heure) : momentChoisi;
+
+  async function placer(activite: { ficheId: string } | { titre: string } | null) {
     if (envoi) {
       return;
     }
-    setEnvoi('ficheId' in activite ? activite.ficheId : 'libre');
+    if (saisieHeure.trim() && !heure) {
+      setErreurHeure('Écris une heure, par exemple 14h30');
+      return;
+    }
+    setEnvoi(activite && 'ficheId' in activite ? activite.ficheId : 'libre');
     setErreur(null);
     try {
-      const creneau = await appeler<Creneau>('POST', '/semaine/creneaux', session!.jeton, {
-        jour,
-        moment,
-        ...activite,
-      });
+      const creneau = await appeler<Creneau>(
+        activite ? 'POST' : 'PATCH',
+        activite ? '/semaine/creneaux' : `/semaine/creneaux/${creneauId}`,
+        session!.jeton,
+        { jour, moment, heure, ...activite },
+      );
       afficherToast(
-        `${creneau.titre} : ${nomsJours[rangDuJour(jour)].toLowerCase()}, ${libellesMoment[moment].toLowerCase()}`,
+        `${creneau.titre} : ${libelleJour(jour).toLowerCase()}, ${
+          heure ? ecrireHeure(heure) : libellesMoment[moment].toLowerCase()
+        }`,
       );
       if (router.canGoBack()) {
         router.back();
       } else {
-        router.replace({ pathname: '/semaine', params: { jour } });
+        router.replace({ pathname: '/agenda', params: { jour } });
       }
     } catch (e) {
-      setErreur(e instanceof ErreurApi ? e.message : 'Impossible d’ajouter l’activité.');
+      setErreur(e instanceof ErreurApi ? e.message : 'Impossible d’enregistrer l’activité.');
       setEnvoi(null);
     }
   }
 
   return (
     <EcranFormulaire>
-      <View>
-        <ChoixSemaine lundi={lundi} changer={(decalage) => setJour(ajouterJours(jour, decalage))} />
-        <JoursSemaine
-          lundi={lundi}
-          creneaux={semaine?.lundi === lundi ? semaine.creneaux : []}
-          choisi={jour}
-          choisir={setJour}
-        />
-      </View>
+      {creneauId && (
+        <>
+          <Stack.Screen options={{ title: 'Déplacer' }} />
+          <Text style={styles.titre} accessibilityRole="header">
+            {parametres.titre}
+          </Text>
+        </>
+      )}
+      <Calendrier jour={jour} choisir={setJour} creneaux={agenda?.creneaux ?? []} />
+      <Text style={styles.titre}>{libelleJour(jour)}</Text>
       <View style={styles.puces}>
         {momentsJournee.map((valeur) => (
           <Puce
             key={valeur}
             libelle={libellesMoment[valeur]}
             choisie={moment === valeur}
-            onPress={() => setMoment(valeur)}
+            onPress={() => {
+              setMoment(valeur);
+              // L'heure écrite est dans un autre moment : elle ne vaut plus.
+              if (heure && momentDe(heure) !== valeur) {
+                setSaisieHeure('');
+              }
+            }}
           />
         ))}
       </View>
+      <ChampTexte
+        libelle="À quelle heure ? (facultatif)"
+        placeholder="14h30"
+        value={saisieHeure}
+        onChangeText={(texte) => {
+          setSaisieHeure(texte);
+          setErreurHeure(undefined);
+        }}
+        maxLength={7}
+        erreur={erreurHeure}
+      />
       {erreur && <MessageErreur message={erreur} />}
 
-      {ficheId ? (
+      {ficheId || creneauId ? (
         <Bouton
-          titre="Mettre dans ma semaine"
-          onPress={() => ajouter({ ficheId })}
+          titre={creneauId ? 'Déplacer ici' : 'Mettre dans mon agenda'}
+          onPress={() => placer(ficheId ? { ficheId } : null)}
           chargement={envoi !== null}
         />
       ) : (
         <>
-          <ChoixFiche choisir={(id) => ajouter({ ficheId: id })} envoi={envoi} />
+          <ChoixFiche choisir={(id) => placer({ ficheId: id })} envoi={envoi} />
           <ChampTexte
             libelle="Ou écris autre chose"
             placeholder="Piscine, goûter, réunion…"
@@ -113,12 +152,12 @@ export default function AjouterALaSemaine() {
             onChangeText={setTitre}
             maxLength={80}
             returnKeyType="done"
-            onSubmitEditing={() => titre.trim() && ajouter({ titre })}
+            onSubmitEditing={() => titre.trim() && placer({ titre })}
           />
           {titre.trim() !== '' && (
             <Bouton
               titre="Ajouter"
-              onPress={() => ajouter({ titre })}
+              onPress={() => placer({ titre })}
               chargement={envoi === 'libre'}
             />
           )}
@@ -145,7 +184,7 @@ function ChoixFiche({ choisir, envoi }: { choisir: (id: string) => void; envoi: 
       {!charge && !erreur && <ActivityIndicator color={couleurs.corail} />}
       {charge && fiches.length === 0 && (
         <Text style={styles.vide}>
-          Ta galerie est vide. Ouvre une activité et appuie sur « Mettre dans ma semaine ».
+          Ta galerie est vide. Ouvre une activité et appuie sur « Mettre dans mon agenda ».
         </Text>
       )}
       {fiches.map((fiche) => {

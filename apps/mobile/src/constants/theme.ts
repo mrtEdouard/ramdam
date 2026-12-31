@@ -41,6 +41,13 @@ export function aplatPseudo(pseudo: string): Aplat {
   return aplatsEquipes[somme % aplatsEquipes.length];
 }
 
+// Toujours la même couleur pour un même dossier de la galerie (ni violet ni gris).
+const aplatsDossiers = [0, 1, 2, 3, 5, 6].map((rang) => aplatsEquipes[rang]);
+export function aplatDossier(id: string): Aplat {
+  const somme = [...id].reduce((total, lettre) => total + lettre.charCodeAt(0), 0);
+  return aplatsDossiers[somme % aplatsDossiers.length];
+}
+
 // Noms des polices chargées dans app/_layout.tsx.
 export const polices = {
   logo: 'BricolageGrotesque_800ExtraBold',

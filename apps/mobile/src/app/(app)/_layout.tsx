@@ -31,8 +31,10 @@ export default function LayoutApp() {
         <Stack.Screen name="fiches/[id]/modifier" options={{ title: 'Modifier la fiche' }} />
         <Stack.Screen name="fiches/nouvelle" options={{ title: 'Nouvelle fiche' }} />
         <Stack.Screen name="trouver" options={{ headerShown: false }} />
-        <Stack.Screen name="semaine/index" options={{ headerShown: false }} />
-        <Stack.Screen name="semaine/ajouter" options={{ title: 'Mettre dans ma semaine' }} />
+        <Stack.Screen name="agenda/index" options={{ headerShown: false }} />
+        <Stack.Screen name="agenda/ajouter" options={{ title: 'Mettre dans mon agenda' }} />
+        <Stack.Screen name="dossiers/nouveau" options={{ title: 'Nouveau dossier' }} />
+        <Stack.Screen name="dossiers/[id]" options={{ headerShown: false }} />
         <Stack.Screen name="offres/[id]/index" options={{ title: 'Offre' }} />
         <Stack.Screen name="profil" options={{ title: 'Profil' }} />
         <Stack.Screen name="modifier-profil" options={{ title: 'Modifier le profil' }} />

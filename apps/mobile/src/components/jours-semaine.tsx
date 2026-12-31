@@ -2,6 +2,7 @@ import {
   aplatLibre,
   aplatsTypes,
   joursDeLaSemaine,
+  libelleJour,
   nomsJours,
   numeroDuJour,
   type Creneau,
@@ -15,10 +16,13 @@ type Props = {
   creneaux?: Creneau[];
   choisi?: string;
   choisir: (jour: string) => void;
+  // Dans le calendrier du mois : des cases plus basses, sans l'initiale du jour,
+  // et les jours des mois voisins en gris.
+  mois?: string;
 };
 
 // Les sept jours côte à côte. Sous chaque jour, un trait par activité, à la couleur de son type.
-export function JoursSemaine({ lundi, creneaux = [], choisi, choisir }: Props) {
+export function JoursSemaine({ lundi, creneaux = [], choisi, choisir, mois }: Props) {
   const aujourdhui = jourLocal();
   return (
     <View style={styles.jours}>
@@ -31,13 +35,14 @@ export function JoursSemaine({ lundi, creneaux = [], choisi, choisir }: Props) {
             onPress={() => choisir(jour)}
             style={[
               styles.jour,
+              mois !== undefined && styles.jourDuMois,
               jour === aujourdhui && styles.aujourdhui,
               actif && styles.jourChoisi,
             ]}
             accessibilityRole="button"
             accessibilityState={{ selected: actif }}
             accessibilityLabel={[
-              `${nomsJours[rang]} ${numeroDuJour(jour)}`,
+              libelleJour(jour),
               jour === aujourdhui && 'aujourd’hui',
               activites.length > 0 &&
                 `${activites.length} activité${activites.length > 1 ? 's' : ''}`,
@@ -45,10 +50,20 @@ export function JoursSemaine({ lundi, creneaux = [], choisi, choisir }: Props) {
               .filter(Boolean)
               .join(', ')}
           >
-            <Text style={[styles.lettre, actif && styles.texteChoisi]}>{nomsJours[rang][0]}</Text>
-            <Text style={[styles.numero, actif && styles.texteChoisi]}>{numeroDuJour(jour)}</Text>
+            {mois === undefined && (
+              <Text style={[styles.lettre, actif && styles.texteChoisi]}>{nomsJours[rang][0]}</Text>
+            )}
+            <Text
+              style={[
+                styles.numero,
+                mois !== undefined && !jour.startsWith(mois) && styles.horsMois,
+                actif && styles.texteChoisi,
+              ]}
+            >
+              {numeroDuJour(jour)}
+            </Text>
             <View style={styles.traits}>
-              {activites.slice(0, 4).map(({ id, fiche }) => (
+              {activites.slice(0, mois === undefined ? 4 : 3).map(({ id, fiche }) => (
                 <View
                   key={id}
                   style={[
@@ -78,6 +93,8 @@ const styles = StyleSheet.create({
     borderWidth: 2,
     borderColor: 'transparent',
   },
+  jourDuMois: { minHeight: 60, paddingVertical: 4 },
+  horsMois: { color: couleurs.encre3 },
   aujourdhui: { borderColor: couleurs.encre },
   jourChoisi: { backgroundColor: couleurs.encre, borderColor: couleurs.encre },
   lettre: { fontFamily: polices.texteMoyen, fontSize: 13, lineHeight: 17, color: couleurs.encre },

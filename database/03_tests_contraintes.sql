@@ -257,6 +257,12 @@ SELECT pg_temp.doit_echouer('RG-32 activité sans nom dans le planning',
   $q$INSERT INTO creneau (utilisateur_id, jour, moment, titre)
      VALUES ('00000000-0000-0000-0000-000000000004', '2027-01-05', 'MATIN', '  ')$q$);
 
+-- RG-35 : pas deux dossiers du même nom, majuscules ou non
+SELECT pg_temp.doit_echouer('RG-35 deux dossiers du même nom',
+  $q$INSERT INTO dossier (utilisateur_id, nom)
+     VALUES ('00000000-0000-0000-0000-000000000004', 'Colo'),
+            ('00000000-0000-0000-0000-000000000004', 'COLO')$q$);
+
 -- Sécurité : le rôle applicatif ne peut pas modifier l'XP lui-même
 SET LOCAL ROLE ramdam_app;
 SELECT pg_temp.doit_echouer('Sécurité : ramdam_app modifie le total d''XP',

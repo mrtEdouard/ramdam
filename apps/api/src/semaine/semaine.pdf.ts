@@ -2,6 +2,7 @@ import { fileURLToPath } from 'node:url';
 import {
   aplatLibre,
   aplatsTypes,
+  ecrireHeure,
   joursDeLaSemaine,
   libelleSemaine,
   libellesMoment,
@@ -153,7 +154,7 @@ type Cadre = { x: number; y: number; largeur: number; hauteur: number };
 
 function dessinerActivite(
   pdf: PDFKit.PDFDocument,
-  { titre, fiche }: Creneau,
+  { titre, fiche, heure }: Creneau,
   { x, y, largeur, hauteur }: Cadre,
 ) {
   const { fond, texte } = fiche ? aplatsTypes[fiche.type] : aplatLibre;
@@ -166,7 +167,10 @@ function dessinerActivite(
     .font('gras')
     .fontSize(10)
     .fillColor(texte)
-    .text(sansEmoji(titre), x + 7, y + 6, { ...options, height: Math.max(placeTitre, 13) });
+    .text(`${heure ? `${ecrireHeure(heure)} ` : ''}${sansEmoji(titre)}`, x + 7, y + 6, {
+      ...options,
+      height: Math.max(placeTitre, 13),
+    });
   if (avecInfos) {
     pdf
       .font('texte')

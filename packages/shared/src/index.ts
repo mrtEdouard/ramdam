@@ -5,6 +5,7 @@ export * from './niveaux.js';
 export * from './fiches.js';
 export * from './aplats.js';
 export * from './semaine.js';
+export * from './dossiers.js';
 export * from './offres.js';
 export * from './notifications.js';
 export * from './commentaires.js';
