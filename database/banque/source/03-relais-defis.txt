@@ -1,0 +1,146 @@
+# Le relais des serveurs
+S|5-13|15|8-24|P|S|o
+o:Équilibre, Coordination, Esprit d'équipe
+m:Plateaux ou assiettes en carton, Gobelets en plastique, Plots
+p:Chaque équipe est en file derrière une ligne, avec un plateau et trois gobelets remplis d'eau au tiers.
+d:Le premier porte le plateau jusqu'au plot, en fait le tour et revient. / Il passe le plateau au suivant sans poser les gobelets. / À la fin, on verse l'eau restante dans un verre. / L'équipe qui a le plus d'eau marque deux points, la plus rapide en marque un.
+v:À l'intérieur, remplace l'eau par des balles légères.
+s:Sèche le sol s'il devient glissant.
+# Le relais de l'éponge
+S|5-14|15|8-30|E|S,O|o
+o:Coopérer, Vitesse, Se rafraîchir
+m:Grosses éponges, Seaux, Bouteilles vides
+p:Un seau plein au départ, une bouteille vide à 10 m pour chaque équipe.
+d:Le premier trempe l'éponge, court et la presse au-dessus de la bouteille. / Il revient donner l'éponge au suivant. / La première équipe qui remplit sa bouteille gagne.
+v:L'éponge se passe de main en main au-dessus de la tête, dans une file immobile.
+s:Joue sur l'herbe, avec des chaussures.
+# La chenille aveugle
+J|7-15|15|8-24|P|O|o
+o:Confiance, Communiquer, Écoute
+m:Bandeaux, Plots
+p:Chaque équipe forme une file, mains sur les épaules du joueur de devant. Tous ont les yeux bandés, sauf le dernier.
+d:Le dernier guide la chenille sans parler : une pression sur l'épaule droite pour tourner à droite, à gauche pour la gauche, les deux pour avancer. / Le signal passe d'épaule en épaule jusqu'à la tête. / La chenille doit ramasser un objet ou passer une porte de plots. / On change de guide après chaque parcours.
+s:Marche lente, sur un terrain sans obstacle dur.
+# Le relais déguisé
+S|5-13|15|8-24|P|S,E|o
+o:Vitesse, Esprit d'équipe, S'amuser ensemble
+m:Vêtements larges, Chapeaux, Plots
+p:Place devant chaque équipe un sac avec les mêmes vêtements : chapeau, grand pull, écharpe, gants.
+d:Le premier enfile tout, court jusqu'au plot et revient. / Il se déshabille, et le suivant enfile les vêtements à son tour, avec l'aide des autres. / La première équipe qui a fait passer tout le monde gagne. / Finis par une photo de groupe ou un défilé.
+s:Évite les vêtements qui traînent au sol. L'écharpe se pose sur les épaules sans tour de cou.
+# Le relais de la cuillère
+S|4-11|10|6-30|P|S,K|o
+o:Équilibre, Concentration, Patience
+m:Cuillères, Balles de ping-pong, Plots
+p:Un aller-retour de 8 m pour chaque équipe.
+d:Chaque joueur porte une balle dans une cuillère tenue d'une main, autour du plot. / Si la balle tombe, il s'arrête, la remet et repart. / Il transmet la cuillère au suivant. / On rejoue en tenant la cuillère de l'autre main.
+v:Ajoute des obstacles bas ou un petit slalom.
+s:La cuillère se tient à la main, jamais dans la bouche pendant une course.
+# La course en sac
+S|5-14|15|6-24|E|S|o
+o:Motricité, Équilibre, S'encourager
+m:Sacs en toile solides, Plots
+p:Choisis un terrain en herbe. Trace un parcours de 10 m avec un plot à contourner.
+d:Chaque joueur entre dans le sac et le tient à deux mains. / Il saute jusqu'au plot et revient passer le sac au suivant. / On ne court pas dans le sac : on saute à pieds joints. / L'équipe qui termine en premier gagne la manche.
+s:Laisse 2 m entre les couloirs et un espace d'arrêt.
+# La course à trois pieds
+S|6-14|15|8-30|E|S,O|o
+o:Se synchroniser, Communiquer, Coopérer
+m:Foulards larges, Plots
+p:Les joueurs se mettent par deux, de taille proche. Relie leurs chevilles voisines avec un foulard large, sans serrer.
+d:Laisse 3 minutes pour s'entraîner à marcher ensemble. / Chaque duo fait l'aller-retour autour du plot. / Le duo suivant part quand le précédent franchit la ligne. / On discute de ce qui aide : compter, se tenir par l'épaule.
+s:Sur l'herbe, en marchant vite plutôt qu'en courant. Le foulard doit pouvoir glisser.
+# Le relais des tuyaux
+J|7-17|20|6-24|P|O|o
+o:Coopérer, Précision, Garder son calme
+m:Demi-tuyaux ou carton plié en gouttière, Billes, Un seau
+p:Chaque joueur a une gouttière. Le seau d'arrivée est à 8 m.
+d:La bille part de la première gouttière et roule de l'une à l'autre. / Quand la bille est passée, le joueur court se replacer au bout de la file. / Personne ne touche la bille avec la main. / Si elle tombe, l'équipe repart du début. / On compte les billes arrivées en 5 minutes.
+s:Billes interdites avec les enfants qui portent encore des objets à la bouche.
+# Le parcours de l'agent secret
+S|5-12|30|5-24|P|S|n
+o:Motricité, Se dépasser, Contrôler ses gestes
+m:Plots, Cordes, Cerceaux, Tapis, Laine
+p:Installe huit ateliers : ramper, sauter, slalomer, marcher en équilibre, viser, passer entre des fils de laine.
+d:Fais une démonstration lente du parcours. / Chaque agent part 20 secondes après le précédent. / Il se chronomètre une première fois, puis essaie d'améliorer son propre temps. / Toucher un fil ajoute 5 secondes.
+v:À la fin, une mission de mémoire : retrouver cinq objets vus pendant le parcours.
+s:Fils de laine fins, tendus assez bas et loin des zones de course. Un adulte se tient à l'atelier d'équilibre.
+# Les jeux des pays inventés
+S|6-14|90|16-60|E|S,O|o
+o:Esprit d'équipe, Se dépasser, S'encourager
+m:Ballons, Cerceaux, Plots, Chronomètre, Feuilles
+p:Prépare six ateliers de 10 minutes et une feuille de route par équipe. Chaque équipe se choisit un pays inventé et un drapeau.
+d:Ouvre les jeux avec un défilé des équipes. / Les équipes tournent d'atelier en atelier au signal : lancer dans un cerceau, saut en longueur sans élan, relais, équilibre, adresse, corde à sauter. / À chaque atelier, on note le résultat de toute l'équipe. / Ajoute des points de fair-play. / Termine par une remise de médailles fabriquées par les enfants.
+v:Les équipes inventent la dernière épreuve.
+s:Prévois un point d'eau à l'ombre et un animateur par zone.
+# Le tir à la corde
+S|7-16|15|8-24|E|S,O|o
+o:Se synchroniser, Esprit d'équipe, Force
+m:Une grosse corde, Un foulard, Craies
+p:Équilibre les équipes. Marque le milieu de la corde avec un foulard et trace deux lignes au sol, à 2 m de part et d'autre.
+d:Les équipes prennent la corde à deux mains et la tendent sans tirer. / Au signal, elles tirent ensemble. / La manche est gagnée quand le foulard passe la ligne. / On joue en deux manches gagnantes et on change de côté.
+s:On n'enroule jamais la corde autour de la main, du bras ou de la taille. Au coup de sifflet, on arrête de tirer sans lâcher d'un coup.
+# Les sauts à la corde collectifs
+S|7-16|20|5-20|P|S,O|n
+o:Rythme, Se synchroniser, Persévérer
+m:Une longue corde
+p:Deux personnes font tourner la corde lentement et régulièrement.
+d:Chacun apprend d'abord à entrer, à sauter une fois et à sortir. / On fait ensuite entrer les joueurs un par un. / Le groupe compte les sauts réussis tous ensemble. / On note le record et on essaie de le battre dans la semaine.
+v:Traverser la corde sans sauter, juste en choisissant le bon moment.
+# Le relais dessiné
+J|6-13|20|8-24|P|C,O|o
+o:Observation, Coopérer, Mémoriser
+m:Feuilles, Feutres, Un dessin modèle
+p:Cache un dessin simple à 10 m des équipes. Chaque équipe a une feuille et des feutres.
+d:Un joueur court regarder le modèle pendant 10 secondes. / Il revient et dessine une seule partie. / Le suivant part à son tour et complète. / Après 10 minutes, on compare les dessins au modèle : un point par détail exact.
+v:Le joueur qui a vu ne dessine pas : il décrit, et un coéquipier dessine.
+# La pyramide de gobelets
+J|6-16|15|4-24|I|O,L|o
+o:Coopérer, Précision, Communiquer
+m:10 gobelets par équipe, Un élastique par équipe, Ficelle
+p:Attache quatre morceaux de ficelle à chaque élastique. Donne dix gobelets à chaque équipe de quatre.
+d:Chaque joueur tient une ficelle. En tirant, l'élastique s'ouvre ; en relâchant, il serre le gobelet. / L'équipe construit une pyramide de dix gobelets sans les toucher avec les mains. / Un gobelet tombé se reprend avec l'élastique. / La première pyramide debout pendant 5 secondes gagne.
+v:Un joueur sur deux ferme les yeux et se laisse guider.
+# Le ballon de baudruche infernal
+J|4-12|10|5-30|I|S,O|n
+o:Coordination, Coopérer, Réagir vite
+m:Ballons de baudruche
+p:Dégage l'espace. Un ballon pour trois enfants.
+d:Le groupe garde un ballon en l'air sans l'attraper. / Toutes les 30 secondes, on en ajoute un autre. / Quand un ballon touche le sol, on compte le temps tenu. / On recommence pour battre le record.
+v:Interdis les mains, puis autorise seulement la tête et les coudes.
+s:Demande d'abord si quelqu'un est allergique au latex. Les ballons dégonflés et les morceaux éclatés restent hors de portée des moins de 8 ans : risque d'étouffement.
+# Les défis d'une minute
+J|7-16|30|6-30|I|S,O|o
+o:Précision, Garder son calme, Encourager
+m:Gobelets, Pailles, Balles de ping-pong, Pâtes sèches, Chronomètre
+p:Prépare cinq tables de défis. Écris la consigne sur chaque table.
+d:Chaque défi dure une minute : empiler et désempiler dix gobelets, déplacer des pâtes avec une paille en papier, faire rebondir une balle dans un verre, trier des objets d'une main, faire tenir six écrous en tour. / Les équipes désignent un joueur différent à chaque table. / Un défi réussi vaut trois points, à moitié réussi un point. / Laisse l'équipe choisir son défi final.
+s:Une paille par personne. Pas d'écrous ni de billes avec les moins de 6 ans.
+# Le relais à l'aveugle
+J|8-16|20|8-24|P|O|o
+o:Confiance, Communiquer clairement, Écoute
+m:Bandeaux, Plots, Objets variés
+p:Répartis des objets mous dans une zone fermée. Chaque équipe a un joueur aux yeux bandés et une voix pour le guider.
+d:Le guide reste derrière la ligne et dirige son coéquipier à la voix. / Le joueur ramasse un objet de sa couleur et le rapporte. / Les rôles changent à chaque objet. / Après 6 minutes, on compte. / Demande à chacun ce qui l'a le mieux aidé.
+s:Un animateur reste dans la zone pour éviter que deux joueurs se cognent.
+# La grande lessive
+S|5-12|15|8-24|E|S|o
+o:Motricité fine, Vitesse, Coopérer
+m:Une corde, Pinces à linge, Vêtements ou tissus
+p:Tends une corde à hauteur des enfants. Chaque équipe a une bassine de vêtements et des pinces.
+d:Le premier court étendre un vêtement avec deux pinces. / Il revient toucher la main du suivant. / Quand tout est étendu, on fait le contraire : on décroche et on plie. / Le linge tombé doit être raccroché avant de continuer.
+s:Signale la corde et retire-la dès la fin du jeu.
+# Le parcours de la fourmi
+S|4-9|20|6-20|P|S,O|n
+o:Porter à plusieurs, Coopérer, Motricité
+m:Cartons légers, Draps, Plots
+p:Des cartons de tailles variées sont à un bout du terrain. La fourmilière est à l'autre bout.
+d:Les fourmis rapportent les cartons à la fourmilière. / Les gros cartons se portent à deux ou à trois. / On passe sous un pont, puis autour des plots. / Une fois tout rapporté, le groupe construit la plus haute fourmilière possible.
+s:Cartons vides et sans agrafes.
+# La bataille des chaussures
+J|5-12|10|8-40|I|S,O|o
+o:Vitesse, Observation, S'entraider
+p:Tout le monde enlève ses chaussures et les met en tas au milieu. L'animateur mélange.
+d:Deux équipes sont derrière leur ligne. / Au signal, chacun cherche ses deux chaussures, les met et revient. / Les joueurs revenus peuvent donner des indices, sans quitter la ligne. / La première équipe entièrement chaussée gagne.
+v:Chacun rapporte une chaussure au hasard et doit trouver son propriétaire.
+s:On marche vite, on ne se jette pas sur le tas.

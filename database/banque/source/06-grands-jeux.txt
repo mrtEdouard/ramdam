@@ -1,0 +1,223 @@
+# La capture du drapeau
+G|8-17|75|16-60|E|S,L,O|o
+o:Stratégie, Esprit d'équipe, Se repérer dans l'espace
+m:2 drapeaux, Foulards de 2 couleurs, Plots, Sifflet
+p:Partage un grand terrain ou un bois connu en deux camps. Chaque équipe place son drapeau dans une zone visible et marque sa prison.
+d:Chaque joueur porte un foulard à la ceinture : c'est sa vie. / Dans le camp adverse, un joueur qui perd son foulard va en prison. / Un coéquipier libère un prisonnier en le touchant : tous deux rentrent sans être inquiétés. / Il faut prendre le drapeau adverse et le ramener dans son camp sans perdre sa vie. / On joue en trois manches, avec un temps de stratégie entre chacune.
+v:Ajoute un éclaireur par équipe, qui a deux vies.
+s:Délimite le terrain avec de la rubalise, interdis de garder son drapeau à moins de 5 m et place un animateur dans chaque camp.
+# La chasse au trésor des pirates
+G|6-11|90|10-40|E|D,O,L|o
+o:Coopérer, Observation, Résoudre des énigmes
+m:Messages codés, Une carte dessinée, Un coffre, Un trésor à partager
+p:Cache six indices à l'avance, dans un ordre différent pour chaque équipe. Dessine une carte et découpe-la en six morceaux.
+d:Raconte l'histoire : le capitaine a disparu et a laissé son trésor à un équipage digne de lui. / Chaque équipe résout une énigme qui mène à une épreuve : adresse, chant, mémoire, nœud, devinette, observation. / Une épreuve réussie donne un morceau de carte. / Avec les six morceaux, l'équipe découvre l'emplacement du coffre. / Le trésor se partage entre tous les équipages.
+v:Pour les plus petits, remplace les textes par des photos des lieux.
+s:Un adulte par équipe avec les moins de 8 ans. Rien n'est caché en hauteur ni près de l'eau.
+# L'enquête grandeur nature
+G|8-15|90|12-50|P|L,O,E|o
+o:Déduire, Écoute, Esprit d'équipe
+m:Fiches de suspects, Indices, Costumes, Carnets
+p:Écris une histoire simple : un objet volé, six suspects, un lieu, un moyen. Chaque animateur joue un suspect et connaît son alibi.
+d:Présente la scène : la recette secrète du cuisinier a disparu. / Les équipes interrogent les suspects et relèvent les indices répartis dans le centre. / Chaque indice permet d'éliminer un suspect, un lieu ou un moyen. / Une équipe qui pense savoir rend une accusation écrite. Si elle se trompe, elle attend 10 minutes. / Tout le monde se retrouve pour la reconstitution.
+v:Un complice glissé parmi les joueurs donne de faux indices.
+s:Une disparition d'objet suffit : inutile de parler de meurtre avec les plus jeunes.
+# Qui, où et avec quoi ?
+G|9-16|120|15-60|P|L,D,O|o
+o:Déduire, Stratégie, Prendre des notes
+m:Cartes de suspects, lieux et objets, Grilles, Crayons
+p:Prépare six suspects, six lieux et six objets. Tire une carte de chaque catégorie : c'est la solution, sous enveloppe. Répartis les autres cartes entre les postes.
+d:Chaque équipe reçoit une grille à cocher. / À chaque poste, une épreuve réussie permet de voir une des cartes : elle est donc innocentée. / Les équipes rayent leur grille et décident du poste suivant. / Elles peuvent s'échanger des informations, vraies ou fausses. / La première accusation exacte gagne.
+s:Fais circuler les équipes accompagnées si les postes sont dispersés.
+# Le jeu de l'oie géant
+G|5-12|75|10-40|P|D,O|o
+o:Esprit d'équipe, Patience, Relever des défis
+m:30 cases numérotées, Un gros dé, Cartes défis
+p:Dispose trente cases en spirale. Marque des cases spéciales : pont, puits, oie, prison.
+d:Chaque équipe lance le dé et avance d'autant de cases. / Sur la case, elle réalise le défi : mime, chanson, question, adresse. / Défi réussi : elle reste. Défi raté : elle recule de deux cases. / L'oie double le lancer, le puits fait attendre qu'une autre équipe passe. / Il faut tomber juste sur la dernière case.
+v:Toutes les équipes jouent en même temps, avec un animateur chacune, pour éviter l'attente.
+# La bataille des quatre royaumes
+G|7-14|90|20-80|E|S,L,O|o
+o:Stratégie, Négocier, Esprit d'équipe
+m:Foulards de 4 couleurs, Jetons de ressources, Plots
+p:Quatre châteaux aux coins du terrain, chacun avec une réserve de jetons : bois, pierre, blé, or.
+d:Chaque royaume doit réunir trois jetons de chaque ressource pour construire son donjon. / Il peut commercer avec les autres au marché central, où personne ne se bat. / En dehors du marché, on peut prendre le foulard d'un adversaire : il donne un jeton pour le récupérer. / Des ateliers tenus par les animateurs rapportent aussi des ressources. / Le premier donjon achevé met fin à la partie.
+s:On prend le foulard, jamais le bras. Un animateur se tient au marché.
+# La bataille des forces secrètes
+G|9-17|60|20-60|E|L,S,O|o
+o:Stratégie, Bluff, Mémoriser
+m:Jeu de cartes, 2 drapeaux, Plots
+p:Deux équipes. Chaque joueur reçoit une carte secrète qui donne sa force, du 1 au roi. Chaque équipe cache son drapeau dans une zone annoncée.
+d:Quand un joueur touche un adversaire, ils se montrent leurs cartes. / La carte la plus forte gagne et le perdant donne la sienne. Il va en rechercher une au quartier général. / Le 1 bat le roi, mais perd contre toutes les autres. / Il faut découvrir qui est fort et rapporter le drapeau adverse. / Au bout de 25 minutes, on échange les camps.
+s:Fixe les limites du terrain et un signal de rassemblement.
+# Le jeu du trappeur
+G|7-14|90|15-50|E|N,S,L|o
+o:Se repérer dans la nature, Stratégie, Observation
+m:Cartes d'animaux, Foulards, Un comptoir
+p:Dans un bois connu, accroche des cartes d'animaux à hauteur d'enfant. Leur valeur dépend de leur rareté.
+d:Les trappeurs photographes partent chercher les animaux. / Ils ne rapportent qu'une carte à la fois au comptoir. / Deux gardes forestiers se déplacent : s'ils touchent un joueur, il rend sa carte. / Le comptoir annonce de temps en temps qu'un animal vaut double. / On finit en présentant l'animal le plus rare et son mode de vie.
+s:Montre les limites avant de commencer, fais circuler les enfants à deux et préviens des tiques.
+# La course d'orientation photo
+G|7-16|60|6-40|E|N,D,S|o
+o:Se repérer dans l'espace, Observation, Coopérer
+m:Photos du site, Plan du site, Crayons, Balises
+p:Photographie douze détails du site et place une lettre à chaque endroit.
+d:Chaque équipe reçoit quatre photos et un plan. / Elle trouve l'endroit, note la lettre et revient chercher la série suivante. / Les lettres forment un mot final. / Les départs sont décalés pour éviter que les équipes se suivent. / Le classement tient compte des lettres trouvées, puis du temps.
+s:Une montre par équipe, une heure de retour fixe et une zone fermée. Équipes de trois au minimum.
+# Le rallye du quartier
+G|8-15|120|8-40|E|D,O|o
+o:Découvrir son environnement, Autonomie, Oser parler
+m:Carnets de route, Crayons, Plans, Appareil photo
+p:Repère le trajet à pied et prévois des questions dont la réponse se voit sur place. Préviens les commerçants que tu veux impliquer.
+d:Chaque équipe reçoit un plan et dix missions. / Compter les fenêtres d'une façade, trouver une date gravée, dessiner un blason, demander l'origine d'un nom de rue. / Une photo prouve certaines missions. / Les équipes se retrouvent au parc et partagent leurs découvertes. / Les réponses servent à composer un plan illustré du quartier.
+s:Un adulte par équipe avec les plus jeunes. Trajets validés par le directeur, gilets visibles et passages piétons obligatoires.
+# La kermesse des enfants
+G|5-14|120|20-100|P|C,O,D|n
+o:Créativité, Prendre des responsabilités, Accueillir
+m:Balles, Boîtes, Cartons, Tickets, Tables
+p:La veille, chaque groupe choisit et fabrique son stand.
+d:Idées de stands : chamboule-tout, pêche aux canards, mémoire à l'aveugle, lancer d'anneaux, parcours de billes. / La moitié des enfants tient les stands pendant que l'autre joue. / Chaque partie est récompensée par un ticket, gagnée ou non. / On échange les rôles à mi-parcours. / Les tickets de tout le groupe débloquent une surprise commune.
+# Le fort aux huit clés
+G|7-15|120|12-60|P|O,L,S|o
+o:Coopérer, Gérer son stress, Relever des défis
+m:Clés en carton, Chronomètre, Matériel d'épreuves, Un coffre
+p:Prépare huit épreuves courtes de 3 minutes : adresse, énigme, équilibre, toucher, mémoire. Chaque réussite donne une clé.
+d:L'équipe choisit le joueur qui affronte chaque épreuve. / Les autres l'encouragent et lui donnent des conseils. / Une clé gagnée rapporte 30 secondes dans la salle finale. / Le maître des énigmes offre des indices en plus. / Dans la salle finale, l'équipe trouve le mot de passe grâce aux indices et ouvre le coffre.
+s:Dans les boîtes à toucher : pâtes cuites, coton, gelée. Jamais d'animaux vivants, et personne n'est enfermé.
+# Les inventeurs contre la montre
+G|8-15|90|9-40|I|C,D,L|o
+o:Imaginer, Coopérer, Présenter un projet
+m:Cartons, Ruban adhésif, Ficelle, Objets de récupération, Feutres
+p:Prépare une réserve de matériel avec un prix en jetons. Chaque équipe a dix jetons.
+d:Tire au sort un problème : dormir debout, goûter sans se salir, trouver une chaussette perdue. / Les équipes achètent du matériel et construisent une invention. / Une épreuve toutes les 15 minutes permet de gagner des jetons. / Chaque équipe présente son invention avec une publicité jouée. / Le public vote : la plus utile, la plus folle, la mieux présentée.
+# L'escape game du professeur disparu
+G|8-15|60|5-20|I|L,O|o
+o:Résoudre des énigmes, Coopérer, Observation
+m:Cadenas à code, Boîtes, Énigmes imprimées, Lampe
+p:Prépare une pièce avec cinq énigmes qui se suivent : message en miroir, objet manquant, code de couleurs, texte à trous, carte à superposer.
+d:Le professeur a laissé son laboratoire fermé et une bombe à paillettes prête à se déclencher. / Le groupe a 45 minutes pour trouver les cinq chiffres. / Chaque énigme ouvre une boîte qui contient la suivante. / Le groupe a droit à trois indices. / À la fin, refaites ensemble le chemin des énigmes.
+v:Pour un grand groupe, installe la même série de boîtes sur chaque table.
+s:La porte de la salle n'est jamais verrouillée.
+# Les villages médiévaux
+G|7-14|120|20-80|E|D,C,O|o
+o:Imagination, Coopérer, Découvrir une époque
+m:Tissus, Cartons, Peinture, Balles en mousse, Plots
+p:Divise le groupe en villages. Chacun reçoit du tissu et du carton.
+d:Pendant 30 minutes, chaque village fabrique son blason, sa bannière et choisit son métier. / Les villages passent ensuite le tournoi : tir à la catapulte en mousse, course de chevaliers, joute verbale, transport de l'eau. / Chaque épreuve rapporte des écus. / Les écus servent à construire une maquette de château. / Un banquet ou un goûter commun ferme la journée.
+s:Épées et lances interdites. Les projectiles sont en mousse.
+# Le tour du monde en 80 minutes
+G|6-13|80|12-60|P|D,E,M|o
+o:Découvrir des cultures, Curiosité, Coopérer
+m:Passeports en papier, Tampons, Matériel de jeu, Musique
+p:Chaque animateur prépare un pays avec un jeu, un mot et une musique qui en viennent vraiment.
+d:Chaque équipe reçoit un passeport. / Elle a 10 minutes par pays : dire bonjour dans la langue, apprendre un pas de danse, jouer à un jeu traditionnel. / Un tampon valide l'étape. / À la fin, chaque équipe choisit une découverte et la montre aux autres.
+s:Évite les déguisements et les accents qui se moquent : renseigne-toi sur le pays, ou demande à une famille qui en vient.
+# Les Robinsons
+G|8-15|150|8-40|E|N,O,C|o
+o:Autonomie, Coopérer, Découvrir la nature
+m:Bâches, Ficelle, Gourdes, Sacs, Seaux
+p:Choisis un bois autorisé avec du bois mort au sol. Trace les limites.
+d:Les équipes ont fait naufrage. Elles doivent d'abord construire un abri pour tout leur groupe. / Elles fabriquent ensuite un filtre à eau de démonstration avec sable, gravier et tissu. / Elles inventent un signal visible de loin. / Les animateurs passent avec des missions : reconnaître trois arbres, réaliser un drapeau, écrire un message. / Visite des abris et remise en état du lieu.
+s:Personne ne boit l'eau filtrée. Un adulte vérifie les abris : aucune branche lourde au-dessus des enfants. On ne coupe pas de bois vivant.
+# Les espions
+G|9-16|90|16-60|P|L,E,S|o
+o:Discrétion, Déduire, Bluff
+m:Enveloppes, Badges, Messages codés, Foulards
+p:Deux agences. Dans chacune, deux joueurs sont secrètement des agents doubles.
+d:Chaque agence doit réunir cinq documents répartis sur le terrain. / Un joueur touché par l'adversaire donne un indice, vrai ou faux. / Les agents doubles ralentissent leur agence sans se faire remarquer. / À mi-parcours, chaque agence se réunit et vote pour désigner un suspect. / À la fin, on compte les documents et on démasque les agents doubles.
+s:Explique bien que jouer un rôle n'est pas mentir à ses amis. Termine par un temps d'échange.
+# La grande foire aux enchères
+G|8-16|60|12-50|I|L,O|o
+o:Gérer un budget, Négocier, Prendre des risques
+m:Billets de jeu, Objets ou défis cachés, Un marteau
+p:Prépare vingt lots dans des sacs : bonus, défis, objets drôles, pièges. Donne 500 pièces par équipe.
+d:Le commissaire décrit chaque lot de façon mystérieuse. / Les équipes enchérissent. / Le lot est ouvert aussitôt : bonus à garder ou défi à faire sur scène. / Un défi réussi rapporte des pièces. / À la fin, l'équipe la plus riche gagne, et les lots se comptent dans sa fortune.
+s:Argent fictif uniquement.
+# La planète à sauver
+G|7-14|90|12-60|E|N,D,O|o
+o:Protéger la nature, Trier, Coopérer
+m:Déchets propres à trier, Gants, Cartes questions, Bacs
+p:Prépare six zones : tri, eau, énergie, animaux, forêt, alimentation.
+d:Toutes les équipes ont un ennemi commun, la montre. / Chaque épreuve réussie rallume un morceau d'une grande planète en carton. / Exemples : trier vingt objets, transporter l'eau sans perte, associer un animal à sa trace, reconstituer une chaîne alimentaire. / Les équipes choisissent quelle zone sauver en premier. / Le groupe gagne si la planète est entière au bout d'une heure. / Chacun repart avec un geste à essayer.
+s:Déchets nettoyés, sans verre ni métal coupant.
+# Le marchand de sable a disparu
+G|4-7|45|8-30|P|D,E|n
+o:Imagination, Écoute, Coopérer
+m:Un costume, Petits sacs, Indices en images
+p:Un animateur est déguisé en étoile. Cache cinq sacs de sable doré dans la salle ou le jardin.
+d:L'étoile raconte que plus personne ne dort depuis que le marchand a perdu son sable. / Les enfants suivent des images pour trouver chaque sac. / Devant chaque sac, une petite mission : marcher comme un chat, chuchoter un secret, souffler une plume. / Avec les cinq sacs, le marchand revient. / Il remercie les enfants et installe un temps calme.
+s:Sacs bien fermés. Le personnage reste doux et montre son visage.
+# Les mondes à l'envers
+G|6-13|120|15-80|P|E,C,O|o
+o:Imagination, S'amuser ensemble, Oser
+m:Costumes, Cartes défis, Objets du quotidien
+p:Annonce la journée la veille : vêtements à l'envers et règles inversées.
+d:Commence par se dire au revoir, et finis par bonjour. / Les équipes affrontent des épreuves à l'envers : la course la plus lente, le dessin le moins ressemblant, le concert de silence, le relais à reculons en marchant. / Le dernier marque le plus de points. / Au goûter, les enfants dirigent et les animateurs suivent. / À la fin, l'équipe qui a perdu le plus d'épreuves est championne.
+s:À reculons, on marche seulement, avec un partenaire qui regarde.
+# Mission sur Mars
+G|7-13|90|10-40|P|D,O,C|o
+o:Coopérer, Imagination, Découvrir l'espace
+m:Cartons, Aluminium, Bandeaux, Seaux, Énigmes
+p:Installe un centre d'entraînement avec quatre ateliers, puis un parcours qui représente Mars.
+d:Les astronautes s'entraînent : équilibre, mémoire, réparation à deux mains, communication les yeux bandés. / Chaque équipe construit un module avec des cartons. / Sur Mars, elle collecte des roches de couleur sans poser le pied hors des dalles. / Une tempête oblige tout le monde à se réfugier au même endroit. / Pour redécoller, les équipes mettent leurs roches en commun et composent le code.
+s:Pas de casque fermé autour de la tête.
+# La grande évasion
+G|9-16|60|15-50|E|S,L,O|o
+o:Discrétion, Stratégie, S'entraider
+m:Plots, Foulards, Cartes de matériel
+p:Trace une prison au centre, des caches autour avec des cartes (corde, clé, plan, déguisement) et une ligne de liberté au loin.
+d:Les gardiens patrouillent hors de la prison. / Les prisonniers sortent un par un pour trouver les quatre cartes. / Un joueur touché rend sa carte et revient dans la prison. / Quand le groupe a les quatre cartes, il peut tenter l'évasion tous ensemble. / On compte les joueurs qui passent la ligne, puis on inverse les rôles.
+s:Les gardiens touchent, ils ne retiennent pas. Surveille les zones cachées.
+# Le voyage dans le temps
+G|7-14|120|15-60|P|D,E,L|o
+o:Découvrir l'histoire, Imagination, Coopérer
+m:Costumes simples, Frise en papier, Matériel d'épreuves
+p:Cinq époques tenues par cinq personnages. Une frise chronologique vide attend au centre.
+d:Un savant distrait a mélangé l'histoire. / À chaque époque, l'équipe réalise une épreuve : peindre une main sur une paroi, écrire en hiéroglyphes, défendre un château, envoyer un télégramme, imaginer 2100. / Elle gagne une carte d'événement. / Toutes les équipes replacent ensemble les cartes dans l'ordre. / Une erreur se corrige avec un dernier défi commun.
+# La ruée vers l'or
+G|6-13|75|12-60|E|S,L,O|o
+o:Stratégie, Se dépenser, Esprit d'équipe
+m:Cailloux peints en doré, Foulards, Une banque, Plots
+p:Répartis des pépites dans une zone mine. Chaque équipe a une cabane. La banque est au milieu.
+d:Les chercheurs prennent une pépite à la fois. / Ils la portent à la banque, qui remet un reçu. / Des bandits peuvent toucher un chercheur en chemin : il lui donne sa pépite. / Chaque équipe peut payer cinq pépites pour embaucher un shérif, qui protège un coéquipier. / L'équipe la plus riche en reçus gagne.
+v:Le cours de l'or change toutes les 10 minutes.
+s:Pépites assez grosses pour ne pas être avalées et jamais lancées.
+# Le jeu des mille objets
+G|6-14|45|8-50|P|L,O,D|o
+o:Imagination, Vitesse, S'organiser
+m:Liste d'objets, Un sac par équipe
+p:Prépare une liste de vingt demandes ouvertes : quelque chose de rond, d'inutile, qui fait du bruit, plus vieux que l'animateur.
+d:Les équipes ont 20 minutes pour réunir le plus d'objets possible. / Un même objet ne sert qu'une fois. / Chaque équipe présente ses choix au jury. / Un objet accepté vaut un point, une idée très originale en vaut deux. / Tout est remis à sa place avant le résultat : l'équipe qui range mal perd deux points.
+s:On demande avant d'emprunter. Pas d'objets coupants, ni de fouille dans les affaires des autres.
+# Le procès du grand méchant loup
+G|8-14|75|12-35|I|E,L|o
+o:Argumenter, Écoute, Prendre la parole
+m:Costumes, Feuilles, Crayons, Une cloche
+p:Relis un conte connu avec le groupe. Répartis les rôles : juge, jurés, avocats, témoins, accusé.
+d:Chaque camp prépare ses arguments pendant 20 minutes. / Le juge ouvre la séance et donne la parole. / Les témoins sont interrogés par les deux camps. / Chaque avocat termine par une plaidoirie de 2 minutes. / Le jury se retire et explique sa décision. / Demande à la fin si quelqu'un a changé d'avis.
+# La nuit des lucioles
+G|8-15|45|10-40|E|S,N,O|o
+o:Discrétion, Oser, S'entraider
+m:Lampes torches, Bracelets lumineux, Plots lumineux
+p:Fais visiter le terrain de jour. Installe un phare au centre et marque les limites avec des lumières.
+d:Les lucioles, un bracelet au poignet, partent d'un côté du terrain. / Elles doivent rejoindre le phare sans être éclairées. / Les gardiens restent à leur poste et n'allument leur lampe que 2 secondes à la fois. / Une luciole éclairée qui entend son prénom repart au départ. / On compte les lucioles arrivées, puis on échange les rôles.
+s:Terrain plat et fermé, enfants comptés avant et après, lampes jamais dirigées vers les yeux. Joue par deux avec ceux qui ont peur.
+# Les défis des animateurs
+G|6-15|60|15-80|P|O,E|o
+o:Esprit d'équipe, S'amuser ensemble, Oser
+m:Cartes défis, Matériel varié, Tableau des scores
+p:Chaque animateur choisit un défi où il se croit imbattable.
+d:Les équipes se présentent devant l'animateur de leur choix. / Elles tentent de le battre : lancer de chaussette, grimace la plus longue, devinettes, équilibre. / Une victoire rapporte deux points, une belle défaite un point. / Un défi ne se tente qu'une fois par équipe. / Pour finir, toutes les équipes affrontent ensemble tous les animateurs.
+# La cité des marchands
+G|8-15|90|15-60|P|L,O,C|o
+o:Négocier, Gérer des ressources, Calculer
+m:Papier, Ciseaux, Règles, Crayons, Jetons
+p:Chaque équipe reçoit un mélange inégal de matériel : l'une a les ciseaux, l'autre les règles, une autre le papier.
+d:Les équipes fabriquent des formes au prix affiché par la banque : carré, triangle, cercle aux mesures exactes. / Pour y arriver, elles doivent échanger leur matériel. / La banque refuse les formes mal faites. / Les prix changent en cours de partie. / Après le classement, parlez de ce qui a paru juste ou injuste.
+# Le labyrinthe des sens
+G|5-13|60|8-30|P|D,K|n
+o:Découvrir ses sens, Confiance, Concentration
+m:Bandeaux, Boîtes, Matières variées, Épices, Instruments
+p:Installe cinq salles ou coins, un par sens.
+d:Au toucher : reconnaître des objets dans une boîte. / À l'odorat : retrouver deux par deux des flacons d'odeurs. / À l'ouïe : suivre un son les yeux fermés. / Au goût : deviner des aliments simples. / À la vue : trouver les différences entre deux tableaux d'objets. / Chaque équipe garde les traces de ses découvertes dans un carnet.
+s:Vérifie les allergies et les régimes avant l'atelier du goût. Le bandeau n'est jamais obligatoire.

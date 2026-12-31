@@ -1,0 +1,94 @@
+# La toile des prénoms
+J|6-17|15|8-25|P|O,D|n
+o:Apprendre les prénoms, Créer du lien, Écoute
+m:Une pelote de laine
+p:Le groupe se met en cercle.
+d:Le premier dit son prénom et une chose qu'il aime, garde le bout de la laine et lance la pelote à quelqu'un. / Chacun fait de même, en tenant toujours son fil. / Quand tout le monde est relié, observez la toile : que se passe-t-il si une personne lâche ? / Pour rembobiner, chacun renvoie la pelote en redisant le prénom de celui à qui il l'envoie.
+# Le bingo des rencontres
+J|7-17|20|12-40|P|D|n
+o:Créer du lien, Oser parler, Découvrir les autres
+m:Feuilles, Crayons
+p:Prépare une grille de neuf cases avec des phrases : « a un animal », « sait nager », « est né en hiver », « parle deux langues ».
+d:Chacun se promène et pose des questions. / Quand quelqu'un correspond à une case, il y écrit son prénom. / On ne peut avoir le même prénom qu'une fois. / Le premier qui remplit une ligne crie « Bingo ! » et présente les personnes de sa ligne.
+v:Les enfants inventent les cases avant de jouer.
+s:Choisis des phrases qui ne touchent ni à l'argent, ni à la santé, ni à la famille.
+# Deux vérités, un mensonge
+J|9-17|20|5-20|P|E,K|n
+o:Écoute, Se présenter, Prendre la parole
+m:Feuilles, Crayons
+p:Donne quelques minutes à chacun pour préparer trois phrases sur lui, dont une fausse.
+d:Un joueur lit ses trois phrases. / Les autres peuvent lui poser trois questions. / Chacun vote à main levée pour la phrase qu'il croit fausse. / Le joueur révèle la réponse et raconte l'histoire vraie de son choix. / On passe au suivant.
+# Le portrait croisé
+J|7-17|30|6-24|I|E,C|n
+o:Écoute, Se présenter, Créer du lien
+m:Feuilles, Crayons
+p:Forme des duos de personnes qui se connaissent peu.
+d:Pendant 5 minutes, l'un pose des questions à l'autre et dessine son portrait. / On échange les rôles. / Chaque duo passe devant le groupe : chacun présente son partenaire en montrant le portrait. / Affiche tous les portraits dans la salle.
+v:Dessine sans regarder sa feuille : les portraits sont drôles et personne n'a peur de mal dessiner.
+# Le vent souffle
+J|6-15|15|10-30|P|S,D|n
+o:Découvrir les autres, Se dépenser, Oser parler
+m:Chaises ou plots
+p:Installe les chaises en cercle, avec une de moins que le nombre de joueurs. Le joueur sans place est au milieu.
+d:Il dit « Le vent souffle sur ceux qui… » et ajoute une chose vraie pour lui aussi : aimer le fromage, avoir des lacets. / Tous ceux qui sont concernés changent de place. / Le joueur du milieu essaie de s'asseoir. / « Tempête ! » fait bouger tout le monde.
+s:On marche vite, sans pousser ni tirer les chaises.
+# La ligne du silence
+J|7-17|15|8-30|P|O,L|n
+o:Communiquer sans parler, Coopérer
+p:Trace une ligne au sol.
+d:Sans parler, le groupe se range par ordre de taille. / On recommence par date d'anniversaire, puis par ordre alphabétique des prénoms. / Les gestes sont permis, les mots écrits et les lèvres articulées ne le sont pas. / À chaque fois, on vérifie à voix haute.
+v:Sur un banc bas, sans mettre le pied par terre : il faut se croiser en s'aidant.
+# Le jeu des accroche-prénoms
+J|5-12|10|8-25|P|M|n
+o:Apprendre les prénoms, Rythme, Mémoriser
+p:Le groupe est assis en cercle.
+d:On installe un rythme simple : deux tapes sur les cuisses, deux frappes de mains. / Sur les tapes, le joueur dit son prénom ; sur les frappes, il dit celui d'un autre. / Le joueur appelé enchaîne au tour de rythme suivant. / Le groupe essaie de tenir le plus longtemps possible.
+v:Accélère petit à petit.
+# Le prénom en geste
+J|4-12|10|6-25|P|E|n
+o:Apprendre les prénoms, S'exprimer avec son corps, Mémoriser
+p:Le groupe se met debout en cercle.
+d:Chacun dit son prénom avec un geste. / Tout le groupe répète le prénom et le geste. / Au deuxième tour, on fait seulement le geste : les autres disent le prénom. / Pour finir, un joueur enchaîne plusieurs gestes et le groupe traduit.
+# Le trésor de poche
+J|6-15|25|5-20|P|E,K|n
+o:Se présenter, Écoute, Respecter les autres
+p:Demande à chacun de choisir un objet qui compte pour lui, ou d'en ramasser un dehors.
+d:En cercle, chacun montre son objet et explique son choix en une minute. / Les autres posent une question chacun leur tour. / Les objets sont posés au centre. / Pour finir, l'animateur montre un objet, et le groupe redit ce qu'il a retenu.
+s:Personne n'est obligé de raconter. Les objets restent dans les mains de leur propriétaire ou au centre.
+# La salade de fruits
+J|4-11|10|10-30|P|S|n
+o:Écoute, Réagir vite
+m:Chaises ou cerceaux
+p:Un siège de moins que de joueurs, en cercle. Donne à chacun un fruit parmi trois ou quatre.
+d:Le joueur du milieu appelle un fruit : ceux qui le portent changent de place. / Il essaie de s'asseoir pendant ce temps. / Il peut appeler deux fruits à la fois. / « Salade de fruits ! » : tout le monde change de place.
+# Le speed-meeting des curieux
+J|10-17|20|8-30|P|D,E|n
+o:Oser parler, Écoute, Créer du lien
+m:Chaises, Une liste de questions, Chronomètre
+p:Forme deux cercles de chaises face à face. Prépare des questions légères : un endroit rêvé, un superpouvoir, une chanson honteuse.
+d:Les duos parlent pendant une minute de la question tirée. / Au signal, le cercle extérieur avance d'une place. / Nouvelle question à chaque changement. / À la fin, chacun cite une chose étonnante apprise sur quelqu'un, avec son accord.
+# Le mur des points communs
+J|8-17|20|8-24|P|O,D|o
+o:Créer du lien, Écoute, Coopérer
+m:Feuilles, Feutres
+p:Forme des équipes de quatre ou cinq.
+d:Chaque équipe cherche dix points communs à tous ses membres. / « Avoir deux yeux » ne compte pas : il faut des choses qu'on ne voit pas. / Au bout de 8 minutes, chaque équipe lit sa liste. / Un point commun que personne d'autre n'a trouvé rapporte deux points.
+v:L'équipe invente un nom et un cri à partir de ses points communs.
+# La météo intérieure
+A:Temps calme|4-17|10|4-25|P|K,E|n
+o:Nommer ses émotions, Écoute, Respecter les autres
+m:Cartes météo dessinées
+p:Dessine des cartes : grand soleil, nuages, pluie, orage, arc-en-ciel, brouillard.
+d:Le groupe s'assoit en cercle. / Chacun choisit la carte qui ressemble à son humeur du moment. / Ceux qui le veulent expliquent leur choix. / On écoute sans commenter ni se moquer. / Refais le tour en fin de journée pour voir ce qui a changé.
+s:Personne n'est obligé de s'expliquer. Si un enfant inquiète, parle-lui à part et préviens le directeur.
+# Qui a changé de place ?
+J|5-12|10|8-25|I|L,K|n
+o:Observation, Mémoriser, Connaître le groupe
+p:Tout le monde est assis en cercle. Un joueur regarde bien et sort de la pièce avec un animateur.
+d:Deux enfants échangent leurs places. / Le joueur revient et a trois essais pour dire qui a bougé. / On désigne un autre observateur. / Pour corser le jeu, on échange aussi un accessoire entre deux joueurs.
+# Le passeport du groupe
+M|6-13|45|5-25|I|C,D|n
+o:Se présenter, Créativité, Créer du lien
+m:Papier épais, Feutres, Ciseaux, Colle, Tampons
+p:Plie des feuilles en deux pour faire des petits carnets.
+d:Chacun décore sa couverture et remplit sa page d'identité : prénom, dessin, trois choses aimées, un talent. / Les autres pages servent aux visas. / Pour obtenir un visa, il faut apprendre une chose nouvelle sur quelqu'un, qui dessine alors son tampon. / Le carnet se complète pendant tout le séjour.

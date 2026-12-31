@@ -1,0 +1,108 @@
+# Le miroir à deux
+A:Théâtre|5-17|10|4-30|P|E,K|n
+o:Concentration, Observation, S'accorder à l'autre
+p:Les joueurs se mettent par deux, face à face, à un mètre.
+d:L'un bouge lentement, l'autre est son reflet. / On échange les rôles au signal. / Au troisième tour, personne ne mène : les deux cherchent à bouger ensemble. / La moitié du groupe regarde l'autre et essaie de deviner qui mène.
+# Dix secondes pour une photo
+A:Théâtre|6-17|20|6-30|P|E,O|n
+o:Coopérer, Imagination, Réagir vite
+m:Cartes de lieux ou de scènes
+p:Forme des groupes de quatre à six.
+d:L'animateur annonce un titre : « panne d'ascenseur », « mariage de fourmis ». / Le groupe a dix secondes pour former une image immobile. / L'animateur touche l'épaule d'un personnage, qui dit une phrase à voix haute. / Le public propose un nouveau titre à la photo. / On enchaîne trois photos pour raconter une histoire.
+# L'autobus des caractères
+A:Improvisation|8-17|25|6-20|P|E|n
+o:Improviser, Observation, Oser
+m:6 chaises
+p:Installe des chaises comme dans un bus, avec un chauffeur.
+d:Un passager monte avec un caractère bien marqué : très poli, enrhumé, amoureux de son sac. / Tous les autres attrapent aussitôt son caractère. / Un nouveau passager monte et apporte le sien. / Quand le bus est plein, le premier descend, et ainsi de suite. / Le public choisit le trajet le plus drôle.
+s:On joue des humeurs et des manies, jamais une origine ou un handicap.
+# L'objet détourné
+A:Improvisation|6-17|15|4-25|P|E,C|n
+o:Imagination, Oser, Écoute
+m:Un bâton, Une passoire, Un foulard
+p:Le groupe est en cercle, un objet au centre.
+d:Un joueur prend l'objet et s'en sert comme de tout autre chose. / Une passoire devient un casque, un volant, un masque. / Les autres devinent à voix haute. / Il passe l'objet au suivant. / On ne reprend pas une idée déjà jouée. / On change d'objet quand les idées ralentissent.
+# Le conseil des émotions
+A:Théâtre|6-14|20|5-25|P|E,K|n
+o:Nommer ses émotions, S'exprimer, Écoute
+m:Cartes émotions
+p:Prépare des cartes : joie, colère, peur, surprise, fierté, jalousie, ennui.
+d:Un joueur tire une carte et dit « Il pleut aujourd'hui » avec cette émotion. / Le groupe devine. / Un autre dit la même phrase avec une émotion différente. / À deux, on joue une courte scène en changeant d'émotion au signal. / Chacun cite un moment où il a ressenti l'une d'elles, s'il en a envie.
+# Le doublage de film
+A:Improvisation|9-17|30|4-24|I|E,O|n
+o:Se synchroniser, Improviser, Coopérer
+m:Un écran, Extraits vidéo sans son
+p:Choisis des extraits d'une minute adaptés à l'âge, avec des personnages qui parlent.
+d:Regardez l'extrait une fois sans le son. / Chaque groupe choisit ses voix et prépare un dialogue pendant 10 minutes. / Il double la scène en direct. / Le public compare deux versions du même extrait. / Ajoutez des bruitages avec des objets.
+s:Diffuse des extraits dont tu as les droits, ou tourne une petite scène avec le groupe.
+# La percussion corporelle
+A:Musique|7-17|25|5-40|P|M,O|n
+o:Rythme, Écoute, Se synchroniser
+p:Tout le monde se tient debout, en cercle.
+d:Apprends quatre sons : poitrine, cuisses, mains, pieds. / Installe un rythme lent de quatre temps, répété par tous. / Partage le groupe en deux : l'un garde le rythme, l'autre ajoute un motif. / Un chef fait entrer et sortir les groupes. / Chaque équipe invente huit temps et les enseigne aux autres.
+# Le chef d'orchestre caché
+J|6-15|15|8-30|P|M,L|n
+o:Observation, Discrétion, Se synchroniser
+p:Le groupe est en cercle. Un enquêteur sort.
+d:Le groupe choisit un chef en silence. / L'enquêteur revient au centre. / Le chef lance un geste ou un rythme, et tous l'imitent aussitôt. / Il en change souvent, sans se faire voir. / L'enquêteur a trois essais pour le trouver. / Le chef découvert devient enquêteur.
+# La chanson du séjour
+A:Musique|8-17|75|4-30|P|M,E,O|n
+o:Écrire à plusieurs, Coopérer, Garder un souvenir
+m:Feuilles, Crayons, Une musique connue
+p:Choisissez un air simple que tout le monde connaît.
+d:Listez les meilleurs moments, les blagues et les mots du groupe. / Comptez les syllabes de l'air d'origine. / Chaque équipe écrit un couplet, et tout le monde écrit le refrain. / Assemblez et chantez en vérifiant que cela tombe juste. / Ajoutez des gestes et chantez-la à la dernière veillée.
+s:Relis les couplets : personne ne doit y être moqué.
+# Le karaoké des équipes
+A:Musique|7-17|50|8-50|I|M,E|o
+o:Oser, Encourager, Chanter ensemble
+m:Enceinte, Micro, Paroles affichées
+p:Le groupe propose des chansons, et tu vérifies les paroles.
+d:On chante toujours à deux ou plus. / Chaque équipe tire un style : murmure, opéra, robot, dessin animé. / Le public choisit un mot à remplacer dans le refrain. / Chaque équipe reçoit un prix différent. / Tout le monde chante la dernière chanson.
+# La chorégraphie en étoile
+A:Danse|7-17|45|6-40|P|M,E,O|n
+o:Coopérer, Mémoriser, S'exprimer avec son corps
+m:Enceinte
+p:Choisis un morceau avec des temps bien marqués.
+d:Échauffez-vous en musique pendant 5 minutes. / Forme des groupes de quatre : chacun invente huit temps. / Chaque groupe apprend son enchaînement aux autres. / On assemble les parties en suivant la musique. / On filme pour se corriger, si c'est autorisé, puis on danse devant un public.
+# Le mime des métiers
+J|6-14|20|6-30|P|E|o
+o:S'exprimer avec son corps, Observation, Enrichir son vocabulaire
+m:Cartes de métiers, Chronomètre
+p:Écris trente métiers, des plus connus aux plus étonnants : souffleur de verre, dresseur de puces.
+d:Un joueur mime pendant une minute, sans son ni lettre dessinée dans l'air. / Son équipe devine le plus de métiers possible. / Il peut passer une carte, une seule fois. / Les équipes alternent. / Au dernier tour, deux joueurs miment ensemble.
+# Le téléphone dessiné
+J|8-17|25|5-12|I|E,C|n
+o:Imagination, Observation, Rire ensemble
+m:Feuilles, Crayons
+p:Chaque joueur prépare autant de petites feuilles qu'il y a de joueurs.
+d:Chacun écrit une phrase et passe son paquet à gauche. / Le voisin lit, met la phrase dessous et la dessine. / Le suivant regarde seulement le dessin et écrit une phrase. / On alterne jusqu'au retour du paquet à son propriétaire. / Chacun montre sa série depuis le début.
+# Le message qui voyage
+J|5-13|10|8-25|P|E,K|n
+o:Écoute, Bien articuler, Concentration
+p:Le groupe s'assoit en cercle ou en ligne.
+d:Le premier chuchote une phrase à l'oreille de son voisin, une seule fois. / La phrase circule jusqu'au dernier. / Il la dit à voix haute, et le premier révèle la phrase de départ. / On recommence dans l'autre sens. / Deuxième version : on fait passer une suite de trois gestes, les yeux fermés en attendant son tour.
+# Le reporter imaginaire
+A:Expression orale|8-16|40|4-24|P|E,D|o
+o:Prendre la parole, Écoute, Poser des questions
+m:Un faux micro, Carnets, Crayons
+p:Forme des duos : un journaliste et un témoin.
+d:Tire un événement au sort : un nuage volé, une pluie de chaussettes. / Le journaliste prépare cinq questions pendant 5 minutes. / Le témoin invente les réponses sans se contredire. / L'interview dure 2 minutes devant le groupe. / Le public pose une dernière question. / On échange les rôles.
+# Le slam des mots tirés
+A:Écriture|10-17|50|3-20|I|E,M,K|n
+o:Écrire, Jouer avec les mots, Prendre la parole
+m:Papiers, Crayons, Un chapeau
+p:Chacun écrit cinq mots qu'il aime et les met dans le chapeau.
+d:Tire quatre mots. / Écris sans t'arrêter pendant 5 minutes, sans te corriger. / Souligne les trois phrases qui sonnent le mieux. / Compose un texte court avec ces phrases et les quatre mots. / Entraîne-toi à le dire à voix haute en marchant. / Ceux qui le veulent le partagent, et le groupe claque des doigts pour applaudir.
+# Le roman-photo
+A:Photographie|8-17|120|3-20|P|E,C,O|n
+o:Raconter en images, Coopérer, Cadrer
+m:Appareil photo, Feuilles, Imprimante, Colle, Feutres
+p:Vérifie les autorisations de photographier. Forme des équipes de quatre.
+d:Écrivez une histoire en huit images. / Dessinez chaque case : qui, où, de près ou de loin ? / Répartissez les rôles : acteurs, photographe, metteur en scène. / Prenez deux photos par case. / Choisissez, imprimez, collez et ajoutez des bulles. / Organisez une lecture publique.
+s:Aucune photo d'enfant n'est mise en ligne sans l'accord des parents.
+# Le film image par image
+A:Vidéo|8-17|120|2-16|I|C,E,D|n
+o:Patience, Créativité, Coopérer
+m:Tablette avec application, Pied, Pâte à modeler, Décors en carton
+p:Fixe la tablette : elle ne doit plus bouger. Prévois un éclairage constant.
+d:Écrivez une histoire simple avec deux personnages. / Fabriquez les personnages et le décor. / Prenez une photo, déplacez un peu le personnage, reprenez une photo. / Comptez environ dix images par seconde. / Regardez, coupez et ajoutez les voix. / Projetez les films devant tout le monde.

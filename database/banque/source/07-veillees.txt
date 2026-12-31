@@ -1,0 +1,157 @@
+# Le loup-garou du village
+V|9-17|45|8-20|P|L,E|n
+o:Écoute, Argumenter, Bluff
+m:Cartes de rôles
+p:Distribue une carte secrète à chacun : deux loups pour huit à onze joueurs, une voyante, un médecin, et des villageois.
+d:La nuit, tout le monde ferme les yeux. Les loups se réveillent et désignent une victime en silence. / La voyante découvre l'identité d'un joueur. Le médecin protège quelqu'un. / Au matin, le meneur annonce ce qui s'est passé. / Le village discute et vote pour éliminer un suspect. / Les villageois gagnent quand il n'y a plus de loups, et les loups quand ils sont aussi nombreux que les autres.
+v:Les joueurs éliminés deviennent des fantômes qui aident le meneur.
+s:Avec les plus jeunes, remplace la mort par un départ en voyage.
+# La veillée des petits talents
+V|6-17|75|10-60|P|E,M|n
+o:Prendre confiance en soi, S'exprimer, Applaudir les autres
+m:Enceinte, Costumes, Une scène, Lampe
+p:Ouvre les inscriptions la veille. Chaque numéro dure 3 minutes au plus et se répète avec un animateur.
+d:Un duo de présentateurs annonce les numéros. / Alterne les styles : chant, blague, danse, tour, sport. / Le public reçoit une mission entre les numéros, comme inventer un applaudissement. / Il n'y a ni note ni classement. / Tout le monde monte sur scène pour le final.
+s:Vérifie chaque numéro avant le spectacle, pour que personne ne soit tourné en ridicule.
+# Le blind test par équipes
+V|8-17|45|8-50|P|M,D|o
+o:Culture musicale, Vitesse, Esprit d'équipe
+m:Enceinte, Une liste de 30 extraits, Buzzers ou foulards
+p:Prépare trente extraits de 20 secondes, de styles et d'époques variés.
+d:Première manche : retrouver le titre ou l'artiste. / Deuxième manche : continuer les paroles quand la musique s'arrête. / Troisième manche : deviner l'air fredonné par un coéquipier. / Une bonne réponse vaut un point, deux si l'équipe chante le refrain. / Une réponse criée hors de son tour ne compte pas.
+s:Écoute les paroles en entier avant de choisir les chansons.
+# Les histoires à la lampe
+V|6-14|40|5-25|P|E,K|n
+o:Écoute, Imagination, S'apaiser
+m:Lampes torches, Couvertures, Livres de contes
+p:Installe le groupe confortablement. Choisis une histoire adaptée au plus jeune.
+d:Commence par un silence d'une minute pour écouter la nuit. / Raconte en changeant de voix et de rythme. / Arrête-toi à un moment important et demande la suite aux enfants. / Un enfant volontaire prend la lampe et continue. / Termine par une image calme et un dernier mot chuchoté.
+s:Évite les histoires qui font peur juste avant le coucher.
+# Le ciel des étoiles
+V|7-17|45|5-30|E|N,D,K|n
+o:Découvrir le ciel, Observation, S'émerveiller
+m:Couvertures, Lampe avec papier rouge, Carte du ciel
+p:Choisis une nuit sans nuages, loin des lumières. Vérifie la carte du ciel du mois.
+d:Attendez 15 minutes sans lampe blanche, le temps que les yeux s'habituent. / Repérez la Grande Ourse, puis l'étoile Polaire en prolongeant le bord de la casserole. / Cherchez une planète : elle scintille moins qu'une étoile. / Chacun invente sa constellation et raconte son histoire. / Restez une minute en silence à regarder.
+s:Vêtements chauds, groupe compté, et aucun pointeur laser.
+# La veillée au coin du feu
+V|6-17|60|8-40|E|M,E,K|n
+o:Créer du lien, Écoute, Chanter ensemble
+m:Bois sec, Seaux d'eau, Bancs, Paroles de chansons
+p:Demande l'autorisation et vérifie les règles locales et la météo. Installe le cercle des enfants à 3 m du foyer.
+d:Allume le feu avant l'arrivée des enfants. / Commence par des chants rythmés que tout le monde connaît. / Enchaîne avec un sketch ou une devinette. / Ralentis le rythme avec un conte puis une chanson douce. / Les enfants rentrent, et un adulte éteint complètement le feu.
+s:Feu interdit en cas de vent, de sécheresse ou d'arrêté préfectoral. Un adulte reste toujours au feu avec de l'eau, et l'alcool à brûler est interdit. En remplacement, mets une lanterne au centre.
+# Le tribunal des absurdités
+V|9-17|45|8-30|P|E,L|n
+o:Argumenter, Improviser, S'amuser ensemble
+m:Cartes d'accusation, Une cloche
+p:Écris des accusations farfelues : « a marché sur l'ombre du directeur », « ronfle en couleur ».
+d:Un accusé volontaire tire sa carte. / Le procureur a une minute pour l'accuser, et l'avocat une minute pour le défendre. / Le public peut poser trois questions. / Le jury donne une peine drôle, comme parler en rimes pendant 2 minutes. / Les rôles changent à chaque affaire.
+s:Les accusations restent imaginaires. On ne touche ni au physique ni à la vie privée.
+# Le quiz des bruitages
+V|5-14|30|6-40|P|M,D|o
+o:Écoute, Imagination, Concentration
+m:Objets sonores, Un drap
+p:Tends un drap et cache derrière des objets qui font du bruit : clés, papier, eau, fermeture éclair, couverts.
+d:L'animateur produit un son, et les équipes écrivent leur réponse. / Après dix sons, on vérifie en rejouant chacun d'eux. / Chaque équipe prépare ensuite trois sons pour les autres. / Pour finir, le groupe raconte une tempête uniquement avec des bruits.
+# Le mime en chaîne
+V|7-17|30|8-30|P|E|n
+o:Observation, S'exprimer avec son corps, Rire ensemble
+m:Cartes de scènes
+p:Cinq joueurs sortent. Prépare une petite scène : laver un éléphant, poser une étagère, bercer un bébé.
+d:Le public découvre la scène. / Le premier joueur entre et regarde le mime de l'animateur sans connaître le titre. / Il le refait devant le deuxième, et ainsi de suite. / Le dernier dit ce qu'il croit avoir vu. / On remonte la chaîne en demandant à chacun ce qu'il pensait mimer.
+# La soirée casino sans argent
+V|10-17|75|12-60|I|L,D|n
+o:Calculer, Fair-play, Garder son calme
+m:Jetons, Cartes, Dés, Tables
+p:Installe cinq tables : dés, vingt-et-un, roue, course de petits chevaux, adresse. Chaque joueur reçoit le même nombre de jetons.
+d:Les joueurs passent de table en table. / Personne n'est ruiné : un défi permet de regagner dix jetons. / Un croupier explique les probabilités à chaque table. / À la fin, les jetons s'échangent contre des titres amusants. / Discutez : pourquoi la banque finit-elle toujours par gagner ?
+s:Jetons sans valeur. Profites-en pour parler des risques des jeux d'argent, interdits aux mineurs.
+# Le défilé de mode en papier
+V|7-16|60|9-40|I|C,E|o
+o:Créativité, Coopérer, Oser
+m:Papier journal, Ruban adhésif, Ciseaux, Musique
+p:Des équipes de quatre, la même quantité de papier pour chacune et un thème tiré au sort.
+d:Chaque équipe habille un mannequin volontaire en 30 minutes. / Elle prépare un texte de présentation et une démarche. / Le défilé passe entre deux rangées de spectateurs, en musique. / Le public remet un prix différent à chaque équipe : le plus pratique, le plus royal, le plus fou.
+s:Rien autour du cou ni du visage. On coupe le papier à distance du mannequin.
+# Le grand quiz des générations
+V|9-17|45|8-60|P|D,L|o
+o:Culture générale, Coopérer, Curiosité
+m:Questions, Ardoises, Chronomètre
+p:Prépare cinq thèmes de six questions. Mélange questions faciles, difficiles et drôles.
+d:Première manche : réponses écrites sur ardoise, un point chacune. / Deuxième manche : l'équipe choisit la difficulté, de un à trois points. / Troisième manche : vrai ou faux en se déplaçant d'un côté ou de l'autre de la salle. / Dernière manche : chaque équipe mise une partie de ses points avant la question.
+s:Vérifie chaque réponse dans une source fiable avant la soirée.
+# Le bal costumé en musique
+V|5-14|60|10-80|I|M,E|n
+o:Danser, Oser, S'amuser ensemble
+m:Enceinte, Costumes, Lumières douces
+p:Prépare la musique avec les enfants et une caisse de déguisements pour ceux qui n'en ont pas.
+d:Ouvre le bal avec une danse que tout le monde apprend. / Alterne danse libre et jeux : statue musicale, danse du balai, miroir à deux. / Prévois un coin calme et un point d'eau. / Finis par une ronde lente pour faire redescendre l'énergie.
+s:Volume raisonnable, pas de stroboscope.
+# La fausse émission de télé
+V|9-17|90|8-35|I|E,C,O|o
+o:Coopérer, Prendre la parole, Imagination
+m:Cartons, Costumes, Feuilles, Un faux micro
+p:Chaque équipe tire une rubrique : journal, météo, recette, publicité, interview, sport.
+d:Les équipes ont 30 minutes pour écrire et répéter 3 minutes d'émission. / Un présentateur fait le lien entre les rubriques. / L'émission se joue d'une traite devant le public. / Une panne technique surprise oblige un groupe à improviser. / Si le groupe est d'accord, filmez l'émission.
+s:Ne filme que les enfants dont les parents ont donné l'autorisation écrite, et ne publie rien sans accord.
+# Les ombres chinoises
+V|5-14|50|5-25|I|E,C|n
+o:Imagination, Coopérer, Raconter
+m:Un drap blanc, Une lampe, Carton noir, Bâtonnets, Ciseaux
+p:Tends le drap et place la lampe derrière, à 2 m. Éteins la salle.
+d:Essayez d'abord des animaux avec les mains : oiseau, chien, lapin. / Par petits groupes, découpez des silhouettes et collez-les sur des bâtonnets. / Inventez une histoire courte avec trois personnages. / Chaque groupe joue derrière le drap pendant que les autres regardent. / Approchez et éloignez la silhouette de la lampe pour changer sa taille.
+s:Utilise une lampe LED, qui ne chauffe pas, et fixe le câble au sol.
+# La promenade des sons de la nuit
+V|7-15|40|5-20|E|N,K|n
+o:Écoute, Apprivoiser l'obscurité, Découvrir la nature
+m:Lampes torches, Gilets visibles
+p:Repère de jour un sentier court et sûr. Place un adulte devant et un derrière.
+d:Marchez en silence, lampes éteintes si le sentier le permet. / Arrêtez-vous à trois endroits et écoutez une minute. / Chacun compte les sons différents sur ses doigts. / Les mains en coupe derrière les oreilles, écoutez de nouveau : que se passe-t-il ? / Au retour, dessinez la carte des sons.
+s:Compte les enfants avant, pendant et après. Évite les bords de route et d'eau, et les jours de chasse.
+# Le concours de grimaces et d'imitations
+V|5-13|25|6-40|P|E|n
+o:Oser, Rire ensemble, S'exprimer avec son corps
+m:Cartes d'imitation, Un cadre en carton
+p:Découpe un grand cadre dans du carton.
+d:Chacun passe derrière le cadre et tire une carte : citron, robot fatigué, poisson surpris. / Le public devine l'imitation. / À deux, on se regarde dans les yeux : le premier qui rit laisse sa place. / Termine par un portrait de groupe où tout le monde fait la même grimace.
+s:On n'imite jamais une personne présente pour se moquer.
+# Le jeu du menteur
+V|9-17|45|8-40|P|E,L|o
+o:Bluff, Argumenter, Culture générale
+m:Mots rares, Dictionnaire, Cartes
+p:Choisis dix mots rares dans un dictionnaire et note leur vraie définition.
+d:Trois joueurs passent devant : l'un reçoit la vraie définition, les deux autres en inventent une. / Chacun présente la sienne avec assurance. / Les équipes votent pour celle qu'elles croient vraie. / Un vote juste vaut un point, et un menteur gagne un point par équipe trompée. / On change de joueurs à chaque mot.
+# La veillée des jeux de société vivants
+V|7-16|60|10-40|I|L,O|o
+o:Stratégie, Mémoriser, Coopérer
+m:Cartes, Craies, Chapeaux
+p:Prépare trois tables grandeur nature : memory humain, puissance 4 avec des chaises, bataille navale avec des enfants cachés.
+d:Les équipes passent 15 minutes sur chaque jeu. / Memory humain : des duos partagent un même geste, deux joueurs doivent les retrouver. / Puissance 4 : on s'assoit à tour de rôle dans une grille de chaises. / Bataille navale : chaque équipe se place derrière un drap et annonce des cases. / On additionne les résultats.
+# La boum des consignes
+V|6-13|30|10-50|I|M,S|n
+o:Écoute, Se dépenser, Coopérer
+m:Enceinte
+p:Prépare une musique entraînante et une liste de consignes.
+d:Tout le monde danse. / À chaque arrêt, l'animateur annonce une consigne : trois pieds au sol à deux, une statue à quatre, une lettre avec les corps. / Le groupe le plus rapide choisit la consigne suivante. / Personne n'est éliminé.
+s:Aucune consigne n'impose un contact : on peut toujours choisir ses partenaires ou passer.
+# Le grand bilan aux étoiles
+V|8-17|40|6-40|P|E,K|n
+o:Partager ses souvenirs, Écoute, Remercier
+m:Étoiles en papier, Crayons, Pinces à linge, Une ficelle
+p:Tends une ficelle et prépare trois étoiles par personne.
+d:Sur la première étoile, chacun écrit un beau souvenir. / Sur la deuxième, un merci à quelqu'un du groupe. / Sur la troisième, ce qu'il veut emporter avec lui. / Ceux qui veulent lisent une étoile, puis l'accrochent. / Le ciel reste affiché jusqu'au départ, et chacun reprend ses étoiles.
+s:Lis discrètement les étoiles avant de les accrocher : aucun message blessant.
+# Les contes emmêlés
+V|6-14|35|4-25|P|E|n
+o:Imagination, Raconter, Improviser
+m:Cartes personnages, lieux et objets
+p:Écris ou dessine des cartes tirées de contes connus.
+d:Un conteur tire un personnage, un lieu et un objet. / Il commence l'histoire avec « Il était une fois ». / Après une minute, il tend une carte à un autre, qui doit l'ajouter aussitôt. / Le dernier conteur trouve une fin en utilisant la première carte. / Le groupe donne un titre au conte.
+# Le hall des records
+V|7-15|50|10-50|I|S,O|n
+o:Se dépasser, Encourager, S'amuser ensemble
+m:Chronomètre, Gobelets, Chaussettes, Tableau
+p:Prépare une affiche des records avec dix lignes vides.
+d:Le groupe choisit dix records à établir : garder l'équilibre sur un pied, empiler des gobelets, dire l'alphabet à l'envers, enfiler des chaussettes. / Chacun tente ceux qu'il veut. / Le nom du détenteur est écrit sur l'affiche. / Tout le monde essaie ensuite un record collectif. / L'affiche reste ouverte pendant le séjour.
+s:Refuse les records qui consistent à manger vite, retenir sa respiration ou supporter la douleur.

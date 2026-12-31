@@ -1,0 +1,132 @@
+# Le volcan qui déborde
+A:Sciences|5-13|40|2-24|P|D,C|n
+o:Expérimenter, Observation, Suivre des étapes
+m:Bicarbonate de soude, Vinaigre, Liquide vaisselle, Colorant, Une petite bouteille, Sable ou pâte
+p:Entoure la bouteille de sable pour former la montagne. Pose le tout dans un bac.
+d:Verse deux cuillères de bicarbonate dans la bouteille. / Ajoute une goutte de liquide vaisselle et du colorant. / Chacun dit ce qu'il pense voir. / Verse le vinaigre d'un coup et recule. / Le gaz qui se forme pousse la mousse dehors. / Recommencez en changeant la quantité de vinaigre.
+s:Lunettes conseillées. On ne ferme jamais la bouteille et on ne boit rien.
+# Les couches de liquides
+A:Sciences|6-14|30|2-24|I|D,K|n
+o:Expérimenter, Observation, Prévoir
+m:Un grand verre, Sirop, Eau colorée, Huile, Petits objets
+p:Prépare la même quantité de chaque liquide.
+d:Demande quel liquide ira au fond. / Verse le sirop, puis l'eau colorée très doucement le long d'une cuillère, puis l'huile. / Regarde les couches se former. / Lâche un raisin, un bouchon, une perle : où s'arrêtent-ils ? / Expliquez : ce qui est plus dense se place dessous.
+s:On ne boit pas le mélange.
+# Le bateau qui porte le plus
+A:Sciences|6-14|40|2-24|P|D,O,C|o
+o:Expérimenter, Coopérer, Améliorer une idée
+m:Aluminium alimentaire, Bassine d'eau, Pièces ou billes
+p:Un carré d'aluminium de 20 cm par équipe.
+d:Chaque équipe donne une forme à son bateau. / Elle le pose sur l'eau et ajoute les pièces une par une. / On note le nombre atteint avant le naufrage. / Elle observe où l'eau est entrée et construit une deuxième version. / Comparez : large ou étroit, bords hauts ou bas ?
+s:Vide la bassine dès la fin et ne laisse jamais un petit seul près de l'eau.
+# L'encre invisible
+A:Sciences|7-14|30|2-20|I|D,L|n
+o:Expérimenter, Écrire, Patience
+m:Jus de citron, Cotons-tiges, Papier, Une lampe chaude ou un fer
+p:Presse un citron et ajoute quelques gouttes d'eau.
+d:Écris un message court avec le coton-tige. / Laisse sécher complètement. / Un adulte passe le papier au fer tiède, sans vapeur. / Les lettres brunissent et apparaissent. / Expliquez : le jus chauffé brunit avant le papier. / Échangez vos messages secrets.
+s:Le fer est utilisé par un adulte seulement. Pas de bougie sous le papier.
+# La voiture à élastique
+A:Sciences|8-15|75|2-20|I|D,C,L|n
+o:Construire, Expérimenter, Persévérer
+m:Carton, Bouchons, Pics en bois, Pailles, Élastiques, Ruban adhésif
+p:Montre un modèle qui roule et prépare une piste avec un mètre.
+d:Colle deux morceaux de paille sous un rectangle de carton. / Glisse un pic dans chaque paille et fixe quatre bouchons percés par un adulte. / Attache l'élastique à l'avant et enroule-le autour de l'essieu arrière. / Pose la voiture et lâche. / Mesure la distance. / Change la taille des roues ou le nombre de tours.
+s:Un adulte perce les bouchons et coupe la pointe des pics.
+# Le circuit de billes géant
+A:Défi de construction|6-15|60|3-24|I|D,O,C|o
+o:Coopérer, Expérimenter, Anticiper
+m:Tubes en carton, Ruban adhésif, Boîtes, Billes, Chronomètre
+p:Choisis un mur où le ruban adhésif ne laisse pas de trace.
+d:Chaque équipe reçoit dix tubes. / La bille doit descendre le plus lentement possible jusqu'au bas. / On teste chaque morceau avant de coller le suivant. / Il faut un virage, un saut et un bruit. / On chronomètre trois descentes. / Pour finir, reliez tous les circuits.
+s:Billes interdites avec les moins de 4 ans.
+# Les fleurs qui boivent des couleurs
+A:Sciences|4-10|30|2-24|I|D,N|n
+o:Observation, Patience, Comprendre la nature
+m:Fleurs blanches, Verres, Colorant alimentaire, Eau, Ciseaux
+p:Achète des œillets blancs ou utilise des branches de céleri.
+d:Remplis quatre verres d'eau et ajoute beaucoup de colorant. / Un adulte recoupe les tiges en biais. / Place une fleur par couleur et une dans l'eau claire. / Dessine ce que tu penses voir demain. / Observe après 2 heures, puis le lendemain. / Coupe la tige : où est passée la couleur ?
+# Le système solaire à l'échelle
+A:Sciences|8-15|45|6-30|E|D,S|n
+o:Découvrir l'espace, Mesurer, Se représenter les distances
+m:Un ballon, Perles, Étiquettes, Un mètre
+p:Prends un ballon de 22 cm pour le Soleil. À cette échelle, un pas d'un mètre vaut environ 6 millions de kilomètres.
+d:Pose le Soleil au départ. / Marchez jusqu'à Mercure à 9 m, Vénus à 17 m, la Terre à 24 m, Mars à 36 m. / Chaque équipe tient l'étiquette d'une planète. La Terre mesure à peine 2 mm. / Demande où serait Jupiter : à 123 m. / Neptune serait à plus de 700 m. / Que découvre-t-on sur le vide entre les planètes ?
+# Les brochettes de fruits arc-en-ciel
+A:Cuisine|4-14|40|2-20|P|C,D|n
+o:Découvrir des goûts, Motricité fine, Hygiène
+m:Fruits de saison, Piques à bout rond, Planches, Couteaux adaptés, Saladiers
+p:Note les allergies. Fais laver les mains, puis les fruits.
+d:Les enfants trient les fruits par couleur. / Ils les coupent avec un couteau adapté à leur âge. / Chacun compose une brochette dans l'ordre de l'arc-en-ciel. / On goûte un fruit inconnu et on le décrit. / On range et on lave le plan de travail ensemble.
+s:Coupe les grains de raisin en quatre dans la longueur pour les moins de 6 ans. Aucun pique pointu.
+# Les pizzas visages
+A:Cuisine|5-15|75|3-18|I|C,D|n
+o:Suivre une recette, Créativité, Partager un repas
+m:Farine, Levure de boulanger, Eau tiède, Sauce tomate, Fromage, Légumes, Four
+p:Note les allergies. Prévois 250 g de farine, 15 cl d'eau, 5 g de levure sèche, 1 cuillère d'huile et une pincée de sel pour quatre petites pizzas.
+d:Mélangez, puis pétrissez 8 minutes. / Laissez gonfler 30 à 45 minutes sous un linge. / Étalez une petite pizza par enfant. / Dessinez un visage avec les légumes et le fromage. / Un adulte enfourne à 220 °C pendant 10 à 12 minutes. / Mangez ensemble quand c'est tiède.
+s:Mains lavées, cheveux attachés, four réservé aux adultes. Garde les produits frais au réfrigérateur jusqu'à l'utilisation.
+# Les boules d'énergie sans cuisson
+A:Cuisine|5-15|30|3-20|I|D|n
+o:Mesurer, Suivre une recette, Hygiène
+m:Flocons d'avoine, Dattes ou banane, Cacao, Noix de coco râpée, Saladier
+p:Vérifie les allergies avant l'achat. Pour vingt boules : 200 g de flocons, 200 g de dattes tendres, 2 cuillères de cacao, un peu d'eau.
+d:Un adulte mixe les dattes avec trois cuillères d'eau. / Les enfants ajoutent les flocons et le cacao, puis mélangent à la main. / Ils roulent des boules de la taille d'une noix. / Ils les passent dans la noix de coco. / Au frais pendant 30 minutes. / On les mange le jour même.
+s:Mains lavées avant et après. Le mixeur est utilisé par un adulte. Dattes dénoyautées et vérifiées.
+# Le beurre qui se secoue
+A:Cuisine|4-12|30|2-20|I|D,M|n
+o:Expérimenter, Découvrir un aliment, Patience
+m:Crème liquide entière froide, Bocaux propres à couvercle, Passoire, Pain
+p:Verse la crème jusqu'au tiers de chaque bocal, plastique de préférence. Vérifie les allergies au lait.
+d:Ferme bien et secoue en musique. / Passe le bocal au voisin toutes les 30 secondes. / Écoute : le bruit disparaît quand la crème est fouettée, puis revient quand le beurre se forme. / Un adulte égoutte le liquide. / Rincez le beurre à l'eau froide et ajoutez une pincée de sel. / Goûtez sur du pain.
+s:Garde la crème au froid jusqu'au début et consomme le beurre aussitôt.
+# Le goûter à l'aveugle
+A:Cuisine|6-14|30|3-20|I|D,K|n
+o:Découvrir ses sens, Enrichir son vocabulaire, Oser goûter
+m:Aliments variés, Bandeaux, Cuillères, Verres d'eau
+p:Relève les allergies et les régimes de chacun. Prépare huit aliments simples : pomme, concombre, pain, fromage, chocolat.
+d:Un volontaire met le bandeau. / Il sent d'abord, puis goûte un petit morceau. / Il décrit : croquant, acide, doux, salé. / Il devine l'aliment. / Refais l'essai en se pinçant le nez : que reste-t-il du goût ? / Votez pour la surprise du jour.
+s:Une cuillère par personne. On annonce à l'avance la liste des aliments possibles, et personne n'est forcé de goûter.
+# La salade de la mer à la montagne
+A:Cuisine|7-15|60|4-20|I|D,O|o
+o:Découvrir les régions, Coopérer, Hygiène
+m:Légumes, Pâtes ou riz cuits, Fromage, Herbes, Saladiers, Couteaux adaptés
+p:Chaque équipe tire une région et reçoit trois ingrédients de base. Vérifie les allergies.
+d:L'équipe choisit deux ingrédients de plus au marché commun. / Elle écrit sa recette et partage les tâches. / Elle lave, coupe et assemble. / Elle prépare une assiette de présentation et une anecdote sur sa région. / Tout le monde goûte et donne un compliment à chaque équipe.
+s:Mains lavées, couteaux adaptés à l'âge, préparation gardée au frais et mangée le jour même.
+# La course des gouttes
+J|4-12|20|4-24|E|D,O|o
+o:Précision, Coopérer, Se rafraîchir
+m:Pipettes ou éponges, Gobelets, Bacs d'eau, Plateaux
+p:Remplis un bac par équipe avec un fond d'eau et pose un gobelet vide à 5 m.
+d:Chaque joueur prend de l'eau avec une pipette ou une petite éponge. / Il marche jusqu'au gobelet et la verse. / Tout le monde peut avancer en même temps. / Quand une balle placée dans le gobelet atteint le bord, l'équipe a gagné. / On rejoue avec une cuillère trouée.
+s:Un fond d'eau suffit. Un adulte reste près des bacs, qui sont vidés à la fin.
+# Le toboggan des balles mouillées
+J|5-12|25|4-20|E|S,O|o
+o:Viser, Coopérer, Se rafraîchir
+m:Balles éponges, Seaux, Cerceaux, Une corde
+p:Suspends trois cerceaux à une corde et donne un nombre de points à chacun.
+d:Les joueurs trempent les balles éponges et les lancent dans les cerceaux. / Un coéquipier placé derrière récupère la balle dans un seau. / Si le seau attrape la balle, les points doublent. / Après 3 minutes, on change de lanceur. / On additionne les points de l'équipe.
+s:Sur l'herbe, sans lancer sur les personnes. La corde est haute et bien visible.
+# La chaîne des pompiers
+J|5-15|20|10-40|E|O,S|o
+o:Coopérer, Rythme, Se rafraîchir
+m:Gobelets ou petits seaux, Une grande bassine, Une bassine vide
+p:Chaque équipe forme une ligne entre la bassine pleine et la bassine vide.
+d:Les seaux passent de main en main jusqu'au bout. / Le dernier verse et court ramener le seau vide au départ. / Tout le monde avance d'une place. / Après 5 minutes, on mesure la hauteur d'eau. / On cherche un meilleur rythme et on recommence.
+v:Les gobelets sont percés de petits trous.
+s:Sol en herbe, seaux légers, bassines surveillées et vidées. L'eau sert ensuite à arroser le jardin.
+# Le lancer d'éponges au portrait
+J|4-14|25|4-30|E|S,C|o
+o:Viser, Créativité, Se rafraîchir
+m:Éponges, Craies, Seaux, Un mur
+p:Les enfants dessinent à la craie de grands personnages imaginaires sur un mur ou au sol.
+d:Chaque équipe reçoit un seau et trois éponges. / Depuis la ligne, elle vise le portrait de l'autre équipe. / Chaque impact efface un morceau. / La première équipe qui fait disparaître le nez, les yeux et la bouche a gagné. / On dessine tous ensemble un nouveau portrait à la place.
+s:Mur sans fenêtre ni prise électrique. On ne lance pas vers les personnes.
+# La régate de petits bateaux
+M|5-13|60|2-20|E|C,D,N|n
+o:Construire, Expérimenter, Suivre des étapes
+m:Bouchons de liège, Bâtonnets, Papier, Élastiques, Gouttière ou grand bac
+p:Installe une gouttière inclinée ou un long bac peu profond.
+d:Assemble trois bouchons avec des élastiques. / Plante un bâtonnet et ajoute une voile en papier. / Pose le bateau et vérifie qu'il ne se retourne pas. / Deux bateaux partent ensemble : on souffle ou on évente avec un carton. / Change la forme de la voile et recommence. / Récupérez tous les bateaux pour ne rien laisser dans la nature.
+s:Un adulte reste près de l'eau en permanence, même peu profonde.

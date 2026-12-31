@@ -1,0 +1,101 @@
+# Jacques a dit
+J|4-10|10|4-40|P|K,S|n
+o:Écoute, Concentration, Connaître son corps
+p:Les enfants se tiennent face au meneur, bien espacés.
+d:Le meneur donne un ordre : « Jacques a dit, touche ton nez ». Tout le monde le fait. / S'il oublie « Jacques a dit », personne ne doit bouger. / Un enfant qui se trompe fait un tour sur lui-même et continue. / Le meneur accélère, puis laisse sa place.
+v:Le meneur fait un autre geste que celui qu'il annonce : il faut suivre les mots.
+# Le parcours de l'ourson
+S|3-6|25|4-16|P|S|n
+o:Motricité, Équilibre, Prendre confiance en soi
+m:Tapis, Cerceaux, Bancs bas, Tunnel, Peluche
+p:Installe cinq passages simples et raconte l'histoire de l'ourson qui rentre chez lui.
+d:On fait un premier tour lentement, tous ensemble. / L'enfant rampe dans la grotte, saute dans les flaques, marche sur le tronc et roule dans l'herbe. / À la fin, il fait un câlin à l'ourson, puis recommence. / Au troisième tour, chacun transporte l'ourson. / On termine allongés, en respirant doucement.
+s:Un adulte à côté du passage en hauteur. Tapis de réception, et bancs à moins de 30 cm du sol.
+# Les petits lapins dans leur terrier
+J|3-6|10|6-20|P|S|n
+o:Écoute, Réagir à un signal, Se repérer dans l'espace
+m:Cerceaux, Tambourin
+p:Un cerceau par lapin, réparti dans l'espace.
+d:Les lapins sautillent partout au son du tambourin. / Quand le tambourin s'arrête, le renard arrive : chacun rentre dans un terrier. / On change d'allure : tout doucement, très vite, sur la pointe des pieds. / Ensuite, deux lapins partagent le même terrier.
+# La boîte à toucher
+A:Éveil des sens|3-8|20|2-12|I|D,K|n
+o:Découvrir ses sens, Enrichir son vocabulaire, Oser
+m:Une boîte avec un trou, Objets de textures variées
+p:Prépare huit objets sans danger : éponge, pomme de pin, cuillère, laine, brosse douce.
+d:Montre d'abord tous les objets et nommez-les. / Cache un objet dans la boîte. / Un enfant y met la main et décrit ce qu'il sent : doux, froid, rond. / Les autres devinent. / Il sort l'objet pour vérifier. / Avec les plus grands, on ne montre pas les objets avant.
+s:Objets assez gros pour ne pas être avalés et sans pointe. Un enfant peut regarder s'il a peur.
+# La sieste des lions
+J|3-8|10|4-30|P|K|n
+o:S'apaiser, Maîtriser son corps, Silence
+p:Les enfants s'allongent sur le sol.
+d:Les lions dorment dans la savane sans bouger. / Un explorateur marche entre eux et les observe. / Il peut chuchoter des choses drôles, sans toucher. / Un lion qui bouge se lève sans bruit et devient explorateur. / Pour finir, tous les lions s'étirent, bâillent et se réveillent lentement.
+# La peinture propre dans un sac
+M|3-6|20|1-12|I|C,K,D|n
+o:Découvrir les couleurs, Motricité fine, Expérimenter
+m:Sacs congélation solides, Peinture, Ruban adhésif large
+p:Verse deux noisettes de peinture de couleurs différentes dans chaque sac. Chasse l'air, ferme et scotche tout le tour.
+d:Pose le sac à plat et scotche-le sur la table ou contre une vitre. / L'enfant étale la peinture à travers le plastique avec ses doigts. / Il trace des ronds, des vagues, la première lettre de son prénom. / Les couleurs se mélangent : laquelle apparaît ? / On lisse et on recommence.
+s:Un adulte garde les sacs plastique et les range après l'activité.
+# Le train des couleurs
+J|3-7|15|6-24|P|M,D,O|n
+o:Reconnaître les couleurs, Coopérer, Marcher ensemble
+m:Cartes de couleur, Musique
+p:Colle une carte de couleur sur chaque enfant. Installe une gare par couleur.
+d:Le train part avec l'animateur en locomotive. / À chaque gare, les enfants de cette couleur descendent ou montent. / Le train ralentit, accélère, passe sous un tunnel. / Quand tout le monde est monté, on chante. / Un enfant devient locomotive.
+# Les statues musicales
+J|3-10|10|4-40|P|M,E|n
+o:Écoute, Maîtriser ses gestes, S'exprimer avec son corps
+m:Enceinte
+p:Prépare trois musiques de rythmes différents.
+d:Les enfants dansent librement. / À l'arrêt de la musique, tout le monde devient une statue. / L'animateur se promène et admire le musée. / Au tour suivant, il donne un thème : animal, glace, héros, arbre. / Personne n'est éliminé : on compte combien de temps tout le musée reste immobile.
+# Le grand ménage des couleurs
+J|3-6|15|4-16|P|D,S|n
+o:Trier, Coopérer, Reconnaître les couleurs
+m:Balles de couleur, Bacs, Images de couleur
+p:Répands les balles dans l'espace et place une image de couleur sur chaque bac.
+d:Raconte qu'un coup de vent a tout mélangé. / Les enfants rapportent une balle à la fois dans le bon bac. / Tout le groupe range avant la fin de la chanson. / On vérifie ensemble chaque bac. / On recommence en portant la balle sans les mains.
+s:Balles d'au moins 5 cm de diamètre.
+# La chasse aux doudous
+J|3-6|20|4-16|P|D,O|n
+o:Observation, Se repérer dans l'espace, S'entraider
+m:Peluches, Photos des peluches
+p:Cache des peluches du centre à hauteur d'enfant. N'utilise pas les doudous personnels, pour éviter toute inquiétude.
+d:Montre la photo d'une peluche perdue. / Les enfants la cherchent, et celui qui la trouve appelle les autres. / Il décrit l'endroit : sous, derrière, à côté. / On passe à la photo suivante. / À la fin, on prépare un goûter pour les peluches.
+# Les bouchons à trier
+A:Éveil|3-6|20|1-10|I|L,K|n
+o:Trier, Compter, Motricité fine
+m:Gros bouchons de couleur, Boîtes à œufs, Pinces larges
+p:Lave de gros bouchons de lait ou de bocal. Prépare une boîte par enfant.
+d:L'enfant range d'abord les bouchons par couleur. / Il en pose un par case. / Il suit ensuite un modèle : rouge, bleu, rouge, bleu. / Il invente un modèle pour son voisin. / Avec les plus grands, écris un nombre à remplir dans chaque case.
+s:Seulement des bouchons trop gros pour être avalés, sous la surveillance d'un adulte.
+# Le petit orchestre
+A:Musique|3-7|20|4-16|P|M|n
+o:Découvrir les sons, Écoute, Rythme
+m:Maracas, Tambourins, Grelots, Triangles
+p:Pose les instruments au centre et présente-les un par un.
+d:Chaque enfant essaie un instrument, puis le repose. / Le chef lève les mains : on joue fort. Il les baisse : on joue doucement. Il ferme les poings : silence. / On joue la pluie, l'orage, puis le soleil. / Les enfants prennent la place du chef. / On échange les instruments.
+# Bonjour, monsieur le jardinier
+J|3-6|15|4-20|P|E,N,K|n
+o:Imagination, Écoute, S'exprimer avec son corps
+p:Les enfants s'accroupissent, tout petits.
+d:Chaque enfant est une graine sous la terre. / Le jardinier arrose : les doigts bougent. / Le soleil arrive : la tige pousse, les bras s'ouvrent. / Le vent souffle : on se balance sans tomber. / La nuit vient et les fleurs se referment. / Chacun dit quelle plante il était.
+# Le musée des petits formats
+A:Éveil artistique|3-7|30|2-16|I|C,E|n
+o:Créativité, Être fier de soi, Observation
+m:Petites cartes, Crayons, Pinces à linge, Corde
+p:Coupe des cartes au format d'une main. Tends une corde à hauteur d'enfant.
+d:Chaque enfant dessine ce qu'il veut sur trois cartes. / Il choisit celle qu'il préfère. / Il lui donne un titre, écrit par l'adulte. / On accroche les cartes. / Les enfants visitent le musée et disent ce qu'ils aiment dans le dessin d'un autre.
+# La danse des foulards
+A:Danse|3-8|20|4-24|P|M,E,K|n
+o:Rythme, S'exprimer avec son corps, S'apaiser
+m:Foulards légers, Musique
+p:Un foulard par enfant. Prépare une musique douce et une plus rapide.
+d:Les foulards sont des vagues, puis des oiseaux, puis de la neige. / On lance le foulard et on le rattrape avec une main, un genou, un coude. / À deux, on échange les foulards en l'air. / Pour finir, chacun s'allonge et laisse le foulard tomber doucement sur son ventre.
+s:Le foulard ne se met pas autour du cou.
+# Les maisons des trois petits cochons
+J|3-7|15|6-24|P|S,E|n
+o:Écoute, Imagination, Se dépenser
+m:3 tapis ou zones, Un accessoire de loup
+p:Trois zones : paille, bois, briques. Relis l'histoire avec les enfants.
+d:Les cochons commencent dans la maison de paille. / Le loup souffle avec tout le groupe : 1, 2, 3 ! La maison tombe et les cochons courent à la maison de bois. / On recommence jusqu'à la maison de briques. / Là, le loup souffle, tousse et tombe assis. / Il demande pardon, et on danse ensemble.
+s:Le loup est drôle, et l'animateur montre d'abord qu'il s'agit de lui.

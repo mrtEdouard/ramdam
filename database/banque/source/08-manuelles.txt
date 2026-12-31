@@ -1,0 +1,240 @@
+# Les bracelets brésiliens
+M|8-17|60|2-16|P|C,K|n
+o:Patience, Motricité fine, Concentration
+m:Fils à broder, Ciseaux, Ruban adhésif, Carton
+p:Coupe quatre fils de 80 cm par enfant. Noue-les ensemble et fixe le nœud sur la table.
+d:Range les fils dans l'ordre des couleurs. / Prends le premier fil à gauche et fais deux nœuds autour du deuxième. / Fais de même sur le troisième et le quatrième fil : une première rangée diagonale apparaît. / Recommence avec le nouveau fil de gauche jusqu'à obtenir 14 cm. / Termine par un nœud et une petite tresse.
+v:Pour débuter, une roue en carton à huit fentes et sept fils donne une cordelette sans nœuds.
+# Le moulin à vent en papier
+M|5-12|30|2-16|P|C,D|n
+o:Motricité fine, Suivre des étapes, Observation du vent
+m:Papier épais, Attaches parisiennes, Pailles ou baguettes, Ciseaux, Crayons
+p:Prépare des carrés de 15 cm et trace les diagonales.
+d:Décore les deux faces du carré. / Coupe le long des diagonales, en t'arrêtant à 2 cm du centre. / Rabats une pointe sur deux vers le centre sans marquer le pli. / Un adulte perce les pointes et le centre. / Passe l'attache et fixe le moulin à la baguette, sans trop serrer. / Sors chercher le vent.
+s:Le perçage est fait par un adulte. Recouvre les pointes de l'attache avec du ruban adhésif.
+# La pâte à sel
+M|4-12|60|2-14|I|C,K|n
+o:Modeler, Créativité, Mesurer
+m:Farine, Sel fin, Eau tiède, Rouleau, Peinture, Four
+p:Mélange deux verres de farine, un verre de sel et un verre d'eau tiède, à verser petit à petit.
+d:Pétrissez jusqu'à obtenir une pâte souple. / Modelez de petits objets de moins de 1 cm d'épaisseur. / Collez les morceaux avec un peu d'eau. / Laissez sécher à l'air un ou deux jours. / Un adulte peut finir au four, à 80 °C environ, pendant 2 heures ou plus selon l'épaisseur. / Peignez quand l'objet est froid.
+s:La pâte ne se mange pas, elle est très salée. Le four est réservé aux adultes. Attention aux allergies au blé.
+# Le photophore en bocal
+M|5-14|45|2-16|I|C,K|n
+o:Créativité, Motricité fine, Décorer
+m:Bocaux en verre, Papier de soie, Colle vinylique, Pinceaux, Bougies LED
+p:Lave les bocaux et enlève les étiquettes. Dilue la colle avec un peu d'eau.
+d:Déchire le papier de soie en petits morceaux. / Encolle une partie du bocal et pose les papiers en les faisant se chevaucher. / Recouvre d'une fine couche de colle. / Laisse sécher une heure. / Ajoute une bougie LED et éteins la lumière pour regarder les couleurs.
+s:Bougie LED obligatoire : le papier peut prendre feu avec une vraie flamme.
+# Le cerf-volant en papier
+M|7-14|60|2-14|P|C,D|n
+o:Suivre des étapes, Expérimenter, Précision
+m:Papier léger, 2 baguettes fines, Ruban adhésif, Ficelle, Papier crépon
+p:Pour chaque enfant : une baguette de 50 cm, une de 40 cm et une feuille en forme de losange un peu plus grande.
+d:Croise les baguettes au tiers du haut et attache-les solidement. / Pose la croix sur le losange et rabats les bords avec du ruban adhésif. / Attache une ficelle en haut et en bas de la grande baguette, puis fixe le fil de vol dessus. / Ajoute une queue de 1,50 m en crépon. / Fais un essai dehors. S'il tourne, allonge la queue.
+s:Jamais près de lignes électriques, d'une route ou par temps d'orage.
+# Les masques en papier mâché
+M|6-14|120|2-14|I|C,E|n
+o:Modeler, Patience, Imagination
+m:Ballons de baudruche, Papier journal, Colle à tapisser sans fongicide, Peinture, Élastique
+p:Prévois deux séances. Gonfle les ballons, prépare la colle et protège les tables.
+d:Colle trois couches de bandes de journal sur la moitié du ballon. / Ajoute des reliefs avec du papier froissé. / Laisse sécher un ou deux jours. / Éclate le ballon, découpe les bords et les yeux avec un adulte. / Peins une couche claire, puis le décor. / Ajoute un élastique et présente ton personnage.
+s:Vérifie les allergies au latex et le bon écart des yeux.
+# Le tie-dye
+M|7-17|75|2-16|E|C,D|n
+o:Créativité, Découvrir une technique, Patience
+m:T-shirts en coton blanc, Teinture textile, Élastiques, Gants, Sacs plastique
+p:Suis la notice de la teinture. Protège le sol et les vêtements. Écris le prénom sur chaque étiquette.
+d:Mouille le t-shirt et essore-le bien. / Pose-le à plat, pince le centre et tourne pour former un escargot. / Place trois élastiques en étoile. / Applique une couleur par part, sur les deux faces. / Range-le dans un sac fermé pendant la durée indiquée, souvent une nuit. / Rince à l'eau froide jusqu'à ce qu'elle soit claire.
+s:Gants et tabliers pour tous. La poudre se prépare par un adulte, sans les enfants.
+# Les instruments de récupération
+M|4-12|60|2-18|P|M,C,D|n
+o:Découvrir les sons, Recycler, Créativité
+m:Boîtes, Élastiques, Riz ou lentilles, Tubes en carton, Ruban adhésif, Gommettes
+p:Prépare trois modèles : maracas, guitare à élastiques, bâton de pluie.
+d:Chaque enfant choisit un instrument. / Maracas : remplis une bouteille au quart, ferme-la et colle le bouchon. / Guitare : tends des élastiques de tailles différentes sur une boîte ouverte. / Bâton de pluie : un adulte plante des cure-dents coupés dans un tube, on ajoute du riz, on ferme. / Décorez, puis jouez ensemble un rythme.
+s:Ferme solidement les récipients. Les petites graines sont réservées aux adultes pour les moins de 4 ans.
+# L'origami de la cocotte à défis
+M|6-13|30|2-20|P|C,K|n
+o:Suivre des étapes, Imagination, Motricité fine
+m:Feuilles carrées, Feutres
+p:Plie une cocotte à l'avance pour montrer le résultat.
+d:Plie les quatre coins vers le centre. / Retourne et recommence. / Plie en deux dans les deux sens, puis glisse les doigts sous les quatre coins. / Écris des couleurs dehors, des chiffres dedans et des défis gentils sous les rabats. / Joue avec trois personnes différentes et note leur défi préféré.
+# La fresque de mains
+M|3-10|45|4-30|P|C,O|n
+o:Créer ensemble, Découvrir les couleurs, Coopérer
+m:Grand papier, Peinture lavable, Assiettes, Tabliers, Eau et savon
+p:Dessine au crayon un grand arbre sans feuilles. Prépare une couleur par assiette.
+d:Chaque enfant pose sa main dans la peinture puis sur une branche. / Les mains deviennent des feuilles, des oiseaux ou des papillons avec quelques traits de feutre. / On écrit les prénoms à côté. / Le groupe choisit un titre. / On affiche la fresque pour les parents.
+s:Peinture à l'eau, adaptée à la peau. Vérifie le sol, qui peut devenir glissant.
+# Les attrape-rêves
+M|7-15|60|2-16|I|C,K|n
+o:Patience, Motricité fine, Découvrir une tradition
+m:Cercles en bois ou en carton, Laine, Perles, Plumes, Ciseaux
+p:Raconte d'abord l'origine de cet objet, lié au peuple ojibwé d'Amérique du Nord.
+d:Entoure le cercle de laine. / Attache un fil et fais huit boucles régulières autour du cercle. / Au tour suivant, passe le fil au milieu de chaque boucle du tour précédent. / Glisse une perle quand tu veux. / Arrête en laissant un petit trou au centre. / Accroche trois fils avec des perles et des plumes.
+# Le carnet relié à la ficelle
+M|7-15|45|2-18|I|C,K|n
+o:Précision, Suivre des étapes, Créer un objet utile
+m:Feuilles, Carton léger, Ficelle, Aiguille à bout rond, Perforatrice, Papier décoré
+p:Compte huit feuilles et une couverture par carnet.
+d:Plie les feuilles en deux et glisse-les dans la couverture. / Un adulte perce trois trous dans le pli. / Passe la ficelle par le trou du milieu, puis par celui du haut, puis par celui du bas, et reviens au milieu. / Fais un double nœud autour du grand fil central. / Décore la couverture. / Écris une première page dès aujourd'hui.
+# Les marionnettes à chaussettes
+M|5-12|60|2-16|I|C,E|n
+o:Imagination, Créativité, S'exprimer
+m:Chaussettes propres, Boutons, Laine, Feutrine, Colle à tissu
+p:Demande aux familles des chaussettes seules, propres.
+d:Enfile la chaussette et repère où placer la bouche et les yeux. / Retire-la, glisse un carton dedans et colle les éléments. / Ajoute cheveux, oreilles ou moustache. / Pendant le séchage, invente son prénom, sa voix et son caractère. / Par deux, présentez une rencontre entre vos marionnettes.
+s:Avec les moins de 6 ans, remplace les boutons par de la feutrine. Pas de colle chaude pour les enfants.
+# La fusée à air en papier
+M|6-13|40|2-16|P|C,D|n
+o:Expérimenter, Viser, Comprendre l'air
+m:Feuilles, Ruban adhésif, Pailles en papier, Ciseaux, Un mètre
+p:Prépare un pas de tir et une zone d'arrivée.
+d:Enroule une bande de papier autour de la paille, sans serrer, et colle-la. / Ferme le haut du tube avec du ruban adhésif et ajoute des ailerons. / Glisse la fusée sur la paille et souffle d'un coup. / Mesure la distance. / Change une seule chose à la fois : longueur, ailerons, poids du nez. / Le groupe compare ce qui marche le mieux.
+s:Une paille par enfant. On ne vise jamais quelqu'un, et tout le monde se place derrière la ligne de tir.
+# Le jardin dans un bocal
+M|7-15|45|2-16|P|N,C,K|n
+o:Découvrir la nature, Soigner, Observation
+m:Bocaux larges, Gravier, Charbon de bois, Terreau, Petites plantes, Mousse
+p:Choisis des plantes qui aiment l'humidité, comme la fougère naine ou la fittonia.
+d:Verse 2 cm de gravier, puis une fine couche de charbon. / Ajoute 5 cm de terreau. / Installe les plantes avec une cuillère et tasse doucement. / Pose de la mousse et une petite figurine. / Vaporise un peu d'eau. / Observe chaque jour la buée et note quand il faut aérer.
+s:Lave-toi les mains après avoir touché la terre.
+# Les cartes qui s'ouvrent en relief
+M|6-14|40|2-20|I|C|n
+o:Précision, Créativité, Offrir
+m:Papier épais, Ciseaux, Colle, Feutres
+p:Montre trois cartes finies.
+d:Plie une feuille en deux. / Fais deux entailles de 3 cm dans le pli, écartées de 2 cm. / Ouvre la carte et pousse la bande vers l'intérieur : elle forme une marche. / Colle un dessin sur la marche. / Colle la carte dans une couverture d'une autre couleur. / Écris un message à quelqu'un.
+# Les galets peints
+M|4-14|45|2-20|P|C,N,K|n
+o:Créativité, Observation, Se concentrer
+m:Galets propres, Peinture acrylique, Pinceaux fins, Vernis
+p:Lave et sèche les galets. Utilise des galets achetés ou ramassés là où c'est autorisé.
+d:Observe la forme du galet : que pourrait-il devenir ? / Peins une couche de fond et laisse sécher. / Ajoute les détails avec un pinceau fin ou un cure-dent. / Un adulte applique le vernis dehors. / Utilisez les galets pour raconter une histoire ou faire un morpion.
+s:Avant de ramasser des galets sur une plage, vérifie que c'est permis.
+# Les fleurs en papier crépon
+M|6-14|40|2-20|I|C,K|n
+o:Motricité fine, Patience, Décorer
+m:Papier crépon, Tiges de bois, Ruban adhésif vert, Ciseaux
+p:Coupe des bandes de crépon de 6 cm sur 50 cm.
+d:Découpe des vagues le long d'un bord de la bande. / Étire doucement chaque vague avec les pouces pour lui donner du volume. / Enroule le bas de la bande autour de la tige en fronçant. / Serre avec du ruban vert et descends le long de la tige. / Ajoute une feuille. / Réunissez toutes les fleurs en un bouquet de groupe.
+# La peinture au sel
+M|4-10|30|2-16|I|C,D|n
+o:Expérimenter, Découvrir les couleurs, Motricité fine
+m:Papier épais, Colle blanche, Sel fin, Encre ou peinture liquide, Pinceaux
+p:Pose chaque feuille dans un plateau pour récupérer le sel.
+d:Dessine avec un filet de colle : une étoile, un prénom, des vagues. / Recouvre de sel, puis fais tomber le surplus. / Touche une ligne avec un pinceau plein d'encre. / Regarde la couleur courir toute seule dans le sel. / Laisse sécher à plat jusqu'au lendemain.
+# Le mobile de la forêt
+M|5-13|45|2-16|P|N,C|n
+o:Équilibre, Observation, Découvrir la nature
+m:Bâtons, Ficelle, Pommes de pin, Feuilles sèches, Perles
+p:Ramassez au sol des éléments secs pendant une promenade.
+d:Choisis un bâton solide pour le haut. / Attache des fils de longueurs différentes. / Accroche un élément à chaque fil. / Suspends le mobile et regarde de quel côté il penche. / Déplace les fils jusqu'à l'équilibre. / Accrochez les mobiles dehors et écoutez-les.
+s:On ne ramasse ni champignons ni baies.
+# Les empreintes végétales sur argile
+M|4-13|45|2-16|P|N,C,K|n
+o:Observation, Modeler, Découvrir la nature
+m:Argile autodurcissante, Rouleau, Feuilles et fleurs, Emporte-pièce
+p:Une boule d'argile par enfant et une nappe facile à nettoyer.
+d:Étale l'argile sur 5 mm d'épaisseur. / Pose une feuille, nervures vers le bas, et passe le rouleau. / Retire doucement la feuille avec les ongles. / Découpe un médaillon et perce un trou. / Laisse sécher à plat deux jours. / Peins légèrement le relief avec une éponge.
+# Le jeu de dames voyageur
+M|7-15|60|2-16|I|C,L|n
+o:Précision, Créer un jeu, Stratégie
+m:Tissu épais, Peinture textile, Règle, Bouchons, Ficelle
+p:Coupe des carrés de tissu de 30 cm.
+d:Trace une grille de huit cases sur huit, de 3 cm chacune. / Peins une case sur deux. / Peins vingt-quatre bouchons, douze par couleur. / Fais un ourlet collé et glisse une ficelle pour transformer le plateau en sac. / Joue une partie pour l'essayer.
+# Les bougies en cire d'abeille roulée
+M|6-14|25|2-20|I|C,K|n
+o:Motricité fine, Découvrir une matière, Offrir
+m:Plaques de cire gaufrée, Mèche, Ciseaux
+p:Garde les plaques à température ambiante pour qu'elles ne cassent pas.
+d:Coupe une plaque en deux dans la longueur. / Pose la mèche au bord et replie la cire dessus en appuyant. / Roule bien droit et serré. / Coupe la mèche à 1 cm. / Décore avec des formes découpées dans les chutes. / Emballe la bougie avec un message.
+s:Aucune cire chaude dans cette activité. Rappelle qu'une bougie s'allume avec un adulte.
+# Les super-héros en carton
+M|5-12|50|2-20|I|C,E|n
+o:Imagination, Créativité, Prendre confiance en soi
+m:Carton, Tissu, Feutres, Ciseaux, Attaches parisiennes
+p:Découpe quelques gabarits de personnage avec bras et jambes séparés.
+d:Demande à chacun quel petit pouvoir utile il aimerait avoir. / Trace et découpe le corps, les bras et les jambes. / Assemble avec les attaches pour que le héros bouge. / Ajoute une cape et un symbole. / Remplis sa carte d'identité : nom, pouvoir, point faible, meilleur ami. / Deux héros s'associent pour résoudre un problème du centre.
+# Les savons colorés à offrir
+M|8-15|60|2-12|I|C,D|n
+o:Mesurer, Suivre des étapes, Offrir
+m:Base de savon à fondre, Moules en silicone, Colorant, Bain-marie, Huile végétale
+p:Coupe la base en cubes. Prévois les gants et l'aération.
+d:Un adulte fait fondre la base au bain-marie. / Les enfants choisissent couleur et décor : flocons d'avoine, pétales secs. / L'adulte verse dans les moules. / Chacun ajoute son décor. / Après une heure, on démoule et on emballe. / On note les ingrédients sur l'étiquette.
+s:La base chaude est manipulée uniquement par un adulte. Évite les huiles essentielles, à cause des allergies.
+# La maison des insectes
+M|7-14|75|3-14|P|N,C,O|n
+o:Découvrir la nature, Coopérer, Construire
+m:Une caisse en bois, Tiges creuses, Pommes de pin, Briques creuses, Paille, Grillage
+p:Récupère une caisse solide avec un fond et cherche un endroit ensoleillé, à l'abri du vent.
+d:Répartis les équipes : tiges de bambou, bois percé par un adulte, paille, pommes de pin. / Chaque équipe remplit une case bien serrée. / Un adulte fixe un grillage devant. / Installez l'hôtel au sud ou au sud-est, près de fleurs. / Préparez une feuille d'observation : qui est venu, et dans quelle case ?
+s:Un adulte perce et cloue. On observe sans mettre les doigts dans les trous.
+# Les tampons en pomme de terre
+M|4-10|40|2-16|I|C|n
+o:Découvrir l'impression, Répéter un motif, Créativité
+m:Pommes de terre, Peinture, Assiettes, Papier ou tissu, Couteau pour adulte
+p:Un adulte coupe les pommes de terre en deux et taille les formes en relief, puis les essuie.
+d:Pose le tampon dans une fine couche de peinture. / Fais un essai sur une feuille de brouillon. / Compose un motif qui se répète. / Superpose une seconde couleur quand la première est sèche. / Utilise le papier comme emballage cadeau.
+s:Les couteaux restent hors de portée des enfants.
+# Le théâtre de papier
+M|7-14|90|3-16|I|C,E,O|n
+o:Raconter, Créativité, Coopérer
+m:Boîtes à chaussures, Papier, Crayons, Bâtonnets, Ciseaux
+p:Découpe une ouverture sur le devant de la boîte et une fente de chaque côté.
+d:Par groupes de trois, choisissez une histoire en trois scènes. / Dessinez un décor par scène, qui coulisse au fond. / Fabriquez les personnages sur des bâtonnets glissés par les côtés. / Répartissez les voix et répétez. / Chaque groupe joue son spectacle de 3 minutes.
+# Les bulles géantes
+M|4-14|40|2-20|E|D,C|n
+o:Expérimenter, S'émerveiller, Patience
+m:Eau, Liquide vaisselle, Fécule de maïs, Baguettes, Cordelette en coton, Bassines
+p:La veille, mélange 1 litre d'eau, 10 cl de liquide vaisselle et 2 cuillères à soupe de fécule de maïs délayée.
+d:Attache une cordelette entre deux baguettes et une autre, plus longue, pour former une boucle. / Trempe toute la boucle. / Lève les baguettes, écarte-les doucement et recule. / Referme les baguettes pour libérer la bulle. / Testez avec plus ou moins de savon et comparez.
+s:Sol en herbe, car le savon rend le bitume glissant. Rince les yeux à l'eau claire en cas de contact.
+# Le pot à crayons tissé
+M|6-13|45|2-18|I|C,K|n
+o:Motricité fine, Patience, Recycler
+m:Gobelets en carton, Laine, Ciseaux
+p:Trace un nombre impair de bandes du bord au fond du gobelet : neuf par exemple.
+d:Coupe le long des traits jusqu'au fond. / Coince le bout de la laine en bas. / Passe devant une bande, derrière la suivante, et tourne autour du gobelet. / Tasse la laine à chaque tour. / Change de couleur avec un petit nœud à l'intérieur. / Replie le haut des bandes et colle-les.
+# L’herbier de la semaine
+M|7-15|45|2-20|P|N,D,K|n
+o:Observation, Classer, Découvrir la nature
+m:Papier journal, Livres lourds, Cahiers, Ruban adhésif, Guide des plantes
+p:Vérifie que la cueillette est autorisée. Une feuille par plante suffit.
+d:Récolte cinq feuilles différentes. / Glisse-les entre des feuilles de journal, sous des livres, pendant une semaine. / Change le papier après deux jours. / Colle chaque feuille dans le cahier. / Écris le nom, la date, le lieu et une observation. / Range-les par forme ou par famille.
+s:Apprends d'abord à reconnaître les plantes irritantes de la région.
+# Le masque d'animal en assiette
+M|3-8|35|2-18|I|C,E|n
+o:Motricité fine, Imagination, Reconnaître les animaux
+m:Assiettes en carton, Peinture, Papier, Colle, Bâtonnets
+p:Découpe les yeux à l'avance.
+d:Chaque enfant choisit son animal. / Il peint l'assiette. / Il colle oreilles, moustaches ou bec. / Un adulte fixe un bâtonnet pour tenir le masque. / Tous les animaux se retrouvent : chacun fait son cri et sa démarche, les autres devinent.
+# La ville en cartons
+M|5-13|90|6-30|I|C,O|n
+o:Coopérer, Imagination, Construire
+m:Boîtes en carton, Peinture, Ruban adhésif, Papier, Petites voitures
+p:Rassemble des boîtes de toutes tailles et une grande bâche au sol.
+d:Le groupe liste ce qu'il faut dans une ville : maisons, école, parc, hôpital. / Chaque équipe construit un quartier. / On trace les routes entre les quartiers. / On ajoute panneaux, arbres et habitants. / Les enfants décident ensemble des règles de leur ville. / La ville sert de terrain de jeu toute la semaine.
+s:Le cutter est réservé aux adultes.
+# Les sculptures de fil
+M|8-16|50|2-16|I|C|n
+o:Observation, Créativité, Précision
+m:Fil d'aluminium souple, Pince, Socle en bois ou bouchon, Photos
+p:Utilise du fil de 1 à 2 mm, facile à plier à la main. Coupe des longueurs de 1 m.
+d:Dessine un objet sans lever le crayon. / Plie le fil en suivant ton trait. / Donne du volume en écartant certaines parties. / Entortille les bouts et replie les pointes. / Fixe la sculpture sur son socle. / Éclaire-la et dessine son ombre.
+s:Porte des lunettes pour couper le fil et replie toujours les extrémités.
+# Le tableau de sable coloré
+M|4-11|40|2-16|I|C,K|n
+o:Motricité fine, Patience, Créativité
+m:Sable fin, Craies de couleur, Carton, Colle, Pinceaux, Pots
+p:Frotte des craies dans le sable pour le colorer. Prépare un pot par couleur.
+d:Dessine de grandes formes simples. / Encolle une seule zone. / Verse le sable de la couleur choisie. / Attends une minute et fais retomber le surplus dans le pot. / Passe à la zone suivante. / Laisse sécher à plat.
+s:On ne souffle pas sur le sable, pour protéger les yeux.
+# Les gâteaux de graines pour les oiseaux
+M|5-12|40|2-16|I|N,C|n
+o:Prendre soin des animaux, Mesurer, Observation
+m:Graisse végétale solide, Graines pour oiseaux, Pots en carton, Ficelle, Bols
+p:Prépare cette activité pour l'hiver. Laisse ramollir la graisse à température ambiante.
+d:Mélange une part de graisse et deux parts de graines. / Fais un trou au fond du pot et passe une ficelle avec un gros nœud. / Remplis et tasse. / Laisse durcir au frais. / Retire le carton et suspends hors de portée des chats. / Notez les espèces qui viennent.
+s:Pas de graines salées ni de filets, où les oiseaux se coincent. Vérifie les allergies aux arachides et aux noix.

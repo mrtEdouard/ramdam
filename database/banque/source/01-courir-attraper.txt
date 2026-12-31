@@ -1,0 +1,246 @@
+# L'épervier
+S|6-14|15|10-40|E|S|n
+o:Se dépenser, Esquiver, Respecter des règles
+m:Plots, Chasubles
+p:Trace un terrain d'environ 20 m sur 15 m avec une zone refuge à chaque bout. Désigne un épervier, qui se place au milieu.
+d:Tous les joueurs se rangent dans le même refuge. / L'épervier crie « Épervier, sortez ! » : tout le monde doit traverser jusqu'au refuge d'en face. / Un joueur touché par l'épervier devient épervier à son tour et reste au milieu. / On recommence dans l'autre sens. Le dernier joueur non touché gagne et devient le prochain épervier.
+v:Épervier-chaîne : les éperviers se tiennent par la main, et seuls les deux joueurs aux extrémités peuvent toucher.
+s:On touche avec la main ouverte, dans le dos ou sur le bras. Laisse au moins 3 m libres derrière chaque refuge.
+# Le chat perché
+J|4-10|15|6-25|E|S|n
+o:Se dépenser, Repérer un refuge, Réagir vite
+m:Bancs bas ou cerceaux
+p:Repère avec les enfants ce qui compte comme perchoir : bancs bas, rondins, cerceaux posés au sol.
+d:Le chat poursuit les autres joueurs pour les toucher. / Un joueur perché ne peut pas être touché. / On ne reste pas perché plus de 5 secondes, et pas à plus de deux sur le même perchoir. / Un joueur touché devient le chat.
+v:Avec les plus petits, annonce une couleur : toucher un objet de cette couleur protège du chat.
+s:Interdis les murets, les arbres et tout perchoir plus haut que le genou.
+# Le chat glacé
+J|4-10|15|8-30|P|S,O|n
+o:Se dépenser, S'entraider
+m:Chasubles
+p:Délimite le terrain et choisis un chat pour dix joueurs environ. Donne-lui une chasuble.
+d:Un joueur touché se fige, jambes écartées et bras levés. / Un joueur libre peut le délivrer en lui touchant les deux mains. / Le chat gagne si tout le monde est figé avant la fin du temps. / On change de chat toutes les 2 ou 3 minutes.
+v:Pour délivrer un joueur, il faut faire avec lui trois sauts sur place.
+s:Évite la variante où l'on passe entre les jambes sur un sol dur.
+# La queue du renard
+S|4-12|15|8-30|P|S|n
+o:Esquiver, Regarder autour de soi, Motricité
+m:Foulards
+p:Chaque joueur coince un foulard à l'arrière de sa ceinture, en laissant dépasser au moins 20 cm.
+d:Au signal, chacun essaie d'attraper les foulards des autres en protégeant le sien. / On n'a pas le droit de tenir son foulard ni de se coller contre un mur. / Un joueur qui perd sa queue continue à attraper celles des autres. / Au bout de 2 minutes, on compte les foulards de chacun.
+v:En équipes de couleur : on additionne les foulards pris à l'équipe adverse.
+s:Le foulard est coincé, jamais noué.
+# Poules, renards, vipères
+S|7-14|30|15-45|E|S,L|o
+o:Stratégie, Esprit d'équipe, Se dépenser
+m:Foulards de 3 couleurs, Plots
+p:Forme trois équipes égales, chacune avec sa couleur et son camp en triangle, à au moins 20 m l'un de l'autre.
+d:Les renards attrapent les poules, les poules attrapent les vipères, les vipères attrapent les renards. / Un joueur touché par son prédateur est conduit au camp de celui-ci et y forme une chaîne avec les autres prisonniers. / Un joueur libre de la même équipe délivre toute la chaîne en touchant son premier maillon. / Dans son propre camp, on ne peut pas être pris. / La partie s'arrête quand une équipe est entièrement prisonnière, ou au bout du temps prévu : l'équipe qui a le plus de joueurs libres gagne.
+v:Remplace les animaux par un thème du séjour : feu, eau, plante par exemple.
+s:Pas de plaquage. Fais respecter une zone libre de 2 m autour des camps, sans guetter les sorties.
+# Le béret
+S|6-14|20|10-30|P|S|o
+o:Réagir vite, Écoute, Esprit d'équipe
+m:Un foulard
+p:Place deux équipes face à face, à 15 m environ. Donne un numéro à chaque joueur : les mêmes numéros dans les deux équipes. Pose le foulard au milieu.
+d:L'animateur appelle un numéro. / Les deux joueurs concernés courent vers le foulard. / Celui qui le rapporte dans son camp sans être touché marque un point. / S'il est touché par l'adversaire alors qu'il tient le foulard, le point va à l'autre équipe.
+v:Appelle plusieurs numéros, ou une petite opération dont le résultat donne le numéro.
+s:Un seul foulard au milieu : on ne plonge pas et on ne se penche pas tête en avant.
+# Le facteur n'est pas passé
+J|4-9|15|8-25|P|S|n
+o:Être attentif, Courir, Respecter son tour
+m:Un foulard
+p:Les enfants s'assoient en cercle, tournés vers l'intérieur, avec assez d'espace derrière eux.
+d:Le facteur marche autour du cercle, le foulard à la main, pendant que les autres chantent. / Il laisse tomber discrètement le foulard derrière un joueur. / Quand ce joueur s'en aperçoit, il ramasse le foulard et poursuit le facteur autour du cercle. / Si le facteur s'assoit à la place libre sans être touché, l'autre devient facteur. Sinon, il recommence.
+v:Si le facteur fait un tour complet sans que le joueur ait rien vu, celui-ci va au centre jusqu'au tour suivant.
+s:Tout le monde court dans le même sens.
+# Un, deux, trois, soleil
+J|4-10|10|5-25|P|S|n
+o:Équilibre, Concentration, Maîtriser ses gestes
+m:Un mur ou un arbre
+p:Trace une ligne de départ à une quinzaine de mètres du mur.
+d:Le meneur se tourne vers le mur et dit « un, deux, trois, soleil ! ». / Pendant ce temps, les autres avancent. / Au mot « soleil », il se retourne : tout le monde doit être immobile. / Un joueur vu en train de bouger repart de la ligne. / Le premier qui touche le mur devient meneur.
+v:Après « soleil », le meneur ajoute une pose à prendre : flamant rose, statue, robot.
+# Minuit dans la bergerie
+J|4-9|15|8-30|P|S|n
+o:Écoute, Réagir vite
+m:Plots
+p:Un loup se place à un bout du terrain, les moutons à l'autre bout, derrière la ligne de leur bergerie.
+d:Les moutons avancent en demandant « Loup, quelle heure est-il ? ». / Le loup répond une heure, et les moutons font autant de pas que le nombre annoncé. / Quand le loup répond « Minuit ! », il court après les moutons. / Un mouton touché avant sa bergerie devient loup avec lui.
+v:Les plus grands doivent faire les pas comme l'animal choisi par le loup.
+# Les déménageurs
+S|5-12|15|8-30|P|S,O|o
+o:Se dépenser, Coopérer, Réagir vite
+m:Balles en mousse, Plots, Chronomètre
+p:Sépare le terrain en deux. Répartis le même nombre de balles dans chaque camp.
+d:Au signal, chaque équipe envoie dans le camp adverse toutes les balles qu'elle trouve chez elle. / On ne prend qu'une balle à la fois et on ne franchit pas la ligne. / Au bout d'une minute, on s'arrête net. / L'équipe qui a le moins de balles dans son camp gagne la manche.
+v:On fait rouler les balles au lieu de les lancer, ou on utilise des boules de papier.
+s:Balles en mousse seulement, lancées vers le sol et jamais vers la tête.
+# Le trésor du dragon
+J|5-10|15|8-20|P|S|n
+o:Se déplacer sans bruit, Oser, Stratégie
+m:Foulards ou petits objets, Un cerceau
+p:Un dragon se tient debout au milieu, les pieds près d'un cerceau qui contient dix objets. Les autres se placent en grand cercle autour.
+d:Les joueurs tentent de voler un objet à la fois sans être touchés. / Le dragon peut tourner autour de son trésor mais pas s'en éloigner de plus d'un pas. / Un joueur touché retourne au grand cercle et compte jusqu'à dix. / Quand le trésor est vide, on change de dragon.
+v:Le dragon a les yeux bandés et reste assis : il touche ceux qu'il entend.
+# Les écureuils en cage
+J|5-11|15|10-31|P|S|n
+o:Réagir vite, Se repérer dans l'espace, Écoute
+p:Forme des groupes de trois : deux enfants se donnent les mains pour faire la cage, le troisième est l'écureuil à l'intérieur. Un écureuil n'a pas de cage.
+d:Au signal « Écureuils ! », les écureuils changent de cage. / Celui qui n'en avait pas essaie d'en prendre une. / Au signal « Cages ! », les cages se défont et se reforment autour d'un autre écureuil. / Au signal « Tempête ! », tout le monde change de place et de rôle.
+v:Impose une façon de se déplacer : à cloche-pied, à reculons en marchant, en sautant.
+# Jour et nuit
+S|6-12|15|10-30|P|S|o
+o:Écoute, Réagir vite, Vitesse
+m:Plots
+p:Deux équipes, les Jours et les Nuits, s'alignent dos à dos au milieu, à 2 m l'une de l'autre. Chaque équipe a un refuge 15 m devant elle.
+d:L'animateur raconte une histoire. / S'il dit le mot « jour », les Jours s'enfuient vers leur refuge et les Nuits les poursuivent. S'il dit « nuit », c'est l'inverse. / Un joueur touché avant son refuge passe dans l'autre équipe. / On rejoue plusieurs fois et on compte les équipes à la fin.
+v:Remplace les mots par des calculs : résultat pair pour une équipe, impair pour l'autre.
+# La rivière aux crocodiles
+J|4-10|15|6-25|P|S,O|n
+o:Équilibre, S'entraider, Imagination
+m:Cerceaux, Plots
+p:Délimite une rivière de 8 à 10 m. Pose des cerceaux en guise de rochers. Deux crocodiles attendent dans l'eau.
+d:Les explorateurs traversent en passant de rocher en rocher. / Les crocodiles avancent à quatre pattes et ne touchent que les joueurs qui ont un pied dans l'eau. / Un joueur touché devient crocodile. / À chaque traversée, on enlève un rocher : il faut se serrer et s'aider.
+v:Sans crocodiles, le groupe doit traverser en entier avec un nombre limité de cerceaux.
+s:Colle les cerceaux au sol s'il est lisse.
+# La sardine
+J|7-14|20|8-20|P|O|n
+o:Discrétion, Observation, Créer du lien
+p:Fixe les limites et repère les endroits interdits. C'est un cache-cache à l'envers.
+d:Un seul joueur se cache pendant que tous les autres comptent jusqu'à cinquante. / Chacun part à sa recherche, seul et en silence. / Quand on le trouve, on attend de ne pas être vu et on se cache avec lui. / Le dernier à trouver la boîte de sardines devient la prochaine sardine.
+s:Interdis les placards, les coffres, les locaux techniques et toute cachette qui se ferme.
+# Cache-cache tomate
+J|5-12|20|6-25|E|S|n
+o:Observation, Discrétion, Vitesse
+p:Choisis un arbre ou un mur comme base et montre à tous les limites du terrain.
+d:Le chercheur compte jusqu'à trente contre la base pendant que les autres se cachent. / Quand il voit un joueur, il court à la base et l'annonce par son prénom. / Un joueur caché peut sortir pour toucher la base avant lui et crier « Tomate ! » : il est sauvé. / Le premier joueur découvert devient chercheur.
+v:Le dernier joueur caché peut délivrer tout le monde en touchant la base.
+s:Fais un signal de fin connu de tous, et compte les enfants à chaque manche.
+# La balle assise
+S|7-13|15|10-30|P|S|n
+o:Viser, Esquiver, S'entraider
+m:Un ballon en mousse
+p:Délimite un terrain. Pas d'équipes : chacun joue pour soi.
+d:Le joueur qui a le ballon peut faire trois pas, puis il tire sur les autres. / Un joueur touché s'assoit là où il est. / S'il attrape le ballon ou touche un joueur debout en restant assis, il se relève. / Attraper le ballon de volée ne compte pas comme une touche. / Le dernier debout gagne.
+v:Un joueur debout peut choisir de faire une passe à un joueur assis pour le libérer.
+s:Ballon en mousse, tirs sous les épaules.
+# Le chat et la souris en cercle
+J|4-9|10|10-25|P|S,O|n
+o:Coopérer, Se dépenser
+p:Les enfants forment une ronde en se tenant par la main. Une souris est dedans, un chat dehors.
+d:Le chat essaie d'attraper la souris. / La ronde aide la souris : elle lève les bras pour la laisser passer et les baisse devant le chat. / La souris peut entrer et sortir autant qu'elle veut. / Quand elle est prise, ou au bout d'une minute, on choisit un autre chat et une autre souris.
+s:Les bras se baissent doucement, sans bloquer le chat au cou.
+# Les ombres
+J|5-11|10|6-25|E|S,N|n
+o:Se dépenser, Observation
+p:Joue un jour de soleil, plutôt le matin ou en fin d'après-midi, quand les ombres sont longues.
+d:Le chasseur poursuit les autres en essayant de marcher sur leur ombre. / Un joueur dont l'ombre est touchée devient chasseur. / On peut se cacher dans une zone d'ombre, mais pas plus de 5 secondes.
+v:Tous chasseurs : chacun compte combien d'ombres il a touchées en une minute.
+s:Casquette et eau à portée de main.
+# Le relais des foulards volés
+S|8-15|20|10-24|E|S,L|o
+o:Stratégie, Vitesse, Esprit d'équipe
+m:Foulards, Plots
+p:Deux camps face à face, à 20 m. Au fond de chaque camp, aligne cinq foulards. Trace une ligne au milieu.
+d:Chaque équipe veut rapporter les foulards adverses dans son camp, un par un. / Dans le camp adverse, un joueur touché reste sur place, assis. / Un coéquipier le délivre en lui tapant dans la main : tous deux rentrent alors sans pouvoir être touchés ni prendre de foulard. / La première équipe qui a tous les foulards gagne.
+s:Interdis de rester planté devant ses foulards : le gardien se tient à 2 m.
+# Pierre, feuille, ciseaux géant
+S|6-13|15|10-40|P|S|o
+o:Réagir vite, Se mettre d'accord, Esprit d'équipe
+m:Plots
+p:Deux équipes et un refuge à chaque bout du terrain. Montre la pose de chaque signe avec tout le corps.
+d:Chaque équipe se réunit et choisit un signe en secret. / Les deux équipes s'alignent face à face au milieu. / À trois, elles montrent leur signe ensemble. / L'équipe gagnante poursuit l'autre jusqu'à son refuge. Les joueurs touchés changent d'équipe. / En cas d'égalité, on se réunit de nouveau.
+v:Invente trois personnages adaptés au thème du séjour : lutin, sorcier et géant par exemple.
+# L'évolution
+J|5-12|10|10-40|P|S,E|n
+o:Accepter de perdre, S'exprimer avec son corps, Créer du lien
+p:Explique la chaîne : œuf (accroupi), poussin (penché, petites ailes), poule (debout, grandes ailes), aigle (bras écartés).
+d:Tout le monde commence œuf et se promène. / On affronte un joueur du même niveau à pierre-feuille-ciseaux. / Le gagnant monte d'un niveau, le perdant descend d'un niveau. / Un aigle qui gagne va s'asseoir et encourage les autres. / On s'arrête quand il ne reste plus assez de joueurs pour se départager.
+v:Change les animaux : têtard, grenouille, prince. Les enfants inventent les gestes.
+# La chaîne magnétique
+J|6-13|10|10-30|P|S,O|n
+o:Coopérer, Courir ensemble
+p:Délimite un terrain assez petit : 15 m sur 15 m pour vingt joueurs.
+d:Un joueur est l'aimant et cherche à toucher les autres. / Chaque joueur touché lui donne la main et court avec lui. / Quand la chaîne atteint quatre joueurs, elle se coupe en deux chaînes de deux. / Le jeu s'arrête quand tout le monde est attrapé.
+s:Si la chaîne se casse, ses touches ne comptent pas : cela évite de tirer sur les bras.
+# Les sorciers et les fées
+J|5-10|15|10-30|P|S,O|n
+o:S'entraider, Imagination, Se dépenser
+m:Chasubles, Balles en mousse
+p:Deux sorciers en chasuble, deux fées avec chacune une balle dans la main. Les autres sont des villageois.
+d:Un villageois touché par un sorcier se transforme en statue. / Une fée le délivre en lui donnant la balle : c'est lui qui devient fée, et l'ancienne fée devient villageois. / Les sorciers ne peuvent pas toucher les fées. / Les sorciers gagnent si toutes les personnes sans balle sont des statues.
+v:Ajoute un troisième sorcier quand le groupe maîtrise bien le jeu.
+# La tague partenaire
+J|7-14|10|10-30|P|S|n
+o:Réagir vite, Regarder autour de soi
+p:Les joueurs se mettent par deux, bras dessus bras dessous, bien répartis sur le terrain. Une paire se sépare : un chasseur et un chassé.
+d:Le chasseur poursuit le chassé entre les paires. / Pour se protéger, le chassé prend le bras d'un joueur. / Le joueur à l'autre bout de la paire doit alors partir : c'est lui le nouveau chassé. / Si le chassé est touché, les rôles s'inversent.
+v:Le joueur qui part devient chasseur, et l'ancien chasseur se fait poursuivre.
+# Le gardien de la clairière
+J|6-12|20|8-20|E|N,S|n
+o:Se déplacer sans bruit, Observation, Patience
+m:Une cloche ou un trousseau de clés, Un bandeau
+p:Le gardien s'assoit les yeux bandés, la cloche posée devant lui. Les autres sont à 15 m en cercle.
+d:En silence, l'animateur désigne un joueur du doigt. / Ce joueur s'approche pour prendre la cloche sans se faire entendre. / Le gardien pointe la direction du bruit. S'il désigne le bon endroit, le joueur retourne à sa place. / Celui qui rapporte la cloche devient gardien.
+v:Fais avancer deux ou trois joueurs à la fois.
+s:Enlève les branches et les pierres autour du gardien.
+# Les quatre coins
+J|5-12|10|5-5|P|S|n
+o:Réagir vite, Communiquer
+m:Plots
+p:Dispose quatre plots en carré, à 6 ou 8 m l'un de l'autre. Un joueur sur chaque plot, un cinquième au milieu. Prépare plusieurs terrains pour un grand groupe.
+d:Les joueurs des coins échangent leurs places en se faisant des signes. / Le joueur du milieu essaie d'occuper un coin libre. / Celui qui se retrouve sans coin va au milieu. / On ne peut pas rester dans son coin plus de 10 secondes.
+v:Avec plus de joueurs, trace un polygone avec un coin par joueur, moins un.
+# Le chef d'orchestre des couleurs
+J|4-9|10|6-30|P|S,D|n
+o:Reconnaître les couleurs, Écoute, Se dépenser
+m:Cerceaux de couleur ou plots
+p:Répartis des zones de quatre couleurs dans l'espace.
+d:Les enfants se déplacent librement entre les zones. / L'animateur annonce une couleur : chacun rejoint cette zone le plus vite possible. / Il annonce ensuite deux couleurs mélangées : le vert pour bleu et jaune. Il faut se placer dans l'une des deux zones d'origine. / Un enfant prend la place de l'animateur.
+v:Ajoute une façon de se déplacer à chaque annonce.
+# La tempête en mer
+J|4-10|10|8-40|P|S|n
+o:Écoute, Réagir vite, Mémoriser
+m:Craies ou plots
+p:Trace un grand rectangle : c'est le bateau. Montre l'avant, l'arrière, bâbord (à gauche) et tribord (à droite).
+d:Le capitaine donne un ordre, et tout le monde l'exécute. / « À bâbord », « à tribord », « à l'avant », « à l'arrière » : on court de ce côté. / « Vague ! » : on saute. « Requin ! » : on se met par deux, dos à dos. « Au lit ! » : on s'allonge. / Le capitaine accélère et tente de surprendre l'équipage.
+v:Chaque enfant invente un ordre et son geste.
+# La course des numéros
+S|6-12|15|12-36|P|S|o
+o:Vitesse, Écoute, Esprit d'équipe
+m:Plots
+p:Trois ou quatre équipes assises en étoile autour d'un plot, comme les rayons d'une roue. Dans chaque équipe, les joueurs sont numérotés à partir du centre.
+d:L'animateur appelle un numéro. / Les joueurs qui portent ce numéro se lèvent, font le tour complet de la roue et reviennent à leur place. / Le premier assis marque un point pour son équipe.
+v:Remplace les numéros par des personnages cités dans une histoire.
+s:Tout le monde tourne dans le même sens. Les joueurs assis replient leurs jambes.
+# Les douaniers et les contrebandiers
+S|8-15|30|12-40|E|S,L|o
+o:Stratégie, Bluff, Esprit d'équipe
+m:Petits papiers, Plots, Un seau
+p:Deux équipes. Les contrebandiers reçoivent chacun un papier plié : quelques-uns portent une croix, la marchandise. Trace une zone de douane large de 15 m, avec le seau derrière.
+d:Les contrebandiers traversent la zone pour déposer leur papier dans le seau. / Un joueur touché montre son papier. S'il est vide, il repart avec un nouveau. S'il porte une croix, le douanier le garde. / Au bout de 10 minutes, on compte les marchandises passées. / On échange les rôles et on compare.
+v:Attribue des valeurs différentes aux marchandises.
+s:On touche, on n'agrippe pas et on ne fouille pas.
+# Accroche-décroche des pinces à linge
+J|5-12|10|8-30|P|S|n
+o:Esquiver, Agilité, Se dépenser
+m:Pinces à linge
+p:Chaque joueur accroche trois pinces sur le bas de son t-shirt.
+d:Au signal, chacun essaie de prendre les pinces des autres. / Une pince prise s'accroche aussitôt à son propre t-shirt. / Pendant qu'on accroche une pince, on pose un genou à terre et on est protégé. / Après 2 minutes, celui qui a le plus de pinces gagne.
+v:À l'inverse, il faut se débarrasser de ses pinces en les accrochant aux autres.
+s:Jamais de pince près du visage ni sur la peau.
+# Les morpions géants en relais
+S|7-14|15|6-12|P|S,L|o
+o:Stratégie, Vitesse, Esprit d'équipe
+m:9 cerceaux, 3 foulards par équipe, Plots
+p:Pose neuf cerceaux en carré de trois sur trois. Deux équipes en file à 10 m, avec trois foulards de leur couleur.
+d:Au signal, le premier de chaque file court poser un foulard dans un cerceau vide. / Il revient taper dans la main du suivant. / Quand les trois foulards d'une équipe sont posés, chaque joueur suivant en déplace un. / La première équipe qui aligne ses trois foulards marque un point.
+v:Remplace la course par des dribbles ou par une marche les yeux fixés sur une cuillère et sa balle.
+# La toile de l'araignée
+J|5-10|10|8-30|P|S|n
+o:Esquiver, Coopérer
+m:Craies ou plots
+p:Trace une ligne au milieu du terrain. L'araignée ne peut se déplacer que sur cette ligne.
+d:Les mouches doivent traverser le terrain sans être touchées. / Une mouche touchée s'assoit sur place et devient un morceau de toile : elle peut toucher les autres avec les bras, sans bouger. / On traverse dans un sens puis dans l'autre. / La dernière mouche devient l'araignée.
+s:Les joueurs assis replient leurs jambes et gardent les mains loin des pieds.

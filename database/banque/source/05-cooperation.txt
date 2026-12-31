@@ -1,0 +1,122 @@
+# Le nœud humain
+J|8-17|15|6-12|P|O,L|n
+o:Coopérer, Communiquer, Résoudre un problème
+p:Six à douze joueurs debout, en cercle serré. Fais plusieurs cercles si le groupe est grand.
+d:Chacun tend les mains et attrape celles de deux personnes différentes, qui ne sont pas ses voisines. / Sans lâcher, le groupe doit se dénouer. / On passe par-dessus et par-dessous, doucement. / Si le nœud est bloqué, le groupe choisit une seule main à lâcher et à reprendre.
+s:On ne tire pas. Les mains peuvent pivoter pour ne tordre aucun poignet.
+# Le bâton qui descend
+J|8-17|10|6-14|P|O|n
+o:Coopérer, Écoute, Garder son calme
+m:Un bâton léger et long
+p:Deux rangées face à face, index tendus à hauteur de poitrine. Pose le bâton sur tous les doigts.
+d:Le groupe doit poser le bâton par terre. / Chaque index doit toujours toucher le bâton, sans jamais l'attraper ni le crocheter. / Si un doigt décolle, on recommence. / Le bâton a tendance à monter : laisse le groupe chercher pourquoi. / Discutez ensuite de ce qui a débloqué la situation.
+# Traverser la rivière
+J|7-17|25|6-20|P|O,L|n
+o:Coopérer, Stratégie, S'entraider
+m:Dalles de carton ou carrés de tissu, Plots
+p:Trace une rivière de 8 m. Donne au groupe une dalle de moins que le nombre de joueurs.
+d:Tout le groupe doit traverser sans poser le pied dans l'eau. / Seules les dalles protègent. On peut les déplacer. / Une dalle que personne ne touche est emportée par le courant. / Un pied à l'eau renvoie tout le groupe, ou seulement ce joueur, au départ.
+s:Sur sol lisse, utilise des dalles antidérapantes. Pas de saut d'une dalle à l'autre.
+# Le retournement du drap
+J|8-17|15|6-16|P|O,L|n
+o:Coopérer, Résoudre un problème, Communiquer
+m:Un drap ou une bâche
+p:Étale le drap. Tout le groupe se tient dessus et occupe au plus les deux tiers de la surface.
+d:Il faut retourner le drap entièrement sans que personne mette un pied par terre. / Laisse deux minutes pour réfléchir ensemble. / Un pied au sol oblige à recommencer. / Après la réussite, on rejoue avec le drap plié un peu plus petit.
+s:On ne porte personne sur les épaules.
+# La tour la plus haute
+J|7-17|30|6-30|I|O,L,C|o
+o:Coopérer, Imaginer, Tester et recommencer
+m:20 spaghettis crus, 1 m de ruban adhésif, 1 m de ficelle, Une guimauve
+p:Chaque équipe de quatre reçoit le même matériel.
+d:Les équipes ont 18 minutes pour construire une tour qui tient seule. / La guimauve entière doit être au sommet. / On ne peut pas coller la tour au plafond ni la tenir. / Au signal, on lâche tout et on mesure les tours debout. / Chaque équipe explique ce qu'elle referait autrement.
+v:Avec du papier journal et du ruban adhésif, la tour doit porter une balle.
+# L'œuf volant
+A:Défi de construction|8-17|45|6-30|P|O,C,D|o
+o:Coopérer, Imaginer, Expérimenter
+m:Œufs, Pailles, Papier journal, Ruban adhésif, Ficelle, Bâche
+p:Chaque équipe reçoit un œuf cru et le même matériel. Étale une bâche à l'endroit de la chute.
+d:En 25 minutes, il faut fabriquer une protection pour l'œuf. / Un adulte lâche chaque œuf de la même hauteur, 2 à 3 m. / On ouvre et on observe : intact, fêlé ou cassé ? / Les œufs intacts repartent de plus haut. / Les équipes comparent les protections qui ont marché.
+s:Seul un adulte lâche les œufs, depuis un endroit stable et protégé. Vérifie les allergies et fais laver les mains après.
+# Le parcours guidé en duo
+J|6-15|20|6-24|P|O|n
+o:Confiance, Communiquer clairement, Écoute
+m:Bandeaux, Plots, Cordes
+p:Dispose des obstacles mous sur un parcours court.
+d:Un joueur a les yeux bandés, l'autre le guide. / Premier passage : le guide donne le bras. / Deuxième passage : il guide seulement à la voix. / On échange les rôles. / Chacun dit à son partenaire ce qui l'a rassuré.
+s:Le guide ne fait jamais de farce. Le joueur peut enlever son bandeau à tout moment.
+# Les chaises musicales coopératives
+J|4-12|15|6-20|I|M,O|n
+o:Coopérer, S'entraider, Écoute
+m:Chaises solides ou cerceaux, Enceinte
+p:Place des cerceaux ou des chaises stables, un par enfant.
+d:Tout le monde danse autour pendant la musique. / À l'arrêt, chacun trouve une place. / On enlève une place, mais personne n'est éliminé : on se serre, on partage. / Jusqu'à combien de places le groupe peut-il descendre ?
+s:Préfère les cerceaux au sol avec les petits : personne ne monte debout sur une chaise.
+# Le compte jusqu'à vingt
+J|8-17|10|5-20|P|O,K|n
+o:Écoute, Concentration, Patience
+p:Le groupe est en cercle, yeux fermés ou regard au sol.
+d:Le groupe doit compter jusqu'à vingt, un nombre par personne. / On ne se met pas d'accord et on ne fait aucun signe. / Si deux personnes parlent en même temps, on repart à un. / La même personne ne dit pas deux nombres de suite. / Quand vingt est atteint, visez trente.
+# Le puzzle des équipes mélangées
+J|7-15|20|8-32|I|O,L|o
+o:Coopérer, Négocier, Observation
+m:4 puzzles ou images découpées
+p:Découpe une image par équipe et mélange quelques morceaux entre les enveloppes, sans le dire.
+d:Chaque équipe ouvre son enveloppe et reconstitue son image. / Elle découvre que des morceaux ne vont pas et qu'il en manque. / Un seul négociateur à la fois peut aller voir une autre équipe. / Le jeu est gagné quand toutes les images sont finies. / Demande qui a eu l'idée de partager en premier.
+# Le tableau à six mains
+A:Arts plastiques|5-14|30|3-24|I|C,O|n
+o:Créativité, Coopérer, Accepter les idées des autres
+m:Grandes feuilles, Feutres, Musique
+p:Une grande feuille et trois à cinq enfants par table.
+d:Chacun commence un dessin devant lui. / Quand la musique s'arrête, tout le monde se décale d'une place. / On continue le dessin de l'autre sans l'effacer ni le recouvrir. / Après cinq tours, chacun retrouve son dessin transformé. / Le groupe donne un titre à la feuille.
+# Le mur sonore
+J|8-16|15|9-30|P|O,E|o
+o:Communiquer, Écoute, Trouver des solutions
+m:Cartes de messages, Plots
+p:Trois équipes en triangle. L'une doit transmettre un message à une autre, placée à 15 m. La troisième se met entre les deux.
+d:L'équipe émettrice crie ou mime son message, une phrase courte. / L'équipe du milieu fait du bruit pour la couvrir, sans bouger de sa ligne. / L'équipe réceptrice écrit ce qu'elle comprend. / On change les rôles, puis on compare le nombre de mots justes.
+s:Manches de 30 secondes, loin d'un voisinage et sans crier dans l'oreille de quelqu'un.
+# La machine humaine
+A:Expression|5-15|15|6-30|P|E,O|n
+o:Imagination, Coopérer, Rythme
+p:Dégage l'espace.
+d:Un joueur se place au centre avec un geste et un bruit qui se répètent. / Un deuxième s'ajoute avec un geste qui complète le premier. / Tout le groupe finit par former une machine. / L'animateur la fait ralentir, accélérer, tomber en panne. / Le public devine ce que fabrique la machine.
+# Le secret des formes
+J|8-16|15|6-15|P|O,L|n
+o:Communiquer, Se repérer dans l'espace, Coopérer
+m:Une longue corde nouée en boucle, Bandeaux
+p:Tout le monde tient la corde, yeux bandés.
+d:Sans lâcher la corde, le groupe forme un carré. / Quand il pense avoir réussi, il pose la corde et regarde. / On recommence avec un triangle, puis une étoile ou une maison. / Discutez : qui a pris la parole, et comment vous êtes-vous mis d'accord ?
+s:On se déplace en marchant, les mains toujours sur la corde.
+# La balle chronométrée
+J|8-17|15|8-20|P|O,L|n
+o:Résoudre un problème, Coopérer, Tester des idées
+m:Une balle, Chronomètre
+p:Le groupe est en cercle et choisit un ordre de passage qui touche tout le monde une fois.
+d:On chronomètre un premier tour de balle. / Le groupe cherche comment aller plus vite en gardant le même ordre. / La balle doit être touchée par chacun, l'un après l'autre. / Après chaque essai, on propose une nouvelle idée. / Beaucoup de groupes passent de 30 secondes à moins de 3.
+# Le pont de papier
+A:Défi de construction|7-15|40|4-24|I|O,L,D|o
+o:Expérimenter, Coopérer, Persévérer
+m:Feuilles, Ruban adhésif, Pièces ou billes, Livres
+p:Place deux piles de livres à 30 cm l'une de l'autre pour chaque équipe.
+d:Avec cinq feuilles et 30 cm de ruban, chaque équipe construit un pont. / Le pont est posé sur les livres, sans y être collé. / On ajoute les pièces une par une jusqu'à ce qu'il cède. / On compare les formes : plis, rouleaux, arches. / Chaque équipe améliore son pont pour un second essai.
+# Les îles qui rétrécissent
+J|4-12|15|8-24|P|O,M|n
+o:S'entraider, Écoute, Partager l'espace
+m:Tapis ou grandes feuilles de journal, Enceinte
+p:Répartis des îles sur le sol, assez grandes pour quatre enfants.
+d:Les enfants nagent entre les îles pendant la musique. / Quand elle s'arrête, tout le monde se réfugie sur une île. / À chaque tour, on plie ou on retire une île. / Personne n'est éliminé : le groupe gagne si chacun a au moins un pied au sec.
+s:Fixe le papier au sol s'il glisse.
+# L'histoire à relais
+A:Écriture|7-16|25|4-24|I|E,O,K|n
+o:Imagination, Écoute, Écrire à plusieurs
+m:Feuilles, Crayons
+p:Chaque participant reçoit une feuille.
+d:Chacun écrit le début d'une histoire en deux phrases. / Il passe sa feuille à son voisin, qui lit et ajoute deux phrases. / Avant le dernier tour, annonce qu'il faut écrire la fin. / Chacun récupère sa feuille et lit l'histoire s'il en a envie.
+v:On plie la feuille pour ne montrer que la dernière phrase : l'histoire devient absurde.
+# La corde aux objets
+J|8-17|30|6-16|P|O,L|n
+o:Résoudre un problème, Répartir les rôles, Communiquer
+m:Ficelle, Un seau, Un gros élastique, Balles légères
+p:Trace un cercle de 3 m avec un seau de balles au centre et un seau vide à côté. Attache des ficelles à l'élastique.
+d:Le groupe doit transférer les balles d'un seau à l'autre sans entrer dans le cercle. / Il ne peut utiliser que l'élastique et ses ficelles. / Laisse 3 minutes de réflexion avant le premier essai. / Après 15 minutes, donne un indice : l'élastique s'ouvre quand toutes les ficelles tirent.

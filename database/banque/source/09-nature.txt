@@ -1,0 +1,135 @@
+# Le loto de la nature
+J|4-12|40|4-30|E|N,D|o
+o:Observation, Découvrir la nature, Coopérer
+m:Grilles de loto, Crayons, Sacs en papier
+p:Fais une promenade à l'avance pour vérifier que tout se trouve : feuille dentelée, plume, mousse, pierre ronde, trace d'animal.
+d:Chaque équipe reçoit une grille de neuf cases. / Elle cherche chaque élément et coche la case. / Ce qui est vivant se regarde sans être cueilli. / Une ligne terminée donne le droit de poser une devinette au groupe. / À la fin, on partage les plus belles découvertes.
+s:Fixe des limites visibles, et rappelle qu'on ne touche ni champignons, ni baies, ni chenilles.
+# Retrouve ton arbre
+J|6-14|25|4-24|E|N,K,O|n
+o:Découvrir ses sens, Confiance, Découvrir la nature
+m:Bandeaux
+p:Choisis un coin de bois dégagé, sans ronces ni trous.
+d:Par deux, l'un ferme les yeux ou met un bandeau. / L'autre le conduit lentement jusqu'à un arbre. / Il touche l'écorce, les racines, mesure le tronc avec ses bras et le sent. / Son partenaire le ramène par un autre chemin. / Les yeux ouverts, il cherche son arbre. / On échange les rôles.
+s:Vérifie qu'il n'y a pas de chenilles processionnaires ni de nid sur les arbres choisis.
+# Les petites œuvres de la nature
+A:Land art|5-17|60|2-30|E|N,C,K|n
+o:Créativité, Observation, Respecter la nature
+m:Appareil photo
+p:Montre deux ou trois formes simples : spirale, cercle, dégradé de couleurs.
+d:Chacun ramasse au sol feuilles, bâtons, pierres et pommes de pin. / Seul ou à deux, on compose une œuvre par terre. / Il est interdit d'utiliser de la colle ou de la ficelle. / Le groupe visite l'exposition, et chaque artiste donne son titre. / On prend une photo et on laisse le vent finir le travail.
+s:Rien n'est arraché à une plante vivante. Remets en place les grosses pierres, qui abritent des animaux.
+# Les détectives des traces
+A:Découverte|6-13|60|4-20|E|N,D|n
+o:Observation, Déduire, Découvrir les animaux
+m:Guide des traces, Règles, Plâtre, Bandes de carton, Eau
+p:Repère un chemin humide où des animaux passent.
+d:Cherchez des empreintes, des plumes, des restes de repas. / Mesurez et dessinez chaque trace. / Comparez avec le guide et proposez un suspect. / Entourez une belle empreinte avec du carton et versez le plâtre. / Après 30 minutes, démoulez. / Racontez ce que l'animal faisait là.
+s:On ne touche pas aux crottes ni aux animaux morts. Le plâtre se mélange avec un adulte.
+# La chaîne alimentaire
+J|7-14|30|12-40|E|N,S,L|o
+o:Comprendre la nature, Stratégie, Se dépenser
+m:Foulards de 3 couleurs, Jetons, Plots
+p:Attribue les rôles : beaucoup de sauterelles, moins de mésanges, un ou deux faucons. Pose des jetons nourriture sur le terrain.
+d:Les sauterelles ramassent des jetons, un par un. / Les mésanges attrapent les sauterelles, les faucons attrapent les mésanges. / Un joueur attrapé donne un jeton et retourne à son abri. / Après 5 minutes, chaque animal doit avoir assez de jetons pour survivre. / Rejouez en changeant le nombre de faucons et observez ce qui se passe.
+# Les chauves-souris et les papillons
+J|6-13|15|10-30|E|N,S|n
+o:Écoute, Se repérer dans l'espace, Découvrir les animaux
+m:Un bandeau
+p:Le groupe forme un cercle : c'est la grotte. Explique que la chauve-souris se repère grâce à l'écho.
+d:Une chauve-souris aux yeux bandés entre dans le cercle avec trois papillons. / Quand elle dit « Bip ! », les papillons doivent répondre « Bip ! ». / Elle se déplace en écoutant et essaie de les toucher. / Le cercle l'arrête doucement si elle s'approche du bord. / On change les rôles.
+s:La chauve-souris marche, les bras devant elle.
+# L'abri en branches
+A:Construction|7-16|90|4-20|E|N,O,C|o
+o:Coopérer, Construire, Respecter la nature
+m:Bois mort, Ficelle
+p:Choisis un bois où c'est permis, avec assez de bois mort au sol.
+d:Chaque équipe repère un arbre solide pour appuyer son abri. / Elle place une longue branche en biais, puis des branches de chaque côté. / Elle couvre avec des feuilles mortes en commençant par le bas. / Test : toute l'équipe peut-elle s'asseoir dedans ? / Chaque équipe fait visiter son abri. / On démonte et on disperse le bois.
+s:Branches légères seulement, transportées à deux. Un adulte teste chaque abri avant qu'un enfant y entre.
+# La mare aux petites bêtes
+A:Découverte|6-14|60|4-12|E|N,D|n
+o:Observation, Respecter les animaux, Découvrir la nature
+m:Épuisettes, Bacs blancs, Loupes, Guide des petites bêtes
+p:Choisis un bord peu profond et stable, avec l'accord du propriétaire.
+d:Remplissez les bacs avec l'eau de la mare. / Par deux, passez l'épuisette doucement entre les plantes. / Versez dans le bac et observez à la loupe. / Dessinez un animal et comptez ses pattes. / Cherchez son nom. / Remettez tout le monde à l'eau après 10 minutes.
+s:Un adulte entre les enfants et l'eau, petits groupes, enfants accroupis et jamais seuls. Mains lavées après. On ne capture pas les grenouilles ni les tritons, protégés.
+# La carte des bruits
+A:Temps calme|5-15|15|1-30|E|N,K|n
+o:Écoute, Concentration, Se repérer dans l'espace
+m:Feuilles, Crayons, Supports rigides
+p:Chacun s'installe seul, à quelques mètres des autres, en restant visible.
+d:Dessine une croix au milieu de la feuille : c'est toi. / Pendant 5 minutes, sans parler, note chaque son par un petit signe à l'endroit d'où il vient. / Compare ta carte avec celle d'un voisin. / Quels sons viennent de la nature, et lesquels viennent des humains ? / Choisis ton son préféré.
+# Le parcours pieds nus
+A:Découverte|3-12|40|4-20|E|N,D,K|n
+o:Découvrir ses sens, Confiance, Observation
+m:Bacs, Mousse, Sable, Écorces, Galets, Eau, Serviettes
+p:Remplis chaque bac d'une matière différente et vérifie tout à la main.
+d:Les enfants enlèvent chaussures et chaussettes. / Ils traversent les bacs lentement, d'abord les yeux ouverts. / À deux, on recommence les yeux fermés en donnant la main. / Chacun dit un mot pour décrire chaque matière. / On finit par un bac d'eau tiède et une serviette.
+s:Aucun verre, épine ou objet pointu. Un pansement ou une plaie au pied : l'enfant participe avec les mains.
+# La palette du paysage
+A:Arts et nature|5-15|30|2-30|E|N,C|n
+o:Observation, Reconnaître les couleurs, S'émerveiller
+m:Cartons, Ruban adhésif double face, Nuancier de peinture
+p:Colle trois bandes de double face sur un carton en forme de palette.
+d:Chacun cherche dans la nature le plus de verts différents. / Il colle un minuscule morceau de feuille tombée pour chaque teinte. / On ajoute des bruns, des jaunes, des rouges. / Les équipes rangent leurs couleurs du plus clair au plus foncé. / Donnez un nom inventé à chaque couleur.
+# Les graines voyageuses
+A:Découverte|6-13|45|2-24|P|N,D,C|n
+o:Comprendre la nature, Expérimenter, Observation
+m:Graines ramassées, Papier, Trombones, Ficelle, Chronomètre
+p:Réunis des graines qui voyagent de façons différentes : érable, pissenlit, bardane, gland.
+d:Lâchez chaque graine de la même hauteur et chronométrez. / Classez-les : par le vent, par les animaux, en roulant. / Fabriquez une graine en papier lestée d'un trombone. / Qui reste le plus longtemps en l'air ? Qui va le plus loin ? / Modifiez une aile et testez de nouveau.
+# Les semis en godets
+A:Jardinage|4-12|40|2-20|P|N,K|n
+o:Prendre soin, Patience, Comprendre la nature
+m:Terreau, Graines de radis ou haricots, Godets, Étiquettes, Arrosoir
+p:Choisis des graines qui lèvent vite. Radis et haricots conviennent bien.
+d:Remplis le godet et tasse légèrement. / Fais un trou de la profondeur indiquée sur le sachet. / Dépose les graines et recouvre-les. / Écris ton prénom et la date. / Arrose en pluie fine. / Mesure ta plante chaque jour et dessine-la.
+s:Utilise des graines non traitées et fais laver les mains.
+# Le petit géographe des nuages
+A:Temps calme|4-14|25|1-30|E|N,K,E|n
+o:Imagination, Observation, S'apaiser
+m:Couvertures, Feuilles, Crayons
+p:Choisis un jour avec des nuages blancs qui avancent.
+d:Allongez-vous et regardez le ciel en silence pendant 2 minutes. / Chacun montre une forme qu'il voit. / Un enfant commence une histoire avec un nuage, le suivant continue avec un autre. / Dessinez trois nuages et donnez-leur un nom. / Cherchez ensuite leur vrai nom : cumulus, cirrus ou stratus.
+s:On ne regarde jamais le soleil, même avec des lunettes de soleil.
+# L'enquête sur l'arbre
+A:Découverte|7-14|45|3-24|E|N,D,L|o
+o:Mesurer, Observation, Classer
+m:Mètre ruban, Papier, Crayons gras, Guide des arbres
+p:Choisis trois arbres faciles à reconnaître.
+d:Mesurez le tour du tronc à 1,30 m du sol. / Frottez un crayon sur une feuille posée contre l'écorce. / Regardez la feuille : bord lisse, denté ou découpé ? / Estimez la hauteur en comparant l'ombre de l'arbre avec celle d'un bâton d'un mètre. / Trouvez son nom avec le guide. / Rédigez sa carte d'identité.
+# Le nid le plus solide
+A:Défi de construction|5-12|40|4-20|E|N,C,O|o
+o:Coopérer, Construire, Découvrir les animaux
+m:Brindilles, Herbes sèches, Boue, Petits cailloux, Un ventilateur en carton
+p:Montre des images de nids différents.
+d:Chaque équipe construit un nid avec ce qu'elle trouve par terre. / Interdiction d'utiliser de la ficelle ou de la colle. / Le nid doit porter cinq cailloux. / On l'évente avec un carton : est-ce qu'il tient ? / Demande ce qui est difficile quand on n'a qu'un bec.
+s:On ne touche jamais à un vrai nid, même s'il paraît vide.
+# La station météo
+A:Sciences|7-14|60|4-20|P|D,N,C|n
+o:Mesurer, Expérimenter, Suivre dans le temps
+m:Bouteilles, Règle, Thermomètre, Paille, Papier, Punaise
+p:Choisis un endroit dégagé pour l'installation.
+d:Pluviomètre : coupe le haut d'une bouteille, retourne-le comme un entonnoir et ajoute une règle. / Girouette : une flèche en carton sur une paille, qui tourne autour d'une punaise plantée dans un crayon. / Installez le thermomètre à l'ombre. / Chaque matin, une équipe relève les mesures. / Elle annonce sa prévision, et on vérifie le soir.
+s:Un adulte coupe la bouteille et plante la punaise.
+# Le bingo des oiseaux
+J|6-15|45|2-20|E|N,K|n
+o:Observation, Patience, Écoute
+m:Grilles d'oiseaux, Jumelles, Crayons
+p:Choisis neuf oiseaux communs chez toi : merle, mésange, pigeon, pie, moineau. Pars tôt le matin si possible.
+d:Apprenez d'abord à reconnaître trois oiseaux et leur chant. / Installez-vous en silence pendant 10 minutes. / Cochez chaque oiseau vu ou entendu. / Changez d'endroit et recommencez. / Comparez : quel lieu accueille le plus d'espèces ? / Remerciez les oiseaux en laissant le lieu propre.
+s:On ne s'approche pas des nids et on ne regarde pas le soleil avec les jumelles.
+# La clairière propre
+A:Écocitoyenneté|7-17|60|6-40|E|N,O|o
+o:Protéger la nature, Coopérer, Prendre des responsabilités
+m:Gants, Sacs de tri, Pinces, Balance
+p:Choisis une zone sans danger et préviens la mairie pour la collecte.
+d:Les équipes ramassent les déchets pendant 30 minutes. / Elles les trient sur une bâche. / On pèse chaque tas et on estime le temps que met chaque matière à disparaître. / Le groupe choisit un message et fabrique une affiche. / On prend une photo de la clairière propre.
+s:Gants obligatoires. Les enfants ne touchent ni verre, ni seringue, ni objet inconnu : ils appellent un adulte. On reste loin de la route.
+# Le petit poucet
+G|6-12|60|8-30|E|N,L,O|o
+o:Se repérer dans la nature, Observation, Coopérer
+m:Flèches en bois, Tissus de couleur, Craies
+p:Montre cinq signes de piste : tout droit, tourner, danger, message caché, fin de piste.
+d:Le premier groupe part avec un adulte et trace la piste avec des bâtons et des pierres. / Le second part 20 minutes plus tard et suit les signes. / Un message caché propose un défi à mi-chemin. / Tout le monde se retrouve à l'arrivée pour le goûter. / Au retour, on efface les signes.
+s:Chaque groupe est accompagné, avec un téléphone et un trajet connu du directeur.

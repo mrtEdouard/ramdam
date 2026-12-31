@@ -1,0 +1,113 @@
+# Le Kim visuel
+J|5-14|15|3-24|I|L,K|n
+o:Mémoriser, Observation, Concentration
+m:Un plateau, 12 objets, Un tissu
+p:Dispose les objets sur le plateau : huit pour les petits, quinze pour les grands.
+d:Les joueurs observent pendant une minute. / Recouvre le plateau et enlève un objet. / Qui trouve l'objet manquant ? / Au tour suivant, déplace aussi deux objets. / Pour finir, chacun écrit ou dessine tout ce dont il se souvient.
+v:Kim des odeurs, Kim du toucher ou Kim des sons : change de sens à chaque séance.
+# La bataille navale sur papier
+J|7-16|25|2-20|I|L,K|n
+o:Se repérer dans l'espace, Logique, Patience
+m:Feuilles quadrillées, Crayons
+p:Chacun trace deux grilles de dix cases sur dix, avec des lettres et des chiffres.
+d:Chaque joueur place en secret cinq bateaux de 5, 4, 3, 3 et 2 cases. / À tour de rôle, on annonce une case : « B7 ». / L'adversaire répond « à l'eau », « touché » ou « coulé ». / On note les coups sur la deuxième grille. / Le premier qui coule toute la flotte gagne.
+# Le mot secret à étages
+J|7-15|15|2-20|I|L,K|n
+o:Orthographe, Déduire, Vocabulaire
+m:Ardoises ou feuilles
+p:Choisis un mot de six à neuf lettres et trace un tiret par lettre. Dessine une fusée en dix étages.
+d:Les joueurs proposent des lettres. / Une bonne lettre se place partout où elle apparaît. / Une mauvaise lettre fait décoller un étage. / Le groupe cherche le mot avant le départ de la fusée. / Celui qui trouve choisit le mot suivant.
+# Le petit bac
+J|7-17|25|2-24|I|L,D|n
+o:Vocabulaire, Vitesse, Culture générale
+m:Feuilles, Crayons
+p:Choisissez ensemble six catégories : animal, pays, métier, plat, prénom, objet du centre.
+d:On tire une lettre au sort. / Chacun écrit un mot par catégorie commençant par cette lettre. / Le premier qui a fini dit « Stop ! », et les autres ont encore dix secondes. / Un mot unique vaut deux points, un mot commun un point. / En cas de doute, le groupe vote.
+v:Avec les plus jeunes, on joue en équipes et on accepte les dessins.
+# Le détective aux vingt questions
+J|6-16|15|3-24|P|L,K|n
+o:Déduire, Poser de bonnes questions, Écoute
+m:Papiers, Crayons
+p:Un joueur choisit un objet, un animal ou un personnage et l'écrit sur un papier.
+d:Les autres posent des questions auxquelles on répond par oui ou par non. / Ils ont vingt questions au total. / Commencez large : est-ce vivant ? est-ce plus grand qu'une chaise ? / Une proposition compte comme une question. / Celui qui trouve choisit le mot suivant.
+# Qui suis-je ?
+J|7-17|20|4-24|P|L,E|n
+o:Déduire, Poser des questions, Connaissances
+m:Papiers adhésifs, Crayons
+p:Écris des personnages connus de tous. Colle un papier dans le dos ou sur le front de chacun, sans le lui montrer.
+d:Les joueurs se promènent et se posent des questions. / On répond seulement par oui ou par non. / On change de partenaire après deux questions. / Celui qui trouve son personnage aide les autres. / Le jeu finit quand chacun connaît son identité.
+s:Personnages imaginaires ou célèbres, jamais des personnes du groupe.
+# Les messages codés
+A:Énigmes|7-15|40|2-24|I|L,D|o
+o:Logique, Coopérer, Persévérer
+m:Feuilles, Crayons, Attaches parisiennes, Modèles de codes
+p:Prépare trois codes : lettres décalées, morse, grille à trous.
+d:Explique le décalage : A devient B, B devient C. / Chacun fabrique une roue à coder avec deux disques de papier. / Chaque équipe déchiffre un message facile, puis un autre avec un décalage inconnu. / Elle écrit un message pour une autre équipe. / Qui trouve en premier la clé de l'adversaire ? / Cherchez quelles lettres reviennent le plus souvent en français.
+# Le tangram à fabriquer
+M|6-14|40|1-24|I|L,C,K|n
+o:Se repérer dans l'espace, Précision, Persévérer
+m:Carton, Règle, Ciseaux, Modèles de figures
+p:Imprime un carré tangram ou trace-le sur du carton : cinq triangles, un carré, un parallélogramme.
+d:Découpe les sept pièces avec soin. / Reconstitue d'abord le carré. / Essaie ensuite un chat, un bateau, un cygne, à partir des silhouettes. / Toutes les pièces servent et ne se chevauchent pas. / Invente une figure, trace son contour et défie un ami.
+# Le puissance 4 humain
+J|7-15|20|8-24|P|L,O|o
+o:Stratégie, Coopérer, Observation
+m:Craies, Chasubles de 2 couleurs
+p:Trace une grille de sept colonnes et six rangées, avec un côté « bas ».
+d:Une équipe envoie un joueur dans une colonne : il avance jusqu'à la case libre la plus basse. / L'autre équipe envoie le sien. / On peut discuter 10 secondes entre deux coups. / La première équipe qui aligne quatre joueurs gagne. / Si l'équipe manque de joueurs, elle pose des chasubles.
+# Les échecs en musique douce
+J|7-17|45|2-20|I|L,K|n
+o:Stratégie, Concentration, Fair-play
+m:Jeux d'échecs, Musique calme
+p:Un plateau pour deux. Affiche les déplacements des pièces.
+d:Pour débuter, jouez seulement avec les pions : le premier qui atteint l'autre bord gagne. / Ajoutez les tours, puis les fous, puis les autres pièces. / Avant et après la partie, on se serre la main. / Un joueur bloqué peut demander un conseil. / Chaque duo montre un coup dont il est fier.
+v:À quatre, par équipes de deux qui jouent un coup sur deux sans se parler.
+# Le tournoi de dominos
+J|5-14|40|4-24|I|L,K|n
+o:Compter, Stratégie, Patience
+m:Jeux de dominos, Tableau
+p:Tables de deux à quatre joueurs. Chacun prend sept dominos à deux joueurs, six à trois ou quatre.
+d:Le joueur qui a le plus grand double commence. / On pose un domino qui a le même nombre que l'une des extrémités. / Si l'on ne peut pas jouer, on pioche ou on passe. / Le premier sans domino gagne la manche. / On change d'adversaires après chaque manche et on cumule les victoires.
+# La course aux additions
+J|7-13|20|4-30|I|L,S|o
+o:Calcul mental, Vitesse, Coopérer
+m:Cartes numérotées de 1 à 20, Chronomètre
+p:Étale les cartes, faces visibles, à 5 m des équipes.
+d:L'animateur annonce un total. / Deux joueurs par équipe courent choisir des cartes qui font ce total. / L'équipe vérifie avant de lever la main. / Total juste avec deux cartes : un point. Avec trois cartes : deux points. / Ajoutez la soustraction au deuxième tour.
+# L'énigme de la traversée
+A:Énigmes|7-15|25|3-24|P|L,O|o
+o:Logique, Coopérer, Persévérer
+m:Pancartes, Craies
+p:Trace une rivière. Distribue les rôles : fermier, loup, chèvre, chou.
+d:Le fermier doit tout faire passer sur l'autre rive, avec une seule place dans sa barque en plus de la sienne. / Sans lui, le loup mange la chèvre et la chèvre mange le chou. / Le groupe teste en jouant la scène. / Il note le nombre de trajets. / Indice : on peut ramener quelqu'un en arrière. / La solution se fait en sept traversées.
+# Le memory fabriqué par le groupe
+M|4-12|60|4-24|I|C,L|n
+o:Mémoriser, Créativité, Partager son travail
+m:Carton, Feutres, Ciseaux, Images
+p:Coupe des cartes toutes identiques. Deux cartes par enfant.
+d:Chacun dessine deux fois la même image. / On vérifie que l'on ne voit pas le dessin au dos. / On mélange toutes les cartes et on les retourne. / À son tour, on retourne deux cartes : si elles sont pareilles, on les garde et on rejoue. / Le jeu rejoint l'étagère du centre avec le nom de ses auteurs.
+v:Une paire peut associer un animal et son petit, ou un mot et son image.
+# Le jeu du plus petit nombre
+J|8-17|10|5-40|P|L|n
+o:Stratégie, Deviner les autres, Accepter le hasard
+m:Papiers, Crayons
+p:Donne un papier à chacun.
+d:Chacun écrit en secret un nombre entier, à partir de 1. / On lit tous les papiers. / Le plus petit nombre écrit par une seule personne gagne. / On note le résultat et on rejoue cinq manches. / Parlez de vos stratégies : est-ce que choisir 1 est une bonne idée ?
+# Les bâtonnets de Nim
+J|7-15|15|2-24|P|L,K|n
+o:Logique, Anticiper, Tester des idées
+m:16 bâtonnets par duo
+p:Dispose les bâtonnets en quatre rangées de 1, 3, 5 et 7.
+d:À son tour, on enlève autant de bâtonnets que l'on veut, mais dans une seule rangée. / Celui qui prend le dernier bâtonnet perd. / Faites cinq parties en changeant de premier joueur. / Cherchez des situations où l'on est sûr de gagner. / Testez votre idée contre un autre duo.
+# Le sudoku des couleurs
+A:Énigmes|6-13|30|1-24|I|L,K|n
+o:Logique, Concentration, Persévérer
+m:Grilles de 4 sur 4, Jetons de 4 couleurs
+p:Trace une grille de quatre cases sur quatre, partagée en quatre carrés.
+d:Chaque couleur apparaît une seule fois par ligne, par colonne et par carré. / Commence avec six jetons déjà placés. / Le joueur complète la grille en expliquant ses choix. / Il crée une grille pour un autre et vérifie qu'elle a une solution. / Les plus grands passent à six cases sur six.
+# Le plan secret du centre
+A:Énigmes|7-13|50|4-24|P|L,D,O|o
+o:Se repérer dans l'espace, Observation, Coopérer
+m:Feuilles, Règles, Crayons, Un petit objet
+p:Montre un plan simple avec sa légende.
+d:Chaque équipe dessine le plan d'une salle ou de la cour vue de haut. / Elle ajoute une légende et une flèche vers le nord. / Elle cache un objet et le marque d'une croix. / Les équipes échangent leurs plans et cherchent l'objet. / Elles disent ce qui manquait au plan, et on l'améliore.

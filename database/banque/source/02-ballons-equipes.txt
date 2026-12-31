@@ -1,0 +1,226 @@
+# La balle aux prisonniers
+S|7-15|30|10-30|P|S,L|o
+o:Viser, Stratégie, Esprit d'équipe
+m:Un ballon en mousse, Plots, Chasubles
+p:Trace deux camps côte à côte. Derrière chaque camp, une bande sert de prison à l'équipe adverse.
+d:On tire au sort l'équipe qui commence. Elle lance le ballon sur les joueurs d'en face. / Un joueur touché, si le ballon tombe ensuite au sol, va en prison derrière le camp adverse. / S'il bloque le ballon sans le faire tomber, c'est le tireur qui va en prison. / Un prisonnier se libère en touchant un adversaire depuis la prison. / L'équipe qui a emprisonné tous ses adversaires gagne.
+v:Le médecin : un joueur secret peut délivrer un prisonnier en le touchant, jusqu'à ce qu'il soit pris lui-même.
+s:Ballon en mousse, tirs sous les épaules : un tir à la tête ne compte pas.
+# La passe à dix
+S|7-15|20|8-20|P|S,O|o
+o:Se démarquer, Coopérer, Regarder autour de soi
+m:Un ballon, Chasubles, Plots
+p:Deux équipes de quatre à six joueurs sur un terrain de 15 m sur 15 m.
+d:L'équipe qui a le ballon essaie de réussir dix passes de suite en les comptant à voix haute. / On ne marche pas avec le ballon et on ne le garde pas plus de 5 secondes. / Si le ballon tombe, sort ou est intercepté, l'autre équipe repart de zéro. / Dix passes valent un point.
+v:Interdis de rendre le ballon à celui qui vient de le donner.
+s:Les défenseurs restent à un bras de distance du porteur.
+# Le ballon capitaine
+S|8-15|25|10-20|P|S,O|o
+o:Coopérer, Stratégie, Précision
+m:Un ballon, 2 cerceaux, Chasubles
+p:Au fond du camp adverse, pose un cerceau : le capitaine de chaque équipe s'y tient.
+d:Les joueurs avancent par passes, sans marcher avec le ballon. / Un point est marqué quand le capitaine attrape le ballon sans sortir du cerceau. / Les défenseurs ne peuvent pas approcher à moins de 2 m du capitaine. / Celui qui a fait la passe gagnante devient capitaine.
+v:Place deux capitaines par équipe, chacun dans un cerceau.
+# Le ballon château
+S|6-13|20|8-24|P|S|o
+o:Viser, Faire circuler le ballon, Coopérer
+m:Un ballon en mousse, 5 quilles ou bouteilles vides
+p:Au centre d'un cercle de 6 m, empile ou dresse les quilles. Une équipe défend le château, l'autre est autour du cercle.
+d:Les attaquants se passent le ballon et tirent pour renverser les quilles. / Les défenseurs bloquent avec les mains ou les pieds, sans toucher le château. / Une quille tombée ne se relève pas. / On chronomètre le temps de résistance, puis on échange les rôles.
+v:Avec deux ballons, l'attaque devient plus rapide.
+# Le foot en duo
+S|7-14|20|8-16|E|S,O|o
+o:Coopérer, Se synchroniser
+m:Un ballon léger, Foulards, 4 plots
+p:Les joueurs se mettent par deux et tiennent chacun un bout du même foulard.
+d:On joue au football sur un petit terrain sans gardien. / Si un binôme lâche son foulard, il ne peut plus toucher le ballon avant de l'avoir repris. / Un but compte quand les deux joueurs du binôme sont dans le camp adverse. / Change les binômes à la mi-temps.
+s:On tient le foulard, on ne l'attache jamais au poignet.
+# Le foot à quatre buts
+S|7-15|25|8-20|E|S,L|o
+o:Regarder autour de soi, Stratégie, Esprit d'équipe
+m:Un ballon, 8 plots, Chasubles
+p:Place un petit but au milieu de chaque côté d'un terrain carré. Chaque équipe en défend deux et en attaque deux.
+d:On joue sans gardien. / Quand un côté est bien gardé, il faut changer le jeu vers l'autre but. / Un but ne vaut que si tous les joueurs de l'équipe ont passé leur moitié de terrain, au choix de l'animateur. / On joue deux mi-temps de 8 minutes.
+v:Un deuxième ballon entre en jeu dans les deux dernières minutes.
+# Le base-ball au pied
+S|7-15|40|10-24|E|S,O|o
+o:Courir, Lancer, Comprendre une règle collective
+m:Un ballon, 4 bases ou cerceaux, Plots
+p:Place quatre bases en losange, à 12 ou 15 m l'une de l'autre. Une équipe attaque, l'autre se répartit sur le terrain.
+d:Le lanceur fait rouler le ballon vers le joueur en attaque, qui le frappe du pied. / Il court de base en base et peut s'arrêter sur l'une d'elles. / Il est éliminé si le ballon est attrapé de volée, ou si un défenseur, ballon en main, touche la base où il court avant lui. / Un tour complet vaut un point. / Après trois éliminations, on échange les rôles.
+v:Avec les plus jeunes : tout le monde tire une fois, puis on change.
+s:Le ballon ne se lance jamais sur le coureur.
+# La thèque
+S|8-15|40|12-26|E|S,L|o
+o:Viser, Courir, Stratégie
+m:Une balle de tennis, Une raquette ou une batte en mousse, 5 bases, Plots
+p:Place cinq bases en pentagone. Une équipe frappe, l'autre est répartie dans le champ.
+d:Un joueur de l'équipe qui frappe envoie la balle dans le terrain et court vers la première base. / La défense récupère la balle et la renvoie au lanceur, placé dans son cerceau. / Dès que le lanceur a la balle, tout coureur entre deux bases est éliminé. / Un tour complet rapporte un point, et cinq s'il est fait sur sa propre frappe. / On change quand tout le monde a frappé.
+s:Une zone de 5 m reste vide autour du frappeur, qui pose sa batte avant de courir.
+# La gamelle
+J|7-14|30|8-20|E|S,L|n
+o:Discrétion, Stratégie, S'entraider
+m:Une boîte sans bord coupant ou un ballon
+p:Pose la gamelle au centre d'un cercle tracé au sol. Choisis un gardien.
+d:Un joueur envoie la gamelle au loin d'un coup de pied : tout le monde se cache pendant que le gardien va la chercher et la remet en place à reculons. / Quand le gardien voit un joueur, il l'annonce et touche la gamelle. Ce joueur est prisonnier, près du cercle. / Un joueur libre peut délivrer tous les prisonniers en renvoyant la gamelle du pied. / Le gardien gagne quand tout le monde est pris.
+s:Vérifie les bords de la boîte et que personne ne se trouve dans l'axe du tir. Un ballon mou convient aussi.
+# Dauphins contre méduses
+S|6-12|20|10-30|P|S|o
+o:Viser, Esquiver
+m:3 ballons en mousse, Plots
+p:Une équipe, les méduses, se place des deux côtés d'un couloir de 6 m. Les dauphins doivent le traverser.
+d:Les dauphins traversent le couloir par groupes. / Les méduses, qui restent en dehors, font rouler ou lancent les ballons pour les toucher sous la taille. / Chaque dauphin arrivé sans être touché rapporte un point. / Après trois traversées, on échange les rôles et on compare.
+s:Ballons en mousse uniquement, tirs vers les jambes.
+# Le volley au drap
+S|7-15|20|12-24|P|S,O|o
+o:Coopérer, Se synchroniser
+m:2 draps, Un ballon léger, Une corde ou un filet
+p:Tends la corde à 1,80 m environ. Chaque équipe tient son drap par les bords.
+d:Une équipe envoie le ballon par-dessus la corde en tendant son drap d'un coup. / L'autre équipe se déplace pour le recevoir dans son drap. / Si le ballon tombe dans son camp ou sort, l'adversaire marque un point. / On joue en 10 points.
+v:Par deux avec une serviette, sur un terrain plus petit.
+s:Signale la corde avec des foulards pour qu'elle soit bien visible.
+# Le hockey balai
+S|8-15|25|8-12|P|S|o
+o:Coordination, Esprit d'équipe, Maîtriser sa force
+m:Crosses en plastique ou balais, Une balle en mousse, Plots, Chasubles
+p:Trace deux buts étroits. Quatre à cinq joueurs par équipe, les autres arbitrent ou tournent.
+d:On fait avancer la balle avec la crosse, jamais avec le pied. / La crosse ne monte pas au-dessus du genou : sinon, la balle va à l'autre équipe. / Personne n'entre dans la zone devant le but. / On change les joueurs toutes les 3 minutes.
+s:Balle en mousse, crosse à deux mains et basse. Un geste dangereux entraîne une minute de pause.
+# L'ultimate
+S|9-17|35|8-14|E|S,O|o
+o:Fair-play, Se démarquer, Coopérer
+m:Un frisbee, Plots, Chasubles
+p:Trace un terrain avec une zone d'en-but de 5 m à chaque extrémité. Fais d'abord 10 minutes de passes par deux.
+d:Les équipes font avancer le disque par passes. / Le porteur du disque ne court pas : il pivote et a 10 secondes pour lancer. / Si le disque tombe, sort ou est intercepté, l'autre équipe attaque aussitôt. / Attraper le disque dans l'en-but adverse vaut un point. / Il n'y a pas d'arbitre : les joueurs se mettent d'accord entre eux.
+s:C'est un sport sans contact. Utilise un disque souple avec les plus jeunes.
+# Le tchoukball simplifié
+S|9-16|30|10-16|P|S,L|o
+o:Anticiper, Coopérer, Fair-play
+m:Un ballon, 2 trampolines inclinés, Plots
+p:Installe un cadre de renvoi ou un petit trampoline incliné à chaque bout, avec une zone interdite de 3 m devant.
+d:Les attaquants font trois passes au plus, puis tirent sur l'un des cadres. / Si le ballon rebondit et tombe au sol hors de la zone interdite, l'équipe marque. / Si la défense l'attrape avant qu'il touche le sol, elle attaque à son tour. / Il est interdit de gêner un adversaire ou d'intercepter ses passes.
+v:Sans cadre, on tire contre un mur sur une cible tracée à la craie.
+# Le kin-ball en version loisirs
+S|8-16|30|12-12|P|S,O|o
+o:Coopérer, Réagir vite, Écoute
+m:Un ballon géant léger, Chasubles de 3 couleurs
+p:Trois équipes de quatre joueurs, chacune avec sa couleur.
+d:Trois joueurs soutiennent le ballon, le quatrième frappe après avoir annoncé la couleur d'une autre équipe. / L'équipe appelée doit attraper le ballon avant qu'il touche le sol. / Si elle échoue, les deux autres équipes marquent un point. / Elle relance ensuite en appelant une autre couleur.
+s:Le ballon se frappe vers le haut ou à l'horizontale, jamais vers le sol ni sur une personne proche.
+# Le ballon brûlant
+J|4-12|10|8-30|P|M|n
+o:Réagir vite, Coordination, Écoute
+m:Un ballon, Enceinte
+p:Les enfants forment un cercle, debout ou assis.
+d:Pendant que la musique joue, le ballon passe de main en main, sans être lancé. / Quand la musique s'arrête, celui qui tient le ballon fait un petit gage choisi par le groupe. / Il devient responsable de la musique au tour suivant.
+v:Ajoute un deuxième ballon qui tourne dans l'autre sens.
+s:Les gages restent drôles et jamais gênants. On peut toujours refuser.
+# La balle nommée
+J|6-13|10|8-25|E|S|n
+o:Apprendre les prénoms, Réagir vite
+m:Un ballon en mousse
+p:Le groupe se place en cercle serré. Un joueur a le ballon au centre.
+d:Il lance le ballon en l'air en criant un prénom. / Le joueur appelé le rattrape. S'il y arrive avant le rebond, il relance en appelant quelqu'un d'autre. / Sinon, il ramasse le ballon et crie « Stop ! » : tout le monde se fige. / Il fait trois pas et tente de toucher un joueur, qui devient alors lanceur.
+s:Ballon en mousse, tir sous les épaules.
+# Les parachutistes
+J|4-11|20|10-30|P|O,S|n
+o:Coopérer, Se synchroniser, Écoute
+m:Une toile de parachute ou un grand drap, Balles légères
+p:Tout le monde tient le bord de la toile, bras détendus.
+d:Commencez par de petites vagues, puis de grandes. / Montez la toile ensemble à trois et regardez-la redescendre. / Appelle deux prénoms quand la toile est en haut : ces enfants échangent leurs places en passant dessous. / Posez des balles dessus : une moitié du groupe les fait sauter dehors, l'autre essaie de les garder.
+v:Faites rouler une balle tout autour du bord sans qu'elle tombe.
+s:Personne ne monte sur la toile. Un adulte surveille les enfants qui passent dessous.
+# Le tir aux buts en rafale
+S|6-14|20|6-20|E|S|o
+o:Viser, Vitesse, Encourager
+m:2 ballons, 4 plots, Chronomètre
+p:Trace un but de 3 m sans gardien, à 8 m d'une ligne de tir. Deux équipes, deux buts.
+d:Le premier de chaque file tire, récupère son ballon et l'apporte au suivant. / Chaque but réussi rapporte un point. / Au bout de 2 minutes, on compte. / À la manche suivante, on change de contrainte : pied faible, en marchant, à deux touches.
+v:Ajoute un gardien de l'équipe adverse.
+# La balle au mur
+J|6-13|15|2-12|E|S|n
+o:Coordination, Adresse, Persévérer
+m:Une balle rebondissante, Un mur sans fenêtre
+p:Trace une ligne à 2 m du mur. Vérifie qu'il n'y a pas de vitre.
+d:Chacun son tour, on lance la balle contre le mur et on la rattrape. / À chaque série, on ajoute une difficulté : sans bouger, sur un pied, d'une main, en frappant dans ses mains, en faisant un tour sur soi. / Si la balle tombe, on passe son tour et on reprendra à la même série. / Le premier qui réussit toutes les séries gagne.
+v:Le groupe invente et numérote ses propres séries.
+# Le basket des cerceaux humains
+S|6-12|20|8-16|P|S,O|o
+o:Viser, Coopérer
+m:Un ballon en mousse, 2 cerceaux, Chasubles
+p:Dans chaque équipe, un joueur est le panier : il tient un cerceau devant lui, au fond du terrain adverse, dans une bande de 2 m.
+d:Les joueurs avancent par passes ou en dribblant. / Pour marquer, il faut lancer le ballon dans le cerceau. Le panier peut se déplacer sur sa bande pour aider. / Aucun défenseur n'entre dans la bande. / On change de panier à chaque point.
+# Les cinq zones
+S|8-15|25|10-20|P|S,L|o
+o:Occuper l'espace, Stratégie, Coopérer
+m:Un ballon, 5 cerceaux, Chasubles
+p:Répartis cinq cerceaux sur le terrain.
+d:Pour marquer, une équipe doit faire une passe à un coéquipier qui a un pied dans un cerceau. / On ne marque pas deux fois de suite dans le même cerceau. / On ne court pas avec le ballon. / Il est interdit d'attendre dans un cerceau plus de 3 secondes. / L'équipe qui arrive à 10 points gagne.
+# Le flag des foulards
+S|9-16|35|8-14|E|S,L|o
+o:Stratégie, Esprit d'équipe, Esquiver
+m:Un ballon ovale souple, Foulards, Plots, Chasubles
+p:Chaque joueur coince un foulard de chaque côté de sa ceinture. Trace une zone de but à chaque bout.
+d:L'attaque a quatre essais pour amener le ballon dans la zone de but. / Chaque essai commence par une passe vers l'arrière, puis on court ou on passe. / L'action s'arrête quand un défenseur prend un foulard au porteur du ballon, ou quand le ballon tombe. / On repart de l'endroit de l'arrêt. Après quatre essais, le ballon change de camp.
+s:Aucun contact : on prend le foulard, on ne retient pas le joueur.
+# La pétanque des gobelets
+J|5-14|25|2-12|P|S,K|o
+o:Précision, Patience, Compter
+m:Gobelets, Balles de tennis, Craies
+p:Écris un nombre de points sur chaque gobelet et dispose-les à différentes distances.
+d:Chaque joueur fait rouler trois balles depuis la ligne. / Un gobelet renversé rapporte les points inscrits. / On additionne, puis on remet les gobelets en place pour le suivant. / Après quatre tours, on compare les totaux.
+v:Il faut faire exactement 21 points : si l'on dépasse, on revient à 10.
+# La pétanque
+S|6-17|40|2-6|E|S,K|o
+o:Précision, Fair-play, Stratégie
+m:Boules en métal ou en plastique, Un cochonnet, Un mètre
+p:Trois joueurs au plus par équipe. Trace un cercle de lancer sur un sol dégagé.
+d:Un joueur lance le cochonnet entre 6 et 10 m, moins loin avec les petits. / Son équipe joue la première boule. L'autre équipe joue jusqu'à placer une boule plus près. / L'équipe qui n'a pas le point rejoue, jusqu'à épuisement des boules. / L'équipe la plus proche marque un point par boule mieux placée que la meilleure boule adverse. / La partie se joue en 13 points.
+s:Personne devant le cercle pendant un lancer. Boules en plastique pour les moins de 8 ans.
+# Le mölkky
+S|6-17|30|2-12|E|S,L|o
+o:Compter, Viser, Stratégie
+m:Un mölkky ou 12 bouteilles numérotées
+p:Dresse les quilles numérotées de 1 à 12, serrées, à 3 ou 4 m de la ligne de lancer.
+d:Chacun son tour, on lance le bâton sur les quilles. / Une seule quille tombée rapporte son numéro. Plusieurs quilles tombées rapportent le nombre de quilles. / On relève chaque quille à l'endroit où elle est tombée. / Il faut arriver à 50 exactement : si l'on dépasse, on revient à 25. / Trois lancers sans rien toucher de suite éliminent un joueur.
+s:On lance par en dessous, et on ne relève les quilles qu'une fois le lancer terminé.
+# Le badminton des records
+S|7-15|20|2-20|P|S,O|n
+o:Coordination, Persévérer, Coopérer
+m:Raquettes, Volants, Chronomètre
+p:Les joueurs se mettent par deux, à 3 ou 4 m l'un de l'autre.
+d:Chaque duo compte combien d'échanges il réussit sans que le volant tombe. / On fait trois essais et on garde le meilleur. / Les duos changent, et chacun ajoute son nouveau record à son total. / Pour finir, tout le groupe vise un record commun en additionnant les meilleurs scores.
+s:Laisse au moins 3 m entre deux duos.
+# Le tennis ballon
+S|8-16|25|4-12|E|S|o
+o:Contrôler le ballon, Coopérer
+m:Un ballon léger, Un banc ou une corde, Plots
+p:Partage un petit terrain en deux avec un banc ou une corde à 1 m de haut.
+d:On renvoie le ballon dans le camp d'en face avec le pied, la cuisse ou la tête. / Chaque équipe a trois touches au plus, et un seul rebond est permis entre deux touches. / Une équipe marque si l'autre ne parvient pas à renvoyer. / On joue en 11 points et on tourne de poste à chaque service.
+# La balle au roi
+S|8-14|20|12-24|P|S,L|o
+o:Bluff, Protéger un partenaire, Stratégie
+m:2 ballons en mousse, Plots
+p:Deux camps comme aux prisonniers. Chaque équipe choisit un roi et donne son nom à l'animateur en secret.
+d:Les équipes se tirent dessus d'un camp à l'autre. / Un joueur touché s'assoit au bord et revient quand un de ses coéquipiers bloque un tir. / Si le roi est touché, l'animateur arrête la manche : l'autre équipe marque. / Il faut protéger son roi sans montrer qui il est.
+s:Ballons en mousse, tirs sous les épaules.
+# Le golf en équipe
+S|6-15|40|4-20|E|S,K|o
+o:Précision, Imagination, Patience
+m:Balles, Crosses ou bâtons, Seaux ou cerceaux, Objets de récupération
+p:Chaque équipe construit deux trous avec des objets trouvés : rampes, tunnels, virages.
+d:Les équipes présentent leurs trous et leurs règles. / Tout le monde fait le parcours en comptant ses coups. / Au bout de sept coups sur un trou, on passe au suivant. / Le plus petit total gagne, et le groupe vote pour le plus beau trou.
+s:On ne lève pas la crosse au-dessus du genou et on attend que le trou soit libre.
+# Le basket en étoile
+S|7-15|15|6-20|P|S|n
+o:Adresse, Persévérer
+m:Un panier, 2 ballons, Craies
+p:Trace six points de tir numérotés autour du panier, du plus facile au plus difficile.
+d:Chaque joueur commence au point 1. / S'il marque, il passe au point suivant et rejoue. S'il manque, il attend son tour. / Il peut tenter un deuxième essai : s'il réussit, il avance, s'il rate, il revient au point 1. / Le premier qui réussit le point 6 gagne.
+# Le ballon qui compte
+S|7-13|20|10-20|P|S,L|o
+o:Calcul rapide, Se démarquer
+m:Un ballon, Cartes numérotées, Chasubles
+p:Accroche un numéro de 1 à 9 dans le dos ou sur le ventre de chaque joueur, dans les deux équipes.
+d:Les équipes jouent à se faire des passes. / À chaque passe, on ajoute le numéro du receveur au total. / Le ballon perdu remet le total à zéro et passe à l'autre équipe. / L'équipe qui atteint exactement 30 marque un point ; si elle dépasse, elle rend le ballon.
+v:Avec les plus grands, multiplie par deux chaque passe à rebond.
