@@ -44,6 +44,27 @@ export class FichesService {
 
   async lister(filtres: FiltresFiches): Promise<PageDeFiches> {
     // Seules les fiches publiées sont visibles dans la liste.
+    // Une fiche sans limite de participants, ou sans lieu indiqué, reste proposée.
+    const conditions: Prisma.ficheWhereInput[] = [];
+    if (filtres.participants !== undefined) {
+      conditions.push(
+        {
+          OR: [
+            { nb_participants_min: null },
+            { nb_participants_min: { lte: filtres.participants } },
+          ],
+        },
+        {
+          OR: [
+            { nb_participants_max: null },
+            { nb_participants_max: { gte: filtres.participants } },
+          ],
+        },
+      );
+    }
+    if (filtres.lieu) {
+      conditions.push({ OR: [{ lieu: null }, { lieu: { in: [filtres.lieu, 'PARTOUT'] } }] });
+    }
     const where: Prisma.ficheWhereInput = {
       statut: 'PUBLIEE',
       type: filtres.type,
@@ -52,6 +73,8 @@ export class FichesService {
         age_min: { lte: filtres.age },
         age_max: { gte: filtres.age },
       }),
+      ...(filtres.dureeMax !== undefined && { duree_minutes: { lte: filtres.dureeMax } }),
+      ...(conditions.length > 0 && { AND: conditions }),
       ...(filtres.auteur && { utilisateur: { pseudo: filtres.auteur } }),
       ...(filtres.recherche && {
         titre: { contains: filtres.recherche, mode: 'insensitive' },
@@ -65,7 +88,12 @@ export class FichesService {
         include: AVEC_AUTEUR_ET_AIMES,
         // L'id départage deux fiches publiées au même instant : sans lui, l'ordre ne serait pas
         // garanti et une fiche pourrait apparaître sur deux pages (ou sur aucune).
-        orderBy: [{ publiee_le: 'desc' }, { id: 'asc' }],
+        // Avec un lieu demandé, les fiches qui n'en indiquent pas passent après les autres (RG-31).
+        orderBy: [
+          ...(filtres.lieu ? [{ lieu: { sort: 'asc' as const, nulls: 'last' as const } }] : []),
+          { publiee_le: 'desc' as const },
+          { id: 'asc' as const },
+        ],
         skip: (filtres.page - 1) * filtres.parPage,
         take: filtres.parPage,
       }),
@@ -149,6 +177,7 @@ export class FichesService {
         duree_minutes: dto.dureeMinutes,
         nb_participants_min: dto.nbParticipantsMin,
         nb_participants_max: dto.nbParticipantsMax,
+        lieu: dto.lieu,
         objectifs: dto.objectifs,
         materiel: dto.materiel,
         deroulement: dto.deroulement,
@@ -304,6 +333,7 @@ function versColonnes(dto: ModifierFicheDto) {
     duree_minutes: dto.dureeMinutes,
     nb_participants_min: dto.nbParticipantsMin,
     nb_participants_max: dto.nbParticipantsMax,
+    lieu: dto.lieu,
     objectifs: dto.objectifs,
     materiel: dto.materiel,
     deroulement: dto.deroulement,
@@ -319,6 +349,8 @@ export function versResume(fiche: FicheLue): FicheResume {
     ageMin: fiche.age_min,
     ageMax: fiche.age_max,
     dureeMinutes: fiche.duree_minutes,
+    lieu: fiche.lieu,
+    materiel: fiche.materiel,
     statut: fiche.statut,
     publieeLe: fiche.publiee_le?.toISOString() ?? null,
     auteur: fiche.utilisateur.pseudo,
@@ -338,7 +370,6 @@ function versDetail(
     nbParticipantsMin: fiche.nb_participants_min,
     nbParticipantsMax: fiche.nb_participants_max,
     objectifs: fiche.objectifs,
-    materiel: fiche.materiel,
     deroulement: fiche.deroulement,
     photos: fiche.photo_fiche,
     estAuteur,

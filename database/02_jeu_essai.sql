@@ -28,6 +28,11 @@ INSERT INTO fiche (id, auteur_id, titre, type, type_personnalise, age_min, age_m
   ('10000000-0000-0000-0000-000000000007', '00000000-0000-0000-0000-000000000004', 'Relais des saisons',               'SPORTIF', NULL,   6, 10, 30,  8,  24, ARRAY['Plots', 'Ballons'], '{}', 'Brouillon en cours de rédaction.',                            'BROUILLON', NULL),
   ('10000000-0000-0000-0000-000000000008', '00000000-0000-0000-0000-000000000007', 'Fiche hors sujet',                 'AUTRE', 'Divers',     3, 17, 10,  NULL, NULL, '{}', '{}', 'Contenu signalé puis masqué par un administrateur.',         'MASQUEE', now() - interval '2 days');
 
+-- Où se jouent les activités (RG-31) ; « Impro express » n'en indique pas, comme une ancienne fiche.
+UPDATE fiche SET lieu = 'EXTERIEUR' WHERE titre IN ('La chasse au trésor du capitaine', 'Rallye nature');
+UPDATE fiche SET lieu = 'INTERIEUR' WHERE titre = 'Fresque collective';
+UPDATE fiche SET lieu = 'PARTOUT' WHERE titre IN ('Loup-garou sous les étoiles', 'Cluedo géant', 'Relais des saisons');
+
 -- Commentaires, dont une réponse (RG-11)
 INSERT INTO commentaire (id, fiche_id, auteur_id, parent_id, contenu) VALUES
   ('20000000-0000-0000-0000-000000000001', '10000000-0000-0000-0000-000000000001', '00000000-0000-0000-0000-000000000004', NULL, 'Testé avec mes 8-10 ans, gros succès !'),

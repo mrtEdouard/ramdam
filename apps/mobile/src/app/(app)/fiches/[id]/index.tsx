@@ -1,4 +1,4 @@
-import { libelleType, type EtatAime, type FicheDetail } from '@ramdam/shared';
+import { libellesLieuFiche, libelleType, type EtatAime, type FicheDetail } from '@ramdam/shared';
 import { Image } from 'expo-image';
 import { Link, router, useLocalSearchParams } from 'expo-router';
 import { Bookmark, BookmarkCheck, Heart, X } from 'lucide-react-native';
@@ -149,7 +149,10 @@ export default function DetailFiche() {
 
       <View style={[styles.bandeau, { backgroundColor: aplat.fond }]}>
         <View style={styles.ligneType}>
-          <Text style={[styles.type, { color: aplat.texte }]}>{libelleType(fiche)}</Text>
+          <Text style={[styles.type, { color: aplat.texte }]}>
+            {libelleType(fiche)}
+            {fiche.lieu && ` · ${libellesLieuFiche[fiche.lieu]}`}
+          </Text>
           {fiche.statut === 'BROUILLON' && <Text style={styles.brouillon}>Brouillon</Text>}
           {fiche.statut === 'MASQUEE' && (
             <Text style={styles.masquee}>Masquée par la modération</Text>

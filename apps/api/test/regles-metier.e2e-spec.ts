@@ -60,6 +60,33 @@ describe('Règles métier tenues par la base (e2e)', () => {
     expect(await xp(animateur)).toBe(30);
   });
 
+  it('la recherche guidée respecte le lieu, le temps et le nombre d’enfants (RG-31)', async () => {
+    const compte = await inscrire(app, 'ANIMATEUR');
+    const creer = (titre: string, champs: object) =>
+      appeler(app)
+        .post('/fiches')
+        .set('Authorization', `Bearer ${compte.jeton}`)
+        .send({ ...ficheValide, titre, dureeMinutes: 30, ...champs })
+        .expect(201);
+    await creer('Dedans', { lieu: 'INTERIEUR' });
+    await creer('Dehors', { lieu: 'EXTERIEUR' });
+    await creer('Partout', { lieu: 'PARTOUT', nbParticipantsMin: 8, nbParticipantsMax: 20 });
+    await creer('Sans lieu', {});
+    await creer('Trop long', { lieu: 'INTERIEUR', dureeMinutes: 90 });
+    await creer('Trop petit groupe', { lieu: 'INTERIEUR', nbParticipantsMax: 6 });
+
+    const { body } = await appeler(app)
+      .get(`/fiches?lieu=INTERIEUR&dureeMax=45&participants=12&age=8&auteur=${compte.pseudo}`)
+      .set('Authorization', `Bearer ${compte.jeton}`)
+      .expect(200);
+    // La fiche sans lieu est proposée, mais après les autres.
+    expect(body.fiches.map((fiche: { titre: string }) => fiche.titre)).toEqual([
+      'Dedans',
+      'Partout',
+      'Sans lieu',
+    ]);
+  });
+
   it('un second signalement du même contenu par la même personne est refusé (409, RG-28)', async () => {
     const signalement = { cible: 'FICHE', cibleId: ficheId, motif: 'SPAM' };
     await appeler(app).post('/signalements').set(auth(lecteur)).send(signalement).expect(201);

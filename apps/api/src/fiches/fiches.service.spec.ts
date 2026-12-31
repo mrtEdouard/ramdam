@@ -116,6 +116,33 @@ describe('FichesService.lister', () => {
   });
 });
 
+describe('FichesService.lister pour « Trouve-moi une activité »', () => {
+  it('garde les fiches sans limite de participants et sans lieu indiqué (RG-31)', async () => {
+    prisma.fiche.findMany.mockResolvedValue([]);
+    prisma.fiche.count.mockResolvedValue(0);
+
+    await service.lister({
+      lieu: 'INTERIEUR',
+      dureeMax: 60,
+      participants: 12,
+      page: 1,
+      parPage: 50,
+    });
+
+    const { where, orderBy } = prisma.fiche.findMany.mock.calls[0][0];
+    expect(where).toMatchObject({
+      statut: 'PUBLIEE',
+      duree_minutes: { lte: 60 },
+      AND: [
+        { OR: [{ nb_participants_min: null }, { nb_participants_min: { lte: 12 } }] },
+        { OR: [{ nb_participants_max: null }, { nb_participants_max: { gte: 12 } }] },
+        { OR: [{ lieu: null }, { lieu: { in: ['INTERIEUR', 'PARTOUT'] } }] },
+      ],
+    });
+    expect(orderBy[0]).toEqual({ lieu: { sort: 'asc', nulls: 'last' } });
+  });
+});
+
 describe('FichesService.detail', () => {
   it("cache le brouillon d'un autre utilisateur (404)", async () => {
     prisma.fiche.findUnique.mockResolvedValue(

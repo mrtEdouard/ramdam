@@ -1,12 +1,15 @@
 import {
   creerFicheSchema,
+  libellesLieuFiche,
   libellesTypeFiche,
+  lieuxFiche,
   PHOTOS_PAR_FICHE,
   suggestionsMateriel,
   suggestionsObjectifs,
   typesFiche,
   type CreerFicheDto,
   type FicheDetail,
+  type LieuFiche,
   type PhotoFiche,
   type TypeFiche,
 } from '@ramdam/shared';
@@ -34,6 +37,7 @@ type Saisie = {
   titre: string;
   type: TypeFiche | undefined;
   typePersonnalise: string;
+  lieu: LieuFiche | null;
   ageMin: string;
   ageMax: string;
   dureeMinutes: string;
@@ -81,6 +85,7 @@ export function FormulaireFiche({ fiche, enregistrer, termine }: Props) {
     titre: fiche?.titre ?? '',
     type: fiche?.type,
     typePersonnalise: fiche?.typePersonnalise ?? '',
+    lieu: fiche?.lieu ?? null,
     ageMin: enTexte(fiche?.ageMin),
     ageMax: enTexte(fiche?.ageMax),
     dureeMinutes: enTexte(fiche?.dureeMinutes),
@@ -276,6 +281,21 @@ export function FormulaireFiche({ fiche, enregistrer, termine }: Props) {
           {...lier('typePersonnalise')}
         />
       )}
+
+      {/* RG-31 : le lieu sert à « Trouve-moi une activité ». Un second appui le retire. */}
+      <View style={styles.groupe}>
+        <Text style={styles.libelle}>Où ça se joue ? (facultatif)</Text>
+        <View style={styles.puces}>
+          {lieuxFiche.map((lieu) => (
+            <Puce
+              key={lieu}
+              libelle={libellesLieuFiche[lieu]}
+              choisie={saisie.lieu === lieu}
+              onPress={() => modifier('lieu', saisie.lieu === lieu ? null : lieu)}
+            />
+          ))}
+        </View>
+      </View>
 
       <View style={styles.ligne}>
         <View style={styles.moitie}>

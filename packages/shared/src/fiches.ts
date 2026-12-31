@@ -14,6 +14,16 @@ export const libellesTypeFiche: Record<TypeFiche, string> = {
   AUTRE: 'Autre',
 };
 
+// RG-31 : où se joue l'activité. Facultatif : les anciennes fiches n'en ont pas.
+export const lieuxFiche = ['INTERIEUR', 'EXTERIEUR', 'PARTOUT'] as const;
+export type LieuFiche = (typeof lieuxFiche)[number];
+
+export const libellesLieuFiche: Record<LieuFiche, string> = {
+  INTERIEUR: 'Dedans',
+  EXTERIEUR: 'Dehors',
+  PARTOUT: 'Dedans ou dehors',
+};
+
 const age = z
   .number('Indique un âge')
   .int('Un âge est un nombre entier')
@@ -62,6 +72,7 @@ const champsFiche = z.object({
   // null = pas de limite (champ laissé vide).
   nbParticipantsMin: participants.nullable().optional(),
   nbParticipantsMax: participants.nullable().optional(),
+  lieu: z.enum(lieuxFiche, 'Choisis un lieu').nullable().optional(),
   objectifs: motsCles(15).default([]),
   materiel: motsCles(30).default([]),
   deroulement: z
@@ -118,6 +129,10 @@ export const modifierFicheSchema = champsFiche
 export const filtresFichesSchema = z.object({
   type: z.enum(typesFiche).optional(),
   age: z.coerce.number().int().min(3).max(17).optional(),
+  // « Trouve-moi une activité » : où l'on est, le temps qu'on a et le nombre d'enfants.
+  lieu: z.enum(['INTERIEUR', 'EXTERIEUR']).optional(),
+  dureeMax: z.coerce.number().int().min(5).max(1440).optional(),
+  participants: z.coerce.number().int().min(1).max(500).optional(),
   recherche: z.string().trim().max(100).optional(),
   // Les fiches d'un animateur, pour son profil public.
   auteur: z.string().trim().max(30).optional(),
@@ -138,6 +153,8 @@ export type FicheResume = {
   ageMin: number;
   ageMax: number;
   dureeMinutes: number;
+  lieu: LieuFiche | null;
+  materiel: string[];
   statut: 'BROUILLON' | 'PUBLIEE' | 'MASQUEE';
   publieeLe: string | null;
   auteur: string;
@@ -152,7 +169,6 @@ export type FicheDetail = FicheResume & {
   nbParticipantsMin: number | null;
   nbParticipantsMax: number | null;
   objectifs: string[];
-  materiel: string[];
   deroulement: string;
   photos: PhotoFiche[];
   estAuteur: boolean;

@@ -12,6 +12,7 @@ import { LigneOffre } from '@/components/ligne-offre';
 import { Logo } from '@/components/logo';
 import { MessageErreur } from '@/components/message-erreur';
 import { RechercheAccueil } from '@/components/recherche-accueil';
+import { InviteTrouver } from '@/components/invite-trouver';
 import { couleurs, polices } from '@/constants/theme';
 import { useRequete } from '@/hooks/use-requete';
 import { useSession } from '@/session/session-context';
@@ -83,6 +84,8 @@ export default function Accueil() {
                 <MessageErreur message={erreur} />
               </View>
             )}
+
+            <InviteTrouver />
 
             {aLaUne.donnees && (
               <View style={styles.une}>

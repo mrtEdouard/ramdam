@@ -101,6 +101,7 @@ model fiche {
   cree_le             DateTime       @default(now()) @db.Timestamptz(6)
   modifie_le          DateTime       @default(now()) @db.Timestamptz(6)
   type_personnalise   String?        @db.VarChar(40)
+  lieu                lieu_fiche?
   aimer               aimer[]
   animation           animation[]
   commentaire         commentaire[]
@@ -299,6 +300,12 @@ enum statut_signalement {
   EN_ATTENTE
   TRAITE
   IGNORE
+}
+
+enum lieu_fiche {
+  INTERIEUR
+  EXTERIEUR
+  PARTOUT
 }
 
 enum type_fiche {
