@@ -1,17 +1,21 @@
 import {
   creerFicheSchema,
   libellesLieuFiche,
+  libellesTheme,
   libellesTypeFiche,
   lieuxFiche,
   PHOTOS_PAR_FICHE,
   suggestionsMateriel,
   suggestionsObjectifs,
+  themesFiche,
+  THEMES_PAR_FICHE,
   typeEnEquipes,
   typesFiche,
   type CreerFicheDto,
   type FicheDetail,
   type LieuFiche,
   type PhotoFiche,
+  type ThemeFiche,
   type TypeFiche,
 } from '@ramdam/shared';
 import { Image, type ImageSource } from 'expo-image';
@@ -38,6 +42,7 @@ type Saisie = {
   titre: string;
   type: TypeFiche | undefined;
   typePersonnalise: string;
+  themes: ThemeFiche[];
   lieu: LieuFiche | null;
   enEquipes: boolean | undefined; // undefined : l'auteur n'a rien choisi, le type décide
   ageMin: string;
@@ -87,6 +92,7 @@ export function FormulaireFiche({ fiche, enregistrer, termine }: Props) {
     titre: fiche?.titre ?? '',
     type: fiche?.type,
     typePersonnalise: fiche?.typePersonnalise ?? '',
+    themes: fiche?.themes ?? [],
     lieu: fiche?.lieu ?? null,
     enEquipes: fiche?.enEquipes,
     ageMin: enTexte(fiche?.ageMin),
@@ -117,6 +123,15 @@ export function FormulaireFiche({ fiche, enregistrer, termine }: Props) {
 
   // RG-33 : « Oui » ou « Non » est proposé selon le type, tant que l'auteur n'a pas répondu.
   const enEquipes = saisie.enEquipes ?? (saisie.type && typeEnEquipes(saisie.type));
+
+  // RG-36 : trois thèmes au plus ; au quatrième, le plus ancien laisse sa place.
+  function basculerTheme(theme: ThemeFiche) {
+    const autres = saisie.themes.filter((t) => t !== theme);
+    modifier(
+      'themes',
+      saisie.themes.includes(theme) ? autres : [...autres, theme].slice(-THEMES_PAR_FICHE),
+    );
+  }
 
   function erreurDe(champ: Champ) {
     if (erreursServeur[champ]) {
@@ -287,6 +302,20 @@ export function FormulaireFiche({ fiche, enregistrer, termine }: Props) {
           {...lier('typePersonnalise')}
         />
       )}
+
+      <View style={styles.groupe}>
+        <Text style={styles.libelle}>Thèmes ({THEMES_PAR_FICHE} maximum)</Text>
+        <View style={styles.puces}>
+          {themesFiche.map((theme) => (
+            <Puce
+              key={theme}
+              libelle={libellesTheme[theme]}
+              choisie={saisie.themes.includes(theme)}
+              onPress={() => basculerTheme(theme)}
+            />
+          ))}
+        </View>
+      </View>
 
       <View style={styles.groupe}>
         <Text style={styles.libelle}>On joue en équipes ?</Text>

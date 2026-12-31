@@ -33,6 +33,13 @@ UPDATE fiche SET lieu = 'EXTERIEUR' WHERE titre IN ('La chasse au trésor du cap
 UPDATE fiche SET lieu = 'INTERIEUR' WHERE titre = 'Fresque collective';
 UPDATE fiche SET lieu = 'PARTOUT' WHERE titre IN ('Loup-garou sous les étoiles', 'Cluedo géant', 'Relais des saisons');
 
+-- Les thèmes (RG-36) ; « Relais des saisons » n'en a pas, son type suffit.
+UPDATE fiche SET themes = '{NATURE,COOPERATION}' WHERE titre = 'La chasse au trésor du capitaine';
+UPDATE fiche SET themes = '{LOGIQUE,EXPRESSION}' WHERE titre IN ('Loup-garou sous les étoiles', 'Cluedo géant');
+UPDATE fiche SET themes = '{NATURE,DECOUVERTE}' WHERE titre = 'Rallye nature';
+UPDATE fiche SET themes = '{EXPRESSION}' WHERE titre = 'Impro express';
+UPDATE fiche SET themes = '{CREATIF,CALME}' WHERE titre = 'Fresque collective';
+
 -- Les activités qui se jouent en équipes (RG-33), dont une « Autre ».
 UPDATE fiche SET en_equipes = true WHERE type IN ('SPORTIF', 'GRAND_JEU') OR titre = 'Impro express';
 

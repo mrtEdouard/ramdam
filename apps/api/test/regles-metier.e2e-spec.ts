@@ -230,4 +230,32 @@ describe('Règles métier tenues par la base (e2e)', () => {
     expect(await lister(lecteur)).toEqual([]);
     await appeler(app).get(`/fiches/${ficheId}`).set(auth(lecteur)).expect(200);
   });
+
+  it('trouve les fiches par thème, choisi par l’auteur ou dit par le type (RG-36)', async () => {
+    const creer = (titre: string, champs: object, statut = 201) =>
+      appeler(app)
+        .post('/fiches')
+        .set(auth(lecteur))
+        .send({ ...ficheValide, titre, ...champs })
+        .expect(statut);
+    await creer('Échecs vivants', { themes: ['LOGIQUE', 'COOPERATION'] });
+    await creer('Relais sans étiquette', { type: 'SPORTIF' });
+    await creer('Sans thème', {});
+    await creer('Trop', { themes: ['LOGIQUE', 'CALME', 'NATURE', 'MUSIQUE'] }, 400);
+
+    const trouver = async (themes: string) =>
+      (
+        await appeler(app)
+          .get(`/fiches?themes=${themes}&auteur=${lecteur.pseudo}`)
+          .set(auth(lecteur))
+          .expect(200)
+      ).body.fiches.map((fiche: { titre: string }) => fiche.titre) as string[];
+    expect(await trouver('LOGIQUE')).toEqual(['Échecs vivants']);
+    expect((await trouver('LOGIQUE,SPORTIF')).sort()).toEqual([
+      'Relais sans étiquette',
+      'Échecs vivants',
+    ]);
+    expect(await trouver('MUSIQUE')).toEqual([]);
+    await appeler(app).get('/fiches?themes=INCONNU').set(auth(lecteur)).expect(400);
+  });
 });

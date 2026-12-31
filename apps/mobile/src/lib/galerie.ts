@@ -1,4 +1,4 @@
-import { libelleType, type Dossier, type FicheResume } from '@ramdam/shared';
+import { libellesTheme, libelleType, type Dossier, type FicheResume } from '@ramdam/shared';
 import { lireRecherche } from './recherche';
 
 // Sans majuscules ni accents : « ete » trouve « Été ».
@@ -8,7 +8,7 @@ const simplifier = (texte: string) =>
     .replace(/\p{Diacritic}/gu, '')
     .toLowerCase();
 
-// Cherche chaque mot dans le titre, le type, le matériel, l'auteur et le nom des dossiers.
+// Cherche chaque mot dans le titre, le type, les thèmes, le matériel, l'auteur et le nom des dossiers.
 // « 8 ans » garde les fiches qui conviennent à cet âge, comme sur l'accueil.
 export function chercherDansGalerie(fiches: FicheResume[], dossiers: Dossier[], saisie: string) {
   const { mots, age } = lireRecherche(saisie);
@@ -21,6 +21,7 @@ export function chercherDansGalerie(fiches: FicheResume[], dossiers: Dossier[], 
         libelleType(fiche),
         fiche.auteur,
         ...fiche.materiel,
+        ...fiche.themes.map((theme) => libellesTheme[theme]),
         ...rangee.map(({ nom }) => nom),
       ].join(' '),
     );

@@ -6,7 +6,9 @@ import {
 } from '@nestjs/common';
 import {
   PHOTOS_PAR_FICHE,
+  themeDuType,
   typeEnEquipes,
+  typesFiche,
   type CreerFicheDto,
   type FicheDetail,
   type FicheResume,
@@ -62,6 +64,12 @@ export class FichesService {
           ],
         },
       );
+    }
+    if (filtres.themes) {
+      // RG-36 : une fiche de type « Sportif » répond au thème Sportif, même sans étiquette.
+      const { themes } = filtres;
+      const types = typesFiche.filter((type) => themes.some((t) => t === themeDuType[type]));
+      conditions.push({ OR: [{ themes: { hasSome: themes } }, { type: { in: types } }] });
     }
     if (filtres.lieu) {
       conditions.push({ OR: [{ lieu: null }, { lieu: { in: [filtres.lieu, 'PARTOUT'] } }] });
@@ -179,6 +187,7 @@ export class FichesService {
         nb_participants_min: dto.nbParticipantsMin,
         nb_participants_max: dto.nbParticipantsMax,
         lieu: dto.lieu,
+        themes: dto.themes,
         en_equipes: dto.enEquipes ?? typeEnEquipes(dto.type),
         objectifs: dto.objectifs,
         materiel: dto.materiel,
@@ -336,6 +345,7 @@ function versColonnes(dto: ModifierFicheDto) {
     nb_participants_min: dto.nbParticipantsMin,
     nb_participants_max: dto.nbParticipantsMax,
     lieu: dto.lieu,
+    themes: dto.themes,
     en_equipes: dto.enEquipes,
     objectifs: dto.objectifs,
     materiel: dto.materiel,
@@ -353,6 +363,7 @@ export function versResume(fiche: FicheLue): FicheResume {
     ageMax: fiche.age_max,
     dureeMinutes: fiche.duree_minutes,
     lieu: fiche.lieu,
+    themes: fiche.themes,
     enEquipes: fiche.en_equipes,
     materiel: fiche.materiel,
     statut: fiche.statut,

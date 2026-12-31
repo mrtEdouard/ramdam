@@ -13,7 +13,7 @@ export function InviteTrouver() {
       >
         <View style={styles.textes}>
           <Text style={styles.titre}>Trouve-moi une activité</Text>
-          <Text style={styles.texte}>L’âge, le lieu, le temps : je pioche pour toi.</Text>
+          <Text style={styles.texte}>Choisis ton thème, puis trie les cartes.</Text>
         </View>
         <View style={styles.cartes} aria-hidden>
           <View style={[styles.carte, styles.gauche]} />

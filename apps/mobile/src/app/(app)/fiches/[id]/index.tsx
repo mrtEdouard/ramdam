@@ -1,4 +1,10 @@
-import { libellesLieuFiche, libelleType, type EtatAime, type FicheDetail } from '@ramdam/shared';
+import {
+  libellesLieuFiche,
+  libellesTheme,
+  libelleType,
+  type EtatAime,
+  type FicheDetail,
+} from '@ramdam/shared';
 import { Image } from 'expo-image';
 import { Link, router, useLocalSearchParams } from 'expo-router';
 import { Bookmark, BookmarkCheck, Heart, X } from 'lucide-react-native';
@@ -162,6 +168,11 @@ export default function DetailFiche() {
         <Text style={[styles.titre, { color: aplat.texte }]} accessibilityRole="header">
           {fiche.titre}
         </Text>
+        {fiche.themes.length > 0 && (
+          <Text style={[styles.themes, { color: aplat.texte }]}>
+            {fiche.themes.map((theme) => libellesTheme[theme]).join(', ')}
+          </Text>
+        )}
       </View>
 
       <View style={styles.contenu}>
@@ -435,6 +446,7 @@ const styles = StyleSheet.create({
     fontSize: 12,
     color: couleurs.erreur,
   },
+  themes: { fontFamily: polices.texteMoyen, fontSize: 16, lineHeight: 22 },
   titre: { fontFamily: polices.titre, fontSize: 40, lineHeight: 46 },
   auteur: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   pseudo: { fontFamily: polices.texteGras, fontSize: 15, color: couleurs.encre },

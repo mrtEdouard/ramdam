@@ -5,13 +5,13 @@ const fiche = (id: string, lieu: FicheResume['lieu']) => ({ id, lieu }) as Fiche
 
 describe('adressePioche', () => {
   it('envoie toutes les réponses à l’API', () => {
-    expect(adressePioche({ lieu: 'EXTERIEUR', age: 8, enfants: 12, dureeMax: 60 })).toBe(
-      '/fiches?age=8&participants=12&parPage=50&lieu=EXTERIEUR&dureeMax=60',
-    );
+    expect(
+      adressePioche({ themes: ['LOGIQUE'], lieu: 'EXTERIEUR', age: 8, enfants: 12, dureeMax: 60 }),
+    ).toBe('/fiches?age=8&participants=12&parPage=50&themes=LOGIQUE&lieu=EXTERIEUR&dureeMax=60');
   });
 
   it('ne filtre pas sur « peu importe »', () => {
-    expect(adressePioche({ lieu: null, age: 8, enfants: 12, dureeMax: null })).toBe(
+    expect(adressePioche({ themes: [], lieu: null, age: 8, enfants: 12, dureeMax: null })).toBe(
       '/fiches?age=8&participants=12&parPage=50',
     );
   });

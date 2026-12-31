@@ -24,6 +24,44 @@ export const libellesLieuFiche: Record<LieuFiche, string> = {
   PARTOUT: 'Dedans ou dehors',
 };
 
+// RG-36 : le type dit la forme de l'activité, les thèmes disent ce qu'on y cherche.
+export const themesFiche = [
+  'SPORTIF',
+  'LOGIQUE',
+  'CREATIF',
+  'NATURE',
+  'COOPERATION',
+  'EXPRESSION',
+  'MUSIQUE',
+  'DECOUVERTE',
+  'CALME',
+] as const;
+export type ThemeFiche = (typeof themesFiche)[number];
+export const THEMES_PAR_FICHE = 3;
+
+export const libellesTheme: Record<ThemeFiche, string> = {
+  SPORTIF: 'Sportif',
+  LOGIQUE: 'Logique',
+  CREATIF: 'Créatif',
+  NATURE: 'Nature',
+  COOPERATION: 'Coopération',
+  EXPRESSION: 'Expression',
+  MUSIQUE: 'Musique',
+  DECOUVERTE: 'Découverte',
+  CALME: 'Calme',
+};
+
+// Un type qui dit déjà le thème : une fiche « Sportif » répond au thème Sportif sans être étiquetée.
+export const themeDuType: Partial<Record<TypeFiche, ThemeFiche>> = {
+  SPORTIF: 'SPORTIF',
+  MANUEL: 'CREATIF',
+};
+
+const themes = z
+  .array(z.enum(themesFiche, 'Choisis un thème'))
+  .max(THEMES_PAR_FICHE, `${THEMES_PAR_FICHE} thèmes maximum`)
+  .transform((choisis) => [...new Set(choisis)]);
+
 // RG-33 : la réponse proposée selon le type ; l'auteur peut la changer sur sa fiche.
 export const typeEnEquipes = (type: TypeFiche) => type === 'SPORTIF' || type === 'GRAND_JEU';
 
@@ -77,6 +115,7 @@ const champsFiche = z.object({
   nbParticipantsMax: participants.nullable().optional(),
   lieu: z.enum(lieuxFiche, 'Choisis un lieu').nullable().optional(),
   enEquipes: z.boolean().optional(),
+  themes: themes.default([]),
   objectifs: motsCles(15).default([]),
   materiel: motsCles(30).default([]),
   deroulement: z
@@ -124,7 +163,7 @@ export const creerFicheSchema = champsFiche.superRefine(verifierCoherence);
 // Pour une modification, chaque champ est facultatif : on n'envoie que ce qui change.
 // Les listes n'ont pas de valeur par défaut ici : une liste absente n'est pas modifiée.
 export const modifierFicheSchema = champsFiche
-  .extend({ objectifs: motsCles(15), materiel: motsCles(30) })
+  .extend({ themes, objectifs: motsCles(15), materiel: motsCles(30) })
   .partial()
   .superRefine(verifierCoherence);
 
@@ -135,6 +174,12 @@ export const filtresFichesSchema = z.object({
   age: z.coerce.number().int().min(3).max(17).optional(),
   // « Trouve-moi une activité » : où l'on est, le temps qu'on a et le nombre d'enfants.
   lieu: z.enum(['INTERIEUR', 'EXTERIEUR']).optional(),
+  // ?themes=LOGIQUE,NATURE : les fiches qui ont au moins un de ces thèmes.
+  themes: z
+    .string()
+    .transform((liste) => liste.split(','))
+    .pipe(z.array(z.enum(themesFiche)))
+    .optional(),
   dureeMax: z.coerce.number().int().min(5).max(1440).optional(),
   participants: z.coerce.number().int().min(1).max(500).optional(),
   recherche: z.string().trim().max(100).optional(),
@@ -158,6 +203,7 @@ export type FicheResume = {
   ageMax: number;
   dureeMinutes: number;
   lieu: LieuFiche | null;
+  themes: ThemeFiche[];
   enEquipes: boolean; // RG-33 : on peut la lancer (équipes, minuteur, scores)
   materiel: string[];
   statut: 'BROUILLON' | 'PUBLIEE' | 'MASQUEE';

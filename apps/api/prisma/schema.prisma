@@ -142,6 +142,7 @@ model fiche {
   type_personnalise   String?        @db.VarChar(40)
   lieu                lieu_fiche?
   en_equipes          Boolean        @default(false)
+  themes              theme_fiche[]  @default([])
   aimer               aimer[]
   animation           animation[]
   creneau             creneau[]
@@ -350,6 +351,18 @@ enum moment_journee {
   MATIN
   APRES_MIDI
   SOIREE
+}
+
+enum theme_fiche {
+  SPORTIF
+  LOGIQUE
+  CREATIF
+  NATURE
+  COOPERATION
+  EXPRESSION
+  MUSIQUE
+  DECOUVERTE
+  CALME
 }
 
 enum lieu_fiche {

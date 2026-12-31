@@ -1,16 +1,17 @@
-import type { FicheResume, PageDeFiches } from '@ramdam/shared';
+import { libellesTheme, themesFiche, type FicheResume, type PageDeFiches } from '@ramdam/shared';
 import { router } from 'expo-router';
 import { ArrowLeft } from 'lucide-react-native';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Bouton } from '@/components/bouton';
-import { CartePioche } from '@/components/carte-pioche';
+import { LigneFiche } from '@/components/ligne-fiche';
 import { MessageErreur } from '@/components/message-erreur';
+import { PaquetDeCartes } from '@/components/paquet-de-cartes';
 import { PasAPas } from '@/components/pas-a-pas';
 import { Puce } from '@/components/puce';
 import { couleurs, polices } from '@/constants/theme';
-import { ErreurApi, lire } from '@/lib/api';
+import { appeler, ErreurApi, lire } from '@/lib/api';
 import { duree } from '@/lib/format';
 import { effectif, ENFANTS_MAX } from '@/lib/partie';
 import { adressePioche, preparerPaquet, type Reponses } from '@/lib/pioche';
@@ -27,11 +28,15 @@ const temps: { valeur: Reponses['dureeMax']; libelle: string }[] = [
   { valeur: null, libelle: 'Tout mon temps' },
 ];
 
-// « Trouve-moi une activité » : quatre réponses, puis une carte piochée à la fois.
+type Choix = { fiche: FicheResume; garder: boolean };
+
+// « Trouve-moi une activité » : quelques réponses, puis un paquet de cartes à trier.
+// Garder une activité l'ajoute à la galerie.
 export default function Trouver() {
   const { session } = useSession();
   const { top } = useSafeAreaInsets();
   const [reponses, setReponses] = useState<Reponses>({
+    themes: [],
     lieu: null,
     age: 8,
     enfants: 12,
@@ -39,9 +44,13 @@ export default function Trouver() {
   });
   // Les fiches trouvées, mélangées ; null tant qu'on répond aux questions.
   const [paquet, setPaquet] = useState<FicheResume[] | null>(null);
-  const [position, setPosition] = useState(0);
+  const [choix, setChoix] = useState<Choix[]>([]);
   const [chargement, setChargement] = useState(false);
   const [erreur, setErreur] = useState<string | null>(null);
+  // Les fiches déjà dans la galerie avant de piocher : revenir en arrière ne les en retire pas.
+  const dejaGardees = useRef(new Set<string>());
+  // Les envois à l'API partent l'un après l'autre : garder puis revenir finit bien par un retrait.
+  const envois = useRef(Promise.resolve());
 
   // Le groupe de la dernière activité lancée sert de point de départ.
   useEffect(() => {
@@ -61,9 +70,20 @@ export default function Trouver() {
     setChargement(true);
     setErreur(null);
     try {
-      const page = await lire<PageDeFiches>(adressePioche(reponses), session.jeton);
+      const [page, gardees] = await Promise.all([
+        lire<PageDeFiches>(adressePioche(reponses), session.jeton),
+        lire<FicheResume[]>('/fiches/gardees', session.jeton),
+      ]);
+      // Mes propres fiches sont toujours dans ma galerie.
+      const miennes = page.fiches.filter((f) => f.auteur === session.utilisateur.pseudo);
+      dejaGardees.current = new Set([...gardees, ...miennes].map((f) => f.id));
+      // Le nombre d'enfants suit jusqu'aux équipes, sauf si des prénoms y sont déjà écrits.
+      const groupe = await lireGroupe();
+      if (!groupe?.prenoms.length) {
+        await enregistrerGroupe({ nombre: reponses.enfants, prenoms: [] });
+      }
       setPaquet(preparerPaquet(page.fiches, reponses.lieu));
-      setPosition(0);
+      setChoix([]);
     } catch (e) {
       setErreur(e instanceof ErreurApi ? e.message : 'Impossible de chercher une activité.');
     } finally {
@@ -71,16 +91,43 @@ export default function Trouver() {
     }
   }
 
-  const ouvrirFiche = (id: string) => router.push({ pathname: '/fiches/[id]', params: { id } });
-
-  // Le nombre d'enfants suit jusqu'aux équipes, sauf si des prénoms y sont déjà écrits.
-  async function lancer(id: string) {
-    const groupe = await lireGroupe();
-    if (!groupe?.prenoms.length) {
-      await enregistrerGroupe({ nombre: reponses.enfants, prenoms: [] });
+  function changerGalerie(fiche: FicheResume, garder: boolean) {
+    if (dejaGardees.current.has(fiche.id)) {
+      return;
     }
-    router.push({ pathname: '/fiches/[id]/lancer', params: { id } });
+    envois.current = envois.current.then(async () => {
+      try {
+        await appeler(garder ? 'PUT' : 'DELETE', `/fiches/${fiche.id}/malle`, session!.jeton);
+      } catch {
+        setErreur(
+          garder
+            ? `« ${fiche.titre} » n’a pas pu être ajoutée à ta galerie.`
+            : `« ${fiche.titre} » n’a pas pu être retirée de ta galerie.`,
+        );
+      }
+    });
   }
+
+  function decider(garder: boolean) {
+    const fiche = paquet![choix.length];
+    setErreur(null);
+    setChoix([...choix, { fiche, garder }]);
+    if (garder) {
+      changerGalerie(fiche, true);
+    }
+  }
+
+  // Reprend la dernière carte, et l'enlève de la galerie si elle venait d'y entrer.
+  function annuler() {
+    const dernier = choix.at(-1)!;
+    setErreur(null);
+    setChoix(choix.slice(0, -1));
+    if (dernier.garder) {
+      changerGalerie(dernier.fiche, false);
+    }
+  }
+
+  const ouvrirFiche = (id: string) => router.push({ pathname: '/fiches/[id]', params: { id } });
 
   function retour() {
     if (paquet) {
@@ -92,7 +139,15 @@ export default function Trouver() {
     }
   }
 
-  const fiche = paquet?.[position];
+  const restantes = paquet?.slice(choix.length) ?? [];
+  const gardees = choix.filter(({ garder }) => garder).map(({ fiche }) => fiche);
+  const titre = !paquet
+    ? 'On joue à quoi ?'
+    : paquet.length === 0
+      ? 'Rien trouvé'
+      : restantes.length > 0
+        ? 'Et pourquoi pas…'
+        : 'Ta sélection';
   return (
     <ScrollView
       style={styles.fond}
@@ -108,12 +163,36 @@ export default function Trouver() {
         <ArrowLeft size={28} color={couleurs.encre} strokeWidth={2.5} />
       </Pressable>
       <Text style={styles.titre} accessibilityRole="header">
-        {!paquet ? 'On joue à quoi ?' : fiche ? 'Et pourquoi pas…' : 'Rien trouvé'}
+        {titre}
       </Text>
 
       <View style={styles.feuille}>
         {!paquet && (
           <>
+            <View style={styles.bloc}>
+              <Text style={styles.question}>Envie de quoi ?</Text>
+              <View style={styles.puces}>
+                {themesFiche.map((theme) => (
+                  <Puce
+                    key={theme}
+                    libelle={libellesTheme[theme]}
+                    choisie={reponses.themes.includes(theme)}
+                    onPress={() =>
+                      repondre({
+                        themes: reponses.themes.includes(theme)
+                          ? reponses.themes.filter((t) => t !== theme)
+                          : [...reponses.themes, theme],
+                      })
+                    }
+                  />
+                ))}
+                <Puce
+                  libelle="Peu importe"
+                  choisie={reponses.themes.length === 0}
+                  onPress={() => repondre({ themes: [] })}
+                />
+              </View>
+            </View>
             <View style={styles.bloc}>
               <Text style={styles.question}>Vous êtes où ?</Text>
               <View style={styles.puces}>
@@ -159,49 +238,55 @@ export default function Trouver() {
           </>
         )}
 
-        {paquet && fiche && (
+        {paquet && erreur && <MessageErreur message={erreur} />}
+        {paquet && restantes.length > 0 && (
           <>
-            <CartePioche
-              fiche={fiche}
-              lieuDemande={reponses.lieu !== null}
-              paquet={paquet.length > 1}
-            />
             <Text style={styles.compte} accessibilityLiveRegion="polite">
-              {paquet.length > 1
-                ? `${position + 1} sur ${paquet.length}`
-                : 'C’est la seule qui correspond'}
+              {choix.length + 1} sur {paquet.length}
+              {gardees.length > 0 && ` · ${gardees.length} gardée${gardees.length > 1 ? 's' : ''}`}
             </Text>
-            {/* RG-33 : une activité sans équipes ne se lance pas, on lit sa fiche. */}
-            {fiche.enEquipes ? (
-              <Bouton titre="Lancer l’activité" onPress={() => lancer(fiche.id)} />
-            ) : (
-              <Bouton titre="Lire la fiche" onPress={() => ouvrirFiche(fiche.id)} />
-            )}
-            {paquet.length > 1 && (
-              <Bouton
-                titre="Pioches-en une autre"
-                variante="secondaire"
-                // Arrivé au bout du paquet, on reprend au début.
-                onPress={() => setPosition((position + 1) % paquet.length)}
-              />
-            )}
-            {fiche.enEquipes && (
-              <Pressable
-                onPress={() => ouvrirFiche(fiche.id)}
-                style={styles.lien}
-                accessibilityRole="button"
-              >
-                <Text style={styles.texteLien}>Lire la fiche</Text>
-              </Pressable>
+            <PaquetDeCartes
+              fiches={restantes}
+              lieuDemande={reponses.lieu !== null}
+              decider={decider}
+              annuler={choix.length > 0 ? annuler : null}
+              ouvrir={ouvrirFiche}
+            />
+            {choix.length === 0 && (
+              <Text style={styles.compte}>Glisse à droite pour garder, à gauche pour passer.</Text>
             )}
           </>
         )}
 
-        {paquet && !fiche && (
+        {paquet && paquet.length > 0 && restantes.length === 0 && (
+          <>
+            <Text style={styles.vide}>
+              {gardees.length > 0
+                ? 'C’est dans ta galerie. Ouvre une activité pour la lancer ou la mettre dans ton agenda.'
+                : 'Tu as tout passé. Rejoue le paquet, ou change tes réponses.'}
+            </Text>
+            {gardees.map((fiche) => (
+              <LigneFiche key={fiche.id} fiche={fiche} />
+            ))}
+            <Bouton titre="Changer mes réponses" onPress={() => setPaquet(null)} />
+            {gardees.length < paquet.length && (
+              <Bouton
+                titre="Revoir celles que j’ai passées"
+                variante="secondaire"
+                onPress={() => {
+                  setPaquet(choix.filter((c) => !c.garder).map((c) => c.fiche));
+                  setChoix([]);
+                }}
+              />
+            )}
+          </>
+        )}
+
+        {paquet?.length === 0 && (
           <>
             <Text style={styles.vide}>
               Aucune activité ne va avec toutes tes réponses. Essaie avec plus de temps, ou « Peu
-              importe » pour le lieu.
+              importe » pour les thèmes ou le lieu.
             </Text>
             <Bouton titre="Changer mes réponses" onPress={() => setPaquet(null)} />
           </>
@@ -241,13 +326,6 @@ const styles = StyleSheet.create({
     fontFamily: polices.texteMoyen,
     fontSize: 14,
     color: couleurs.encre2,
-  },
-  lien: { minHeight: 44, alignItems: 'center', justifyContent: 'center' },
-  texteLien: {
-    fontFamily: polices.texteGras,
-    fontSize: 16,
-    textDecorationLine: 'underline',
-    color: couleurs.encre,
   },
   vide: { fontFamily: polices.texte, fontSize: 16, lineHeight: 24, color: couleurs.encre },
 });
