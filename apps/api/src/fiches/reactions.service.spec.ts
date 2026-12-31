@@ -62,9 +62,11 @@ describe("« J'aime »", () => {
   });
 });
 
-describe('Activité animée (RG-30)', () => {
+describe('Activité animée (RG-30, RG-33)', () => {
+  const jeu = { ...ficheDeLea, en_equipes: true };
+
   it("enregistre l'animation et renvoie l'XP donnée par la base, même sur sa propre fiche", async () => {
-    prisma.fiche.findUnique.mockResolvedValue(ficheDeLea);
+    prisma.fiche.findUnique.mockResolvedValue(jeu);
     prisma.utilisateur.findUnique
       .mockResolvedValueOnce({ xp: 50 })
       .mockResolvedValueOnce({ xp: 60 });
@@ -74,6 +76,12 @@ describe('Activité animée (RG-30)', () => {
       utilisateur_id: 'id-lea',
       fiche_id: 'id-fiche',
     });
+  });
+
+  it('refuse une activité qui ne se joue pas en équipes (RG-33)', async () => {
+    prisma.fiche.findUnique.mockResolvedValue({ ...jeu, en_equipes: false });
+    await expect(service.animer('id-fiche', lea)).rejects.toThrow('ne se joue pas en équipes');
+    expect(prisma.animation.upsert).not.toHaveBeenCalled();
   });
 
   it("refuse d'animer un brouillon", async () => {

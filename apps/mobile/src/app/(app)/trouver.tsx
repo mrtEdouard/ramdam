@@ -71,6 +71,8 @@ export default function Trouver() {
     }
   }
 
+  const ouvrirFiche = (id: string) => router.push({ pathname: '/fiches/[id]', params: { id } });
+
   // Le nombre d'enfants suit jusqu'aux équipes, sauf si des prénoms y sont déjà écrits.
   async function lancer(id: string) {
     const groupe = await lireGroupe();
@@ -169,7 +171,12 @@ export default function Trouver() {
                 ? `${position + 1} sur ${paquet.length}`
                 : 'C’est la seule qui correspond'}
             </Text>
-            <Bouton titre="Lancer l’activité" onPress={() => lancer(fiche.id)} />
+            {/* RG-33 : une activité sans équipes ne se lance pas, on lit sa fiche. */}
+            {fiche.enEquipes ? (
+              <Bouton titre="Lancer l’activité" onPress={() => lancer(fiche.id)} />
+            ) : (
+              <Bouton titre="Lire la fiche" onPress={() => ouvrirFiche(fiche.id)} />
+            )}
             {paquet.length > 1 && (
               <Bouton
                 titre="Pioches-en une autre"
@@ -178,13 +185,15 @@ export default function Trouver() {
                 onPress={() => setPosition((position + 1) % paquet.length)}
               />
             )}
-            <Pressable
-              onPress={() => router.push({ pathname: '/fiches/[id]', params: { id: fiche.id } })}
-              style={styles.lien}
-              accessibilityRole="button"
-            >
-              <Text style={styles.texteLien}>Lire la fiche</Text>
-            </Pressable>
+            {fiche.enEquipes && (
+              <Pressable
+                onPress={() => ouvrirFiche(fiche.id)}
+                style={styles.lien}
+                accessibilityRole="button"
+              >
+                <Text style={styles.texteLien}>Lire la fiche</Text>
+              </Pressable>
+            )}
           </>
         )}
 

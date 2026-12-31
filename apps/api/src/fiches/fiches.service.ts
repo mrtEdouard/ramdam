@@ -6,6 +6,7 @@ import {
 } from '@nestjs/common';
 import {
   PHOTOS_PAR_FICHE,
+  typeEnEquipes,
   type CreerFicheDto,
   type FicheDetail,
   type FicheResume,
@@ -178,6 +179,7 @@ export class FichesService {
         nb_participants_min: dto.nbParticipantsMin,
         nb_participants_max: dto.nbParticipantsMax,
         lieu: dto.lieu,
+        en_equipes: dto.enEquipes ?? typeEnEquipes(dto.type),
         objectifs: dto.objectifs,
         materiel: dto.materiel,
         deroulement: dto.deroulement,
@@ -334,6 +336,7 @@ function versColonnes(dto: ModifierFicheDto) {
     nb_participants_min: dto.nbParticipantsMin,
     nb_participants_max: dto.nbParticipantsMax,
     lieu: dto.lieu,
+    en_equipes: dto.enEquipes,
     objectifs: dto.objectifs,
     materiel: dto.materiel,
     deroulement: dto.deroulement,
@@ -350,6 +353,7 @@ export function versResume(fiche: FicheLue): FicheResume {
     ageMax: fiche.age_max,
     dureeMinutes: fiche.duree_minutes,
     lieu: fiche.lieu,
+    enEquipes: fiche.en_equipes,
     materiel: fiche.materiel,
     statut: fiche.statut,
     publieeLe: fiche.publiee_le?.toISOString() ?? null,

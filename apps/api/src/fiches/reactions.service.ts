@@ -1,4 +1,9 @@
-import { ForbiddenException, Injectable, NotFoundException } from '@nestjs/common';
+import {
+  ConflictException,
+  ForbiddenException,
+  Injectable,
+  NotFoundException,
+} from '@nestjs/common';
 import type { EtatAime, EtatAnimation, FicheResume } from '@ramdam/shared';
 import type { UtilisateurJwt } from '../auth/jwt-auth.guard.js';
 import { PrismaService } from '../prisma/prisma.service.js';
@@ -37,7 +42,11 @@ export class ReactionsService {
   // RG-30 : l'activité est terminée. On peut animer sa propre fiche, mais elle doit être publiée.
   // Aucun prénom, équipe ou score n'est envoyé : ils restent sur l'appareil de l'animateur.
   async animer(id: string, utilisateur: UtilisateurJwt): Promise<EtatAnimation> {
-    await this.fichePubliee(id);
+    const fiche = await this.fichePubliee(id);
+    // RG-33 : seules les activités en équipes se lancent.
+    if (!fiche.en_equipes) {
+      throw new ConflictException('Cette activité ne se joue pas en équipes');
+    }
     const avant = await this.xpDe(utilisateur);
     // update : si la limite du jour avait bloqué le gain, le trigger réessaie un autre jour.
     await this.prisma.animation.upsert({

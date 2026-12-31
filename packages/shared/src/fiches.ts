@@ -24,6 +24,9 @@ export const libellesLieuFiche: Record<LieuFiche, string> = {
   PARTOUT: 'Dedans ou dehors',
 };
 
+// RG-33 : la réponse proposée selon le type ; l'auteur peut la changer sur sa fiche.
+export const typeEnEquipes = (type: TypeFiche) => type === 'SPORTIF' || type === 'GRAND_JEU';
+
 const age = z
   .number('Indique un âge')
   .int('Un âge est un nombre entier')
@@ -73,6 +76,7 @@ const champsFiche = z.object({
   nbParticipantsMin: participants.nullable().optional(),
   nbParticipantsMax: participants.nullable().optional(),
   lieu: z.enum(lieuxFiche, 'Choisis un lieu').nullable().optional(),
+  enEquipes: z.boolean().optional(),
   objectifs: motsCles(15).default([]),
   materiel: motsCles(30).default([]),
   deroulement: z
@@ -154,6 +158,7 @@ export type FicheResume = {
   ageMax: number;
   dureeMinutes: number;
   lieu: LieuFiche | null;
+  enEquipes: boolean; // RG-33 : on peut la lancer (équipes, minuteur, scores)
   materiel: string[];
   statut: 'BROUILLON' | 'PUBLIEE' | 'MASQUEE';
   publieeLe: string | null;

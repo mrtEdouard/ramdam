@@ -49,6 +49,7 @@ function ficheEnBase(modifs: Record<string, unknown> = {}) {
     nb_participants_min: 8,
     nb_participants_max: 20,
     objectifs: [],
+    en_equipes: false,
     materiel: ['Cartes rôles'],
     deroulement: 'Variante du loup-garou en extérieur.',
     image_url: null,

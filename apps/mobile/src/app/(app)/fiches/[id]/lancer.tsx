@@ -77,6 +77,18 @@ export default function LancerActivite() {
       </View>
     );
   }
+  // RG-33 : le bouton n'existe pas sur ces fiches, mais on peut arriver ici par un lien direct.
+  if (fiche && !fiche.enEquipes) {
+    return (
+      <View style={styles.centre}>
+        <Text style={styles.sansEquipes}>Cette activité ne se joue pas en équipes.</Text>
+        <Bouton
+          titre="Lire la fiche"
+          onPress={() => router.replace({ pathname: '/fiches/[id]', params: { id } })}
+        />
+      </View>
+    );
+  }
   if (!depart) {
     return (
       <View style={styles.centre}>
@@ -451,7 +463,15 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     padding: 20,
+    gap: 20,
     backgroundColor: couleurs.fond,
+  },
+  sansEquipes: {
+    textAlign: 'center',
+    fontFamily: polices.titre,
+    fontSize: 24,
+    lineHeight: 29,
+    color: couleurs.encre,
   },
 
   // Préparation : l'affiche du jeu, puis une feuille blanche jusqu'en bas.

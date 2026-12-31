@@ -33,6 +33,9 @@ UPDATE fiche SET lieu = 'EXTERIEUR' WHERE titre IN ('La chasse au trésor du cap
 UPDATE fiche SET lieu = 'INTERIEUR' WHERE titre = 'Fresque collective';
 UPDATE fiche SET lieu = 'PARTOUT' WHERE titre IN ('Loup-garou sous les étoiles', 'Cluedo géant', 'Relais des saisons');
 
+-- Les activités qui se jouent en équipes (RG-33), dont une « Autre ».
+UPDATE fiche SET en_equipes = true WHERE type IN ('SPORTIF', 'GRAND_JEU') OR titre = 'Impro express';
+
 -- Commentaires, dont une réponse (RG-11)
 INSERT INTO commentaire (id, fiche_id, auteur_id, parent_id, contenu) VALUES
   ('20000000-0000-0000-0000-000000000001', '10000000-0000-0000-0000-000000000001', '00000000-0000-0000-0000-000000000004', NULL, 'Testé avec mes 8-10 ans, gros succès !'),

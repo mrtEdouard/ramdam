@@ -234,8 +234,9 @@ export default function DetailFiche() {
           {participants && <Info libelle="Participants" valeur={participants} />}
         </View>
 
-        {/* Équipes, minuteur, scores, puis XP à la fin (RG-30) : une fiche publiée, même la sienne. */}
-        {fiche.statut === 'PUBLIEE' && (
+        {/* Équipes, minuteur, scores, puis XP à la fin (RG-30) : une fiche publiée, même la sienne,
+            et seulement si l'activité se joue en équipes (RG-33). */}
+        {fiche.statut === 'PUBLIEE' && fiche.enEquipes && (
           <Bouton
             titre="Lancer l’activité"
             onPress={() =>
