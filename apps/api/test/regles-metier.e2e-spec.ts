@@ -87,6 +87,31 @@ describe('Règles métier tenues par la base (e2e)', () => {
     ]);
   });
 
+  it('seules les activités en équipes se lancent, au choix de l’auteur (RG-33)', async () => {
+    const creer = async (champs: object) =>
+      (
+        await appeler(app)
+          .post('/fiches')
+          .set(auth(auteur))
+          .send({ ...ficheValide, ...champs })
+          .expect(201)
+      ).body as { id: string; enEquipes: boolean };
+    const animer = (id: string) => appeler(app).put(`/fiches/${id}/animation`).set(auth(lecteur));
+
+    // Sans réponse de l'auteur, le type décide : un grand jeu oui, une activité manuelle non.
+    expect((await creer({})).enEquipes).toBe(true);
+    const calme = await creer({ type: 'MANUEL' });
+    expect(calme.enEquipes).toBe(false);
+    await animer(calme.id).expect(409);
+
+    await appeler(app)
+      .patch(`/fiches/${calme.id}`)
+      .set(auth(auteur))
+      .send({ enEquipes: true })
+      .expect(200);
+    await animer(calme.id).expect(200);
+  });
+
   it('un second signalement du même contenu par la même personne est refusé (409, RG-28)', async () => {
     const signalement = { cible: 'FICHE', cibleId: ficheId, motif: 'SPAM' };
     await appeler(app).post('/signalements').set(auth(lecteur)).send(signalement).expect(201);

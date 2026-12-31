@@ -6,6 +6,7 @@ import {
   PHOTOS_PAR_FICHE,
   suggestionsMateriel,
   suggestionsObjectifs,
+  typeEnEquipes,
   typesFiche,
   type CreerFicheDto,
   type FicheDetail,
@@ -38,6 +39,7 @@ type Saisie = {
   type: TypeFiche | undefined;
   typePersonnalise: string;
   lieu: LieuFiche | null;
+  enEquipes: boolean | undefined; // undefined : l'auteur n'a rien choisi, le type décide
   ageMin: string;
   ageMax: string;
   dureeMinutes: string;
@@ -86,6 +88,7 @@ export function FormulaireFiche({ fiche, enregistrer, termine }: Props) {
     type: fiche?.type,
     typePersonnalise: fiche?.typePersonnalise ?? '',
     lieu: fiche?.lieu ?? null,
+    enEquipes: fiche?.enEquipes,
     ageMin: enTexte(fiche?.ageMin),
     ageMax: enTexte(fiche?.ageMax),
     dureeMinutes: enTexte(fiche?.dureeMinutes),
@@ -111,6 +114,9 @@ export function FormulaireFiche({ fiche, enregistrer, termine }: Props) {
   // Une fiche déjà publiée ne redevient pas brouillon : un seul bouton « Enregistrer ».
   const dejaPubliee = fiche !== undefined && fiche.statut !== 'BROUILLON';
   const erreurs = erreursDuFormulaire(creerFicheSchema, versDto(saisie, true));
+
+  // RG-33 : « Oui » ou « Non » est proposé selon le type, tant que l'auteur n'a pas répondu.
+  const enEquipes = saisie.enEquipes ?? (saisie.type && typeEnEquipes(saisie.type));
 
   function erreurDe(champ: Champ) {
     if (erreursServeur[champ]) {
@@ -282,6 +288,25 @@ export function FormulaireFiche({ fiche, enregistrer, termine }: Props) {
         />
       )}
 
+      <View style={styles.groupe}>
+        <Text style={styles.libelle}>On joue en équipes ?</Text>
+        <View style={styles.puces} accessibilityRole="radiogroup">
+          <Puce
+            libelle="Oui, on s’affronte"
+            choisie={enEquipes === true}
+            onPress={() => modifier('enEquipes', true)}
+          />
+          <Puce
+            libelle="Non"
+            choisie={enEquipes === false}
+            onPress={() => modifier('enEquipes', false)}
+          />
+        </View>
+        <Text style={styles.aide}>
+          Avec « Oui », la fiche a un bouton « Lancer l’activité » : équipes, minuteur et scores.
+        </Text>
+      </View>
+
       {/* RG-31 : le lieu sert à « Trouve-moi une activité ». Un second appui le retire. */}
       <View style={styles.groupe}>
         <Text style={styles.libelle}>Où ça se joue ? (facultatif)</Text>
@@ -433,6 +458,7 @@ const styles = StyleSheet.create({
     backgroundColor: couleurs.surface,
   },
   texteZonePhoto: { fontFamily: polices.texteGras, fontSize: 15, color: couleurs.encre },
+  aide: { fontFamily: polices.texte, fontSize: 14, lineHeight: 20, color: couleurs.encre2 },
   aidePhoto: {
     fontFamily: polices.texte,
     fontSize: 13,

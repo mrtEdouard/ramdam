@@ -118,6 +118,7 @@ model fiche {
   modifie_le          DateTime       @default(now()) @db.Timestamptz(6)
   type_personnalise   String?        @db.VarChar(40)
   lieu                lieu_fiche?
+  en_equipes          Boolean        @default(false)
   aimer               aimer[]
   animation           animation[]
   creneau             creneau[]
