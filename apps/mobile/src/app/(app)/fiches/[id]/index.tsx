@@ -244,6 +244,16 @@ export default function DetailFiche() {
           />
         )}
 
+        {(fiche.statut === 'PUBLIEE' || fiche.estAuteur) && (
+          <Bouton
+            titre="Mettre dans ma semaine"
+            variante="secondaire"
+            onPress={() =>
+              router.push({ pathname: '/semaine/ajouter', params: { ficheId: fiche.id } })
+            }
+          />
+        )}
+
         {fiche.objectifs.length > 0 && (
           <Section titre="Objectifs">
             <Liste mots={fiche.objectifs} couleur={aplat.fond} />

@@ -30,6 +30,22 @@ model animation {
   @@index([fiche_id], map: "animation_fiche_idx")
 }
 
+/// This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+model creneau {
+  id             String         @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  utilisateur_id String         @db.Uuid
+  jour           DateTime       @db.Date
+  moment         moment_journee
+  titre          String         @db.VarChar(120)
+  fiche_id       String?        @db.Uuid
+  cree_le        DateTime       @default(now()) @db.Timestamptz(6)
+  fiche          fiche?         @relation(fields: [fiche_id], references: [id], onUpdate: NoAction)
+  utilisateur    utilisateur    @relation(fields: [utilisateur_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
+
+  @@index([fiche_id], map: "creneau_fiche_idx")
+  @@index([utilisateur_id, jour], map: "creneau_semaine_idx")
+}
+
 model badge {
   id           String         @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
   code         String         @unique @db.VarChar(40)
@@ -104,6 +120,7 @@ model fiche {
   lieu                lieu_fiche?
   aimer               aimer[]
   animation           animation[]
+  creneau             creneau[]
   commentaire         commentaire[]
   favori              favori[]
   utilisateur         utilisateur    @relation(fields: [auteur_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
@@ -207,6 +224,7 @@ model utilisateur {
   animation                                              animation[]
   badge_obtenu                                           badge_obtenu[]
   commentaire                                            commentaire[]
+  creneau                                                creneau[]
   favori                                                 favori[]
   fiche                                                  fiche[]
   historique_xp                                          historique_xp[]
@@ -300,6 +318,12 @@ enum statut_signalement {
   EN_ATTENTE
   TRAITE
   IGNORE
+}
+
+enum moment_journee {
+  MATIN
+  APRES_MIDI
+  SOIREE
 }
 
 enum lieu_fiche {

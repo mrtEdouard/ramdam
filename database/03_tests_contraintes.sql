@@ -252,6 +252,11 @@ BEGIN
 END;
 $$;
 
+-- RG-32 : une activité du planning a toujours un nom
+SELECT pg_temp.doit_echouer('RG-32 activité sans nom dans le planning',
+  $q$INSERT INTO creneau (utilisateur_id, jour, moment, titre)
+     VALUES ('00000000-0000-0000-0000-000000000004', '2027-01-05', 'MATIN', '  ')$q$);
+
 -- Sécurité : le rôle applicatif ne peut pas modifier l'XP lui-même
 SET LOCAL ROLE ramdam_app;
 SELECT pg_temp.doit_echouer('Sécurité : ramdam_app modifie le total d''XP',

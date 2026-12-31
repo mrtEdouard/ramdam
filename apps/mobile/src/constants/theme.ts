@@ -1,4 +1,4 @@
-import type { TypeFiche } from '@ramdam/shared';
+import type { Aplat } from '@ramdam/shared';
 
 // Charte graphique de Ramdam : le terrain de jeu. Fond blanc, aplats francs comme les chasubles
 // et les lignes peintes au sol, titres écrits au feutre comme sur une affiche de colo.
@@ -21,19 +21,7 @@ export const couleurs = {
   succes: '#167A5F',
 } as const;
 
-// Un aplat et la couleur de texte qui se lit dessus (contraste d'au moins 4,5:1, RGAA).
-export type Aplat = { fond: string; texte: string };
-
-// Une couleur par type d'activité : on reconnaît une veillée ou un grand jeu avant de lire.
-// Le type est toujours écrit aussi : la couleur n'est jamais la seule information.
-export const aplatsTypes: Record<TypeFiche, Aplat> = {
-  JEU: { fond: '#FFC629', texte: '#1C1A33' },
-  GRAND_JEU: { fond: '#1E7A45', texte: '#FFFFFF' },
-  VEILLEE: { fond: '#1C1A33', texte: '#FFFFFF' },
-  MANUEL: { fond: '#F49AC1', texte: '#1C1A33' },
-  SPORTIF: { fond: '#1F55B5', texte: '#FFFFFF' },
-  AUTRE: { fond: '#F58A2C', texte: '#1C1A33' },
-};
+export { aplatLibre, aplatsTypes, type Aplat } from '@ramdam/shared';
 
 // Les chasubles, dans l'ordre de nomsEquipes (lib/partie.ts).
 export const aplatsEquipes: Aplat[] = [

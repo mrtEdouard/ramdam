@@ -113,4 +113,43 @@ describe('Règles métier tenues par la base (e2e)', () => {
       })
       .expect(400);
   });
+
+  it('le planning reste privé et survit à la suppression d’une fiche (RG-32)', async () => {
+    const [lea, tom] = [lecteur, auteur];
+    const { body: fiche } = await appeler(app)
+      .post('/fiches')
+      .set(auth(tom))
+      .send(ficheValide)
+      .expect(201);
+    const ajouter = (champs: object) =>
+      appeler(app)
+        .post('/semaine/creneaux')
+        .set(auth(lea))
+        .send({ jour: '2027-01-10', moment: 'SOIREE', ...champs });
+    const { body: planifiee } = await ajouter({ ficheId: fiche.id }).expect(201);
+    await ajouter({ titre: 'Piscine', moment: 'MATIN' }).expect(201);
+    await ajouter({ titre: 'Rangement', jour: '2027-01-11' }).expect(201);
+
+    const lire = async (compte: { jeton: string }) =>
+      (await appeler(app).get('/semaine?jour=2027-01-06').set(auth(compte)).expect(200)).body
+        .creneaux as { titre: string; fiche: object | null }[];
+    // Le dimanche 10 est dans la semaine, le lundi 11 non ; le matin passe avant la soirée.
+    expect((await lire(lea)).map((c) => c.titre)).toEqual(['Piscine', ficheValide.titre]);
+    expect(await lire(tom)).toEqual([]);
+
+    await appeler(app).delete(`/semaine/creneaux/${planifiee.id}`).set(auth(tom)).expect(404);
+    await appeler(app).delete(`/fiches/${fiche.id}`).set(auth(tom)).expect(204);
+    expect((await lire(lea))[1]).toMatchObject({ titre: ficheValide.titre, fiche: null });
+
+    const pdf = await appeler(app)
+      .get('/semaine/pdf?jour=2027-01-06')
+      .set(auth(lea))
+      .expect(200)
+      .expect('Content-Type', 'application/pdf');
+    expect(pdf.body.subarray(0, 5).toString()).toBe('%PDF-');
+    await appeler(app).get('/semaine/pdf?jour=2027-01-06').expect(401);
+
+    await appeler(app).delete(`/semaine/creneaux/${planifiee.id}`).set(auth(lea)).expect(204);
+    expect(await lire(lea)).toHaveLength(1);
+  });
 });

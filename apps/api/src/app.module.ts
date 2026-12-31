@@ -10,6 +10,7 @@ import { NotificationsModule } from './notifications/notifications.module.js';
 import { OffresModule } from './offres/offres.module.js';
 import { PrismaModule } from './prisma/prisma.module.js';
 import { ProfilModule } from './profil/profil.module.js';
+import { SemaineModule } from './semaine/semaine.module.js';
 
 @Module({
   imports: [
@@ -23,6 +24,7 @@ import { ProfilModule } from './profil/profil.module.js';
     NotificationsModule,
     OffresModule,
     ProfilModule,
+    SemaineModule,
   ],
   controllers: [AppController],
   providers: [AppService],
